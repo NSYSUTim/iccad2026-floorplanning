@@ -1,0 +1,25 @@
+{
+  "started_utc": "2026-12-06T00:52:53.574461+00:00",
+  "seed": 20261206,
+  "case_ids": [
+    0,
+    39,
+    99
+  ],
+  "torch_threads": 2,
+  "python": "3.13.18 (main, Dec  1 2026, 16:01:25) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "scoring": "Unmodified Intel ContestEvaluator; official local RuntimeFactor=1.0",
+  "timing_context": "Exploratory desktop runs; some smoke checks overlapped. Not an isolated runtime comparison.",
+  "upstream_repository": "https://github.com/IntelLabs/FloorSet",
+  "upstream_commit": "62734a5c14fc50c963dfb994a02e6d4a67695aa1",
+  "official_files_sha256": {
+    "iccad2026_evaluate.py": "76d8690728697eac9632654bc4b28b8fa21703082ca0490ac6bf6c2166cea797",
+    "optimizer_template.py": "24bb34ad4935a671c23abee33de7780956212787de57a9652fce66c41de638e3"
+  },
+  "input_export": "JSON uses the seven allowed solve arguments. Padding rows were removed; all edge weights and coordinates retain their stored precision.",
+  "visualization": "Saved final coordinates; no SA trajectory was recorded. Original raw result JSON is preserved byte-for-byte.",
+  "verification": "The original official evaluator reproduced feasibility, HPWL gap, area gap, soft violation rate and cost for all three saved cases. Per-block diagnostic counts also matched."
+}
