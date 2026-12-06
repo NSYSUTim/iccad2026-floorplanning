@@ -96,7 +96,7 @@ GitHub 的檔案頁顯示 HTML 原始內容；下載後開啟才會執行互動�
 python scripts/check_saved.py
 ```
 
-若要重新求解，先準備官方 FloorSet 程式與依賴，再依 [重跑說明](docs/03-read-the-results.md#選擇性重跑官方求解器) 執行。
+若要重新求解，先準備官方 FloorSet 程式與依賴，再依 [重跑說明](docs/03-read-the-results.md#8-選擇性重跑官方求解器) 執行。
 讀取圖片和 demo 不需要重新求解，也不需要訓練模型。
 
 原始三筆結果已由未修改的 Intel 評估函式核對：合法性、線長差距、面積差距、軟限制違反率與單題 cost 均一致。
