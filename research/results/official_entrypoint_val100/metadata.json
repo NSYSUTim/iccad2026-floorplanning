@@ -1,0 +1,15 @@
+{
+  "started_utc": "2026-12-06T04:13:28.168153+00:00",
+  "arguments": {
+    "name": "official_entrypoint_val100",
+    "optimizer": "optimizer.py",
+    "reference": "results/joint_exact_native_val100/official_result.json"
+  },
+  "official_files_sha256": {
+    "vendor\\FloorSet\\iccad2026contest\\iccad2026_evaluate.py": "76d8690728697eac9632654bc4b28b8fa21703082ca0490ac6bf6c2166cea797",
+    "vendor\\FloorSet\\iccad2026contest\\optimizer_template.py": "24bb34ad4935a671c23abee33de7780956212787de57a9652fce66c41de638e3"
+  },
+  "mode": "Original Intel --validate (including dummy solve), then original Intel --evaluate CLI",
+  "model_sha256": "017cc7ecf835f1eb8c03039e7896844181ef5546b52f86fc34b615b9ddd8cdec",
+  "model_revision": "06efa43c080bca1bf9712083ba7c2aee3863a1dd"
+}

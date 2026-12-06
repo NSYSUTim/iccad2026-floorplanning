@@ -1,0 +1,23 @@
+{
+  "stage": "results/joint_direct_native_d192_val100/stages/case_0064_n84.npz",
+  "trust": 2.0,
+  "block_count": 84,
+  "impossible_fixed_anchor_relations": [],
+  "locked_mib_trust_conflicts": [],
+  "necessary_path_conflicts": [
+    {
+      "axis": 0,
+      "kind": "path_exceeds_anchor",
+      "last_node": 74,
+      "minimum_position": 75.0,
+      "anchor_position": 74.0,
+      "predecessor_path_reverse": [
+        74,
+        21,
+        17,
+        66,
+        59
+      ]
+    }
+  ]
+}

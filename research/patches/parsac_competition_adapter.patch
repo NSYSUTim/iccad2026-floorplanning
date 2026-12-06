@@ -1,0 +1,116 @@
+diff --git a/src/c_src/__init__.py b/src/c_src/__init__.py
+index 8d89d81..b10b725 100644
+--- a/src/c_src/__init__.py
++++ b/src/c_src/__init__.py
+@@ -1,6 +1,16 @@
+ from torch.utils.cpp_extension import load
+ import os
++import shlex
++import torch.utils.cpp_extension as _cpp_extension
+ 
+-ca_sa = load(name="ca_sa", sources=os.path.join(os.path.dirname(__file__), "ca_sa.cpp"))
++# PyTorch 2.7's Linux JIT linker does not quote -L paths. The workspace has
++# spaces; quote only during this build without changing the algorithm or torch.
++_original_lib_path = _cpp_extension.TORCH_LIB_PATH
++try:
++    if os.name != "nt":
++        _cpp_extension.TORCH_LIB_PATH = shlex.quote(_original_lib_path)
++    ca_sa = load(name="ca_sa", sources=os.path.join(os.path.dirname(__file__), "ca_sa.cpp"))
++finally:
++    _cpp_extension.TORCH_LIB_PATH = _original_lib_path
+ 
+ __all__ = ['ca_sa']
+diff --git a/src/c_src/ca_sa.cpp b/src/c_src/ca_sa.cpp
+index 94ce21d..191de26 100644
+--- a/src/c_src/ca_sa.cpp
++++ b/src/c_src/ca_sa.cpp
+@@ -1,5 +1,9 @@
+-#include <torch/extension.h>
+-#include <torch/torch.h>
++#include <pybind11/pybind11.h>
++#include <pybind11/stl.h>
++#include <array>
++#include <set>
++#include <tuple>
++#include <stdexcept>
+ #include <iostream>
+ #include <fstream>
+ #include <vector>
+@@ -26,6 +30,7 @@
+ 
+ #define STRINGIFY(x) #x
+ #define MACRO_STRINGIFY(x) STRINGIFY(x)
++namespace py = pybind11;
+ 
+ int add(int i, int j) {
+     return i + j;
+@@ -147,6 +152,7 @@ int num_nets, num_pins;
+ vector<HardBlock> hardblocks;
+ vector<HardBlock> initblocks;
+ vector<vector<int>> nets;
++vector<double> net_weights;
+ vector<Terminal> terminals;
+ Cluster cluster_hash;
+ std::vector<int> ar_list;
+@@ -334,9 +340,17 @@ void ReadNets(std::vector<std::vector<int>> nets_list)
+ {
+     //nets = vector<vector<int>>(num_nets);
+     nets = nets_list;
++    net_weights.assign(nets.size(), 1.0);
+ 
+ }
+ 
++void ReadNetWeights(std::vector<double> weights)
++{
++    if (weights.size() != nets.size())
++        throw std::runtime_error("One weight is required per net");
++    net_weights = weights;
++}
++
+ 
+ 
+ void ReadTerminals(std::vector<std::vector<int>> terminals_list)
+@@ -880,13 +894,14 @@ Cost CalculateCost()
+     }
+ 
+     // area of current floorplan
+-    double floorplan_area = width * height;
++    double floorplan_area = static_cast<double>(width) * height;
+     // aspect ratio of current floorplan
+     double R = (double)height / width;
+ 
+     // half perimeter wire length
+     double wirelength = 0;
+-    for (const vector<int> &net : nets) {
++    for (size_t net_idx = 0; net_idx < nets.size(); ++net_idx) {
++        const vector<int> &net = nets[net_idx];
+         int x_min = width + 1, x_max = 0;
+         int y_min = height + 1, y_max = 0;
+         for (const int pin : net) {
+@@ -915,7 +930,7 @@ Cost CalculateCost()
+             }
+         }
+ 
+-        wirelength += (x_max - x_min) + (y_max - y_min);
++        wirelength += net_weights[net_idx] * ((x_max - x_min) + (y_max - y_min));
+     }
+ 
+     double preplaced_cost = 0;
+@@ -1956,6 +1971,9 @@ void go_to_min_cost_sol()
+     
+ 
+ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
++    m.def("reset_cost_normalization", []() {
++        area_norm = wl_norm = edge_norm = cluster_norm = 0;
++    }, "Reset per-problem normalization before reading a new instance");
+     m.def("initialize", &initialize, "Simulated Annealing Refinement");
+         //  py::arg("hardblocks_file"),
+         //  py::arg("nets_file"),
+@@ -2044,6 +2062,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
+ 
+     m.def("read_blocks", &ReadHardBlocks, "To read and load the block dimensions", py::arg("value"),py::arg("value"));
+     m.def("read_nets", &ReadNets, "To read and load the net connectivity", py::arg("value"));
++    m.def("read_net_weights", &ReadNetWeights, "Read weights for the previously loaded nets", py::arg("value"));
+     m.def("read_terminals", &ReadTerminals, "To read and load the terminal locations", py::arg("value"));
+ 
+ 

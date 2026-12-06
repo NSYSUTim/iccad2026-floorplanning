@@ -1,0 +1,105 @@
+diff --git a/src/trinity/floorplan/legalize/pack_lp.py b/src/trinity/floorplan/legalize/pack_lp.py
+index 8b14ba0..07f8b7a 100644
+--- a/src/trinity/floorplan/legalize/pack_lp.py
++++ b/src/trinity/floorplan/legalize/pack_lp.py
+@@ -42,6 +42,8 @@ class _PackingLP:
+         self.n = len(anchor)
+         self.anchor = anchor
+         self.pinned = inst.is_preplaced
++        # Optional contest adapter restriction; default preserves upstream behavior.
++        self.minimum_coordinate = getattr(inst, "minimum_coordinate", None)
+         self.s = max(float(inst.s), 1e-12)
+         x0, y0, x1, y1 = bounding_box(anchor)
+         self.box = (x0, y0, x1, y1)
+@@ -65,20 +67,24 @@ class _PackingLP:
+             if self.pinned[i]:
+                 X.append(self.var(self.anchor[i, 0], self.anchor[i, 0]))
+             else:
+-                X.append(self.var(x0 - self.span, x1 + self.span))
++                low = x0 - self.span if self.minimum_coordinate is None else self.minimum_coordinate
++                X.append(self.var(low, x1 + self.span))
+         for i in range(self.n):
+             if self.pinned[i]:
+                 Y.append(self.var(self.anchor[i, 1], self.anchor[i, 1]))
+             else:
+-                Y.append(self.var(y0 - self.span, y1 + self.span))
++                low = y0 - self.span if self.minimum_coordinate is None else self.minimum_coordinate
++                Y.append(self.var(low, y1 + self.span))
+         return X, Y
+ 
+     def outline_vars(self):
+         """``L, R, B, T`` and the bbox-area objective over them."""
+         x0, y0, x1, y1 = self.box
+-        L = self.var(x0 - self.span, x1 + self.span)
++        xlow = x0 - self.span if self.minimum_coordinate is None else self.minimum_coordinate
++        ylow = y0 - self.span if self.minimum_coordinate is None else self.minimum_coordinate
++        L = self.var(xlow, x1 + self.span)
+         R = self.var(x0 - self.span, x1 + self.span)
+-        B = self.var(y0 - self.span, y1 + self.span)
++        B = self.var(ylow, y1 + self.span)
+         T = self.var(y0 - self.span, y1 + self.span)
+         self.obj = self.solver.Objective()
+         self.obj.SetMinimization()
+@@ -160,7 +166,8 @@ def solve_lp(
+ 
+     pos, size = (X, Y), (w, h)
+     pin_slacks = []
+-    for key, (axis, lo, hi) in rel.items():
++    active_rel = getattr(inst, "relation_reducer", lambda r, n: r)(rel, n)
++    for key, (axis, lo, hi) in active_rel.items():
+         terms = [(pos[axis][lo], 1.0), (pos[axis][hi], -1.0)]
+         if pin_soft and pinned[lo] != pinned[hi]:
+             t = lp.slack(PIN_PENALTY / s)
+@@ -289,7 +296,8 @@ def solve_reshape_lp(
+     lp.cap_outline(L, R, B, T, outline)
+ 
+     pos, size = (X, Y), (W, H)
+-    for axis, lo, hi in rel.values():
++    active_rel = getattr(inst, "relation_reducer", lambda r, n: r)(rel, n)
++    for axis, lo, hi in active_rel.values():
+         lp.row(
+             -inf,
+             0.0,
+diff --git a/src/trinity/floorplan/legalize/scale_pack.py b/src/trinity/floorplan/legalize/scale_pack.py
+index 44be5fb..2031177 100644
+--- a/src/trinity/floorplan/legalize/scale_pack.py
++++ b/src/trinity/floorplan/legalize/scale_pack.py
+@@ -191,6 +191,8 @@ def scale_pack_legalize(
+     reshape: bool = True,
+     trust: float = 1.3,
+     outline: bool = True,
++    acceptance_objective=None,
++    relation_transform=None,
+ ) -> Placement:
+     """Legalize one layout by expansion + constraint-graph packing (module docstring).
+ 
+@@ -217,6 +219,8 @@ def scale_pack_legalize(
+     expanded, factor = expand(restored, ~pinned, cap)
+     ref = expanded if relation == "expanded" else restored
+     base = relations(ref, pinned)
++    if relation_transform is not None:
++        base = relation_transform(inst, restored, base)
+     rel = clear_outside(base, inst, ref)
+     solves = 0
+     conflict = set()
+@@ -284,10 +288,16 @@ def scale_pack_legalize(
+             cand = reshape_pass(inst, out, rel_used, abut, *reshape_args)
+             solves += 2
+             if cand is not None:
+-                before = validate(Placement(out, inst), "full_fast").score
+-                after = validate(Placement(cand, inst), "full_fast").score
+-                if after.feasible and after.cost < before.cost:
+-                    out, reshaped = cand, 1
++                if acceptance_objective is not None:
++                    # Competition adapters have no reference metrics. Keep the
++                    # shape pass, accepting with an explicitly input-only objective.
++                    if acceptance_objective(inst, cand) < acceptance_objective(inst, out):
++                        out, reshaped = cand, 1
++                else:
++                    before = validate(Placement(out, inst), "full_fast").score
++                    after = validate(Placement(cand, inst), "full_fast").score
++                    if after.feasible and after.cost < before.cost:
++                        out, reshaped = cand, 1
+ 
+     elapsed_ms = 1000 * (time.perf_counter() - t0)
+     _LAST.update(

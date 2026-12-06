@@ -1,0 +1,14 @@
+.venv/
+.venv-bundle/
+artifacts/
+.tools/
+.cache/
+data/
+models/
+vendor/
+tmp/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tar.gz
+

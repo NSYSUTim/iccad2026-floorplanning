@@ -1,0 +1,137 @@
+{
+  "experiment": "joint_direct_native_d192_val100",
+  "official_local_score": 1.0996409495859885,
+  "num_cases": 100,
+  "feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 177.17734956741333,
+  "mean_hpwl_gap": 0.020369588723167045,
+  "mean_area_gap": 0.035766413139429666,
+  "mean_soft_violation": 0.03040522792421872,
+  "zero_soft_violation_cases": 52,
+  "cases_cost_at_most_1_1": 70,
+  "cases_cost_above_2": 2,
+  "worst_cost_cases": [
+    {
+      "test_id": 63,
+      "block_count": 84,
+      "cost": 2.789500870566257,
+      "hpwl_gap": 0.484126463659729,
+      "area_gap": 1.1613167245535068,
+      "violations_relative": 0.2127659574468085
+    },
+    {
+      "test_id": 90,
+      "block_count": 111,
+      "cost": 2.4960210644617917,
+      "hpwl_gap": 0.05723938040213435,
+      "area_gap": 0.21318390270708318,
+      "violations_relative": 0.3939393939393939
+    },
+    {
+      "test_id": 58,
+      "block_count": 79,
+      "cost": 1.8202814582385898,
+      "hpwl_gap": 0.07836024878715078,
+      "area_gap": 0.18295777777703484,
+      "violations_relative": 0.23809523809523808
+    },
+    {
+      "test_id": 2,
+      "block_count": 23,
+      "cost": 1.5875178234961453,
+      "hpwl_gap": 0.14361221129349397,
+      "area_gap": 0.21723977111519874,
+      "violations_relative": 0.14814814814814814
+    },
+    {
+      "test_id": 22,
+      "block_count": 43,
+      "cost": 1.486702749583287,
+      "hpwl_gap": 0.18962168870261592,
+      "area_gap": 0.3153548212309926,
+      "violations_relative": 0.08571428571428572
+    },
+    {
+      "test_id": 47,
+      "block_count": 68,
+      "cost": 1.293297724980499,
+      "hpwl_gap": 0.0878616642745527,
+      "area_gap": 0.17585766068920017,
+      "violations_relative": 0.06666666666666667
+    },
+    {
+      "test_id": 62,
+      "block_count": 83,
+      "cost": 1.288095067797678,
+      "hpwl_gap": 0.08550100809484025,
+      "area_gap": 0.1297555396366733,
+      "violations_relative": 0.07547169811320754
+    },
+    {
+      "test_id": 27,
+      "block_count": 48,
+      "cost": 1.2582415139771443,
+      "hpwl_gap": 0.11364555418493352,
+      "area_gap": 0.157531448134918,
+      "violations_relative": 0.05128205128205128
+    },
+    {
+      "test_id": 24,
+      "block_count": 45,
+      "cost": 1.2523582130883029,
+      "hpwl_gap": 0.06199886637011234,
+      "area_gap": 0.10928444862364498,
+      "violations_relative": 0.07142857142857142
+    },
+    {
+      "test_id": 66,
+      "block_count": 87,
+      "cost": 1.2435627623611658,
+      "hpwl_gap": 0.057232457231181234,
+      "area_gap": 0.06215611104028288,
+      "violations_relative": 0.08
+    },
+    {
+      "test_id": 79,
+      "block_count": 100,
+      "cost": 1.2331782561238485,
+      "hpwl_gap": 0.056276492676958105,
+      "area_gap": 0.1551793616705825,
+      "violations_relative": 0.05454545454545454
+    },
+    {
+      "test_id": 42,
+      "block_count": 63,
+      "cost": 1.2318728539232895,
+      "hpwl_gap": 0.007900913374997438,
+      "area_gap": 0.07761480309482226,
+      "violations_relative": 0.08333333333333333
+    }
+  ],
+  "stage_seconds": {
+    "initialize_seconds": 74.43428640032653,
+    "refine_seconds": 0.421436499862466,
+    "legalize_seconds": 100.45162209979026
+  },
+  "shelf_fallback_cases": 0,
+  "legalizer_rungs": {
+    "4": 1
+  },
+  "direct": {
+    "statuses": {
+      "optimal": 99,
+      "PrimalInfeasible": 1
+    },
+    "lp_fallbacks": 1
+  },
+  "comparison": {
+    "experiment": "joint_direct_d192_val100",
+    "shared_cases": 100,
+    "same_complete_case_set": true,
+    "previous_official_local_score": 1.1003932321968142,
+    "cost_better": 3,
+    "cost_worse": 2,
+    "cost_equal": 95
+  }
+}

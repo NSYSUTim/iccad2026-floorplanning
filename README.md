@@ -1,3 +1,18 @@
+# ICCAD 2026 Problem C：研究現況與題目導讀
+
+**最新研究快照（2026-12-06）**：請先讀 [研究摘要／給其他 AI 的審查說明](RESEARCH_BRIEF.md)，再看 [最新程式與重跑說明](research/README.md)。
+
+- 最新固定求解器：[optimizer.py](research/optimizer.py)；模型沿用 Trinity d192，新增幾何最佳化與修補，沒有重訓模型。
+- 公開驗證 100/100 硬限制合法，官方本機成本 **1.0409669612436605**；51 題軟限制全滿足，49 題仍有違規。
+- 相同模型的精確面積修補對照：**1.082592 → 1.040967**，5 題改善、95 題相同、0 題退步。
+- [官方入口驗證](research/results/official_entrypoint_val100/verification.json)、[完整逐題結果](research/results/joint_exact_native_val100/official_result.json)、[對照圖](research/results/figures/layout111_exact_area.png)。
+- **尚未證明追平或超越競賽前三名。** 目前是公開驗證集、CPU、本機 R=1；前三名是隱藏測試集、官方 A100、正式時間因子。總分與總時間不能還原逐題中位數。
+- 官方提供 1M 訓練、100 公開驗證與 100 隱藏測試；目前主要評估範圍是公開 100 題，不是資料總共只有 100 題。
+
+以下保留早期官方 SA 三題導讀，與上面的最新研究成果分開閱讀。
+
+---
+
 # ICCAD 2026 Problem C：從輸入資料讀懂 B*-Tree + SA
 
 這是一份中文入門導讀，搭配 **Intel 官方 B*-Tree + 模擬退火（SA）範例的實際結果**。

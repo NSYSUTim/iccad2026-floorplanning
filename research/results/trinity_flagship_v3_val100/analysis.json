@@ -1,0 +1,84 @@
+{
+  "total_score": 2.0350134925991705,
+  "feasible": 100,
+  "cost_over_2": 41,
+  "cost_at_most_1_1": 22,
+  "legalizer_rungs": {
+    "2": 10,
+    "3": 23,
+    "4": 35,
+    "1": 7,
+    "5": 25
+  },
+  "largest_weighted_excess_cases": [
+    {
+      "test_id": 99,
+      "block_count": 120,
+      "cost": 2.4626361038326463,
+      "hpwl_gap": 0.6116565666693629,
+      "area_gap": 0.935056701687622,
+      "violations_relative": 0.16417910447761194
+    },
+    {
+      "test_id": 95,
+      "block_count": 116,
+      "cost": 3.038513794135446,
+      "hpwl_gap": 1.7486103342016843,
+      "area_gap": 1.0201741652190432,
+      "violations_relative": 0.12121212121212122
+    },
+    {
+      "test_id": 98,
+      "block_count": 119,
+      "cost": 2.5485596125551475,
+      "hpwl_gap": 0.7159357377540257,
+      "area_gap": 1.0311680361458964,
+      "violations_relative": 0.15384615384615385
+    },
+    {
+      "test_id": 97,
+      "block_count": 118,
+      "cost": 2.398447886354419,
+      "hpwl_gap": 0.9380698464656039,
+      "area_gap": 0.8605418667475392,
+      "violations_relative": 0.11666666666666667
+    },
+    {
+      "test_id": 89,
+      "block_count": 110,
+      "cost": 3.015112007040301,
+      "hpwl_gap": 1.22984077049666,
+      "area_gap": 0.9049042771413195,
+      "violations_relative": 0.18867924528301888
+    },
+    {
+      "test_id": 88,
+      "block_count": 109,
+      "cost": 2.836272546214069,
+      "hpwl_gap": 0.8400671400803915,
+      "area_gap": 1.0354747901601402,
+      "violations_relative": 0.19047619047619047
+    },
+    {
+      "test_id": 90,
+      "block_count": 111,
+      "cost": 2.3586262505144386,
+      "hpwl_gap": 0.3312228635425916,
+      "area_gap": 0.9479465712720581,
+      "violations_relative": 0.18181818181818182
+    },
+    {
+      "test_id": 86,
+      "block_count": 107,
+      "cost": 2.484380923424183,
+      "hpwl_gap": 0.7758996239820914,
+      "area_gap": 0.5547610459374337,
+      "violations_relative": 0.2
+    }
+  ],
+  "stage_seconds": {
+    "initialize_seconds": 376.4257225001347,
+    "refine_seconds": 708.0451070002164,
+    "legalize_seconds": 157.05366409983253
+  }
+}
