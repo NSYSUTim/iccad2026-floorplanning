@@ -1,0 +1,95 @@
+Windows fatal exception: code 0xc0000008
+
+Current thread 0x0000b678 (most recent call first):
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1321 in create_module
+  File "<frozen importlib._bootstrap>", line 813 in module_from_spec
+  File "<frozen importlib._bootstrap>", line 921 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1432 in _handle_fromlist
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\scs\__init__.py", line 19 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\solvers\conic_solvers\scs_conif.py", line 131 in import_solver
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\solvers\solver.py", line 120 in is_installed
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\solvers\defines.py", line 124 in <genexpr>
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\solvers\defines.py", line 122 in installed_solvers
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\solvers\defines.py", line 129 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1432 in _handle_fromlist
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\problems\problem_form.py", line 52 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\solvers\solving_chain.py", line 15 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\reductions\__init__.py", line 29 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\problems\problem.py", line 40 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\cvxpy\__init__.py", line 60 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 1027 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1340 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1369 in _find_and_load
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\solvers\joint_socp.py", line 24 in solve_cvxpy
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\solvers\joint_socp.py", line 128 in repair_joint
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\tests\test_joint_repair.py", line 23 in test_joint_shape_repair_keeps_anchors_and_exact_soft_areas
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\python.py", line 187 in pytest_pyfunc_call
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\python.py", line 1798 in runtest
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\runner.py", line 184 in pytest_runtest_call
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\runner.py", line 250 in <lambda>
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\runner.py", line 361 in from_call
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\runner.py", line 249 in call_and_report
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\runner.py", line 139 in runtestprotocol
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\runner.py", line 118 in pytest_runtest_protocol
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\_pytest\main.py", line 411 in pytest_runtestloop
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\0402t\\u684c\u9762\2026 ICCAD Problem C\.venv\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+...............................                                          [100%]
+============================== warnings summary ===============================
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:488
+  <frozen importlib._bootstrap>:488: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+31 passed, 3 warnings in 44.36s

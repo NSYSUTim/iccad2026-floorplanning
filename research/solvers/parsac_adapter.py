@@ -23,6 +23,9 @@ def decode_engine_positions(raw, units):
 
 
 class PARSACOptimizer(TrinityPriorOptimizer):
+    worker_script = "scripts/parsac_worker.py"
+    lock_mib_shapes = False
+
     def __init__(self, verbose=False):
         super().__init__(verbose)
         if os.name != "nt":
@@ -31,7 +34,7 @@ class PARSACOptimizer(TrinityPriorOptimizer):
         linux_root = "/mnt/" + ROOT.drive[0].lower() + ROOT.as_posix()[2:]
         self.worker = subprocess.Popen(
             [r"C:\Windows\System32\wsl.exe", "-d", "Ubuntu", "--cd", str(ROOT), "--",
-             linux_root + "/.venv-parsac/bin/python", "-u", "scripts/parsac_worker.py"],
+             linux_root + "/.venv-parsac/bin/python", "-u", self.worker_script],
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.log,
             text=True, encoding="utf-8", bufsize=1,
             creationflags=subprocess.CREATE_NO_WINDOW)
@@ -59,11 +62,21 @@ class PARSACOptimizer(TrinityPriorOptimizer):
         # The original engine uses integer geometry. It is an initializer only;
         # the common correction pipeline restores exact areas and immutable inputs.
         initial = shelf_fallback(inst)
+        locked = inst.is_fixed | inst.is_preplaced
+        if self.lock_mib_shapes:
+            locked = locked.copy()
+            for group in np.unique(inst.mib_id[inst.mib_id > 0]):
+                members = np.flatnonzero(inst.mib_id == group)
+                if len(members) > 1 and np.ptp(inst.area_targets[members]) < 1e-8:
+                    anchors = members[locked[members]]
+                    first = anchors[0] if len(anchors) else members[0]
+                    initial[members, 2:] = initial[first, 2:]
+                    locked[members] = True
         units = min(100.0, np.sqrt((2**30) / max(float(np.prod(initial[:, 2:], axis=1).sum()), 1)))
         sizes = np.maximum(1, np.rint(initial[:, 2:] * units)).astype(int)
         positions = np.maximum(0, np.rint(inst.target_positions[:, :2] * units)).astype(int)
         blocks = [[int(sizes[i, 0]), int(sizes[i, 1]), int(inst.boundary_code[i]),
-                   int(inst.cluster_id[i]), 0, int(inst.is_fixed[i] or inst.is_preplaced[i]),
+                   int(inst.cluster_id[i]), 0, int(locked[i]),
                    int(inst.is_preplaced[i]), int(positions[i, 0]), int(positions[i, 1])]
                   for i in range(inst.block_count)]
         nets = [[int(i), int(j)] for i, j, _ in inst.b2b]

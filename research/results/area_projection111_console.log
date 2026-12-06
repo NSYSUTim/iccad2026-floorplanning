@@ -1,0 +1,28 @@
+{
+  "stage": "results/joint_direct_native_d192_val100/stages/case_0091_n111.npz",
+  "core": {
+    "backend": "clarabel_native",
+    "native_status": "Solved",
+    "status": "optimal",
+    "seconds": 0.14394700003322214,
+    "build_expression_seconds": 0.01427069999044761,
+    "solve_seconds": 0.1151226,
+    "objective": 2.3628959950605624,
+    "variables": 1018,
+    "rows": 3404,
+    "matrix_nonzeros": 6943
+  },
+  "area_ratio_max": 1.999999431285341,
+  "area_ratio_mean": 1.078439011195748,
+  "area_ratio_above_1_01": 11,
+  "capacity_contacts": {
+    "edges": 31,
+    "gap_above_1e_5": 1,
+    "orthogonal_overlap_missing": 0
+  },
+  "projected_contacts": {
+    "edges": 31,
+    "gap_above_1e_5": 7,
+    "orthogonal_overlap_missing": 0
+  }
+}

@@ -45,6 +45,7 @@ def main() -> int:
     parser.add_argument("--no-relation-reduction", action="store_true")
     parser.add_argument("--relation-reduction", action="store_true", help="Experimental; off by default")
     parser.add_argument("--parsac-steps", type=int, default=1000)
+    parser.add_argument("--wire-weight", type=float, default=0., help="Experimental conic HPWL term; off by default")
     args = parser.parse_args()
 
     for name, path in {
@@ -63,6 +64,7 @@ def main() -> int:
         parser.error("Choose only one relation-reduction option")
     os.environ["FLOORPLAN_REDUCE_RELATIONS"] = "1" if args.relation_reduction else "0"
     os.environ["FLOORPLAN_PARSAC_STEPS"] = str(args.parsac_steps)
+    os.environ["FLOORPLAN_WIRE_WEIGHT"] = str(args.wire_weight)
     os.environ["FLOORPLAN_REFINE_STEPS"] = str(args.refine_steps)
     os.environ["FLOORPLAN_SAMPLING_STEPS"] = str(args.sampling_steps)
     os.environ["FLOORPLAN_SOCP_BACKEND"] = args.socp_backend
@@ -101,6 +103,7 @@ def main() -> int:
     stage_destination.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(upstream_stage, stage_destination)
     for source in (ROOT / "scripts/parsac_worker.py",
+                   ROOT / "scripts/parsac_staged_worker.py",
                    ROOT / "vendor/parsac/src/c_src/__init__.py",
                    ROOT / "vendor/parsac/src/c_src/ca_sa.cpp"):
         dest = result_dir / "source_snapshot" / source.relative_to(ROOT)

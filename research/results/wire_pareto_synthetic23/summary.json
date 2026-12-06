@@ -1,0 +1,20 @@
+{
+  "benchmark": "Independent synthetic guillotine-partition stress test; not contest data/scores",
+  "settings": {
+    "name": "wire_pareto_synthetic23",
+    "optimizer": "solvers/joint_wire_polish.py",
+    "model_dir": "models/Trinity/d192",
+    "relation_reduction": true,
+    "socp_backend": "native",
+    "repair_topology": true,
+    "topology_policy": "raw",
+    "polish_steps": 2,
+    "polish_min_violation": 0.1,
+    "polish_min_area_ratio": 1.01
+  },
+  "cases": 23,
+  "hard_feasible": 23,
+  "nonnegative_finite": 23,
+  "unchanged_inputs": 23,
+  "total_solve_seconds": 62.453561699891
+}

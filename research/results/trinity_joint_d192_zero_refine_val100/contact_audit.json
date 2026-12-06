@@ -1,0 +1,1716 @@
+{
+  "experiment": "trinity_joint_d192_zero_refine_val100",
+  "cases": [
+    {
+      "n": 21,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 7.105427357601002e-15
+    },
+    {
+      "n": 22,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 6.441709388127492e-10
+    },
+    {
+      "n": 23,
+      "before": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.07506250357892e-08
+    },
+    {
+      "n": 24,
+      "before": {
+        "boundary": 7,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 7,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 4.9649173661237e-13
+    },
+    {
+      "n": 25,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.3855583347321954e-13
+    },
+    {
+      "n": 26,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 27,
+      "before": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 28,
+      "before": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 29,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 30,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 31,
+      "before": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.0872541856297175e-08
+    },
+    {
+      "n": 32,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 7.105427357601002e-15
+    },
+    {
+      "n": 33,
+      "before": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 4.1420662455493584e-09
+    },
+    {
+      "n": 34,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 35,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.9895196601282805e-13
+    },
+    {
+      "n": 36,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 37,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.7905676941154525e-12
+    },
+    {
+      "n": 38,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 39,
+      "before": {
+        "boundary": 1,
+        "grouping": 5,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.5001596409547346e-08
+    },
+    {
+      "n": 40,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 41,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 42,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 43,
+      "before": {
+        "boundary": 2,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 2,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 44,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 45,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.4776625195954693e-11
+    },
+    {
+      "n": 46,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.269810923076875e-10
+    },
+    {
+      "n": 47,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 48,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 49,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 50,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.714717588034546e-10
+    },
+    {
+      "n": 51,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.197442310920451e-13
+    },
+    {
+      "n": 52,
+      "before": {
+        "boundary": 2,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 2,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.4566863149620985e-08
+    },
+    {
+      "n": 53,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.122970492266177e-09
+    },
+    {
+      "n": 54,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 9.820922741710092e-09
+    },
+    {
+      "n": 55,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.399722826533889e-08
+    },
+    {
+      "n": 56,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 7.790390554873738e-11
+    },
+    {
+      "n": 57,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.8321484652215076e-08
+    },
+    {
+      "n": 58,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 59,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.7053025658242404e-13
+    },
+    {
+      "n": 60,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 61,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 62,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 63,
+      "before": {
+        "boundary": 6,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 6,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 64,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 65,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 7.105427357601002e-15
+    },
+    {
+      "n": 66,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.1156174650750472e-08
+    },
+    {
+      "n": 67,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.1482738194199555e-08
+    },
+    {
+      "n": 68,
+      "before": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.842170943040401e-14
+    },
+    {
+      "n": 69,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.694822225952521e-13
+    },
+    {
+      "n": 70,
+      "before": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.9349357671671896e-09
+    },
+    {
+      "n": 71,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 72,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 73,
+      "before": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 8.299043230408643e-09
+    },
+    {
+      "n": 74,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.3675283955526538e-11
+    },
+    {
+      "n": 75,
+      "before": {
+        "boundary": 0,
+        "grouping": 6,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 4.0367879705627274e-08
+    },
+    {
+      "n": 76,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 9.819700608204585e-12
+    },
+    {
+      "n": 77,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.552713678800501e-15
+    },
+    {
+      "n": 78,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 79,
+      "before": {
+        "boundary": 2,
+        "grouping": 8,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 2,
+        "grouping": 8,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 80,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.694822225952521e-13
+    },
+    {
+      "n": 81,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.410605131648481e-13
+    },
+    {
+      "n": 82,
+      "before": {
+        "boundary": 2,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 2,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.280866446355503e-07
+    },
+    {
+      "n": 83,
+      "before": {
+        "boundary": 0,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 84,
+      "before": {
+        "boundary": 6,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 6,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.842170943040401e-14
+    },
+    {
+      "n": 85,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 86,
+      "before": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 8.676451557221299e-09
+    },
+    {
+      "n": 87,
+      "before": {
+        "boundary": 0,
+        "grouping": 7,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.095948386544478e-09
+    },
+    {
+      "n": 88,
+      "before": {
+        "boundary": 2,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 2,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 89,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.552713678800501e-15
+    },
+    {
+      "n": 90,
+      "before": {
+        "boundary": 2,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 2,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.303164130054938e-09
+    },
+    {
+      "n": 91,
+      "before": {
+        "boundary": 1,
+        "grouping": 4,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 7.10438854412132e-08
+    },
+    {
+      "n": 92,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 93,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.842170943040401e-14
+    },
+    {
+      "n": 94,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 95,
+      "before": {
+        "boundary": 7,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 7,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.684341886080802e-14
+    },
+    {
+      "n": 96,
+      "before": {
+        "boundary": 1,
+        "grouping": 6,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.712231944064115e-08
+    },
+    {
+      "n": 97,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.842170943040401e-14
+    },
+    {
+      "n": 98,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 99,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 100,
+      "before": {
+        "boundary": 0,
+        "grouping": 6,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.2734703009064106e-09
+    },
+    {
+      "n": 101,
+      "before": {
+        "boundary": 0,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.632881883040227e-07
+    },
+    {
+      "n": 102,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 103,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.552713678800501e-13
+    },
+    {
+      "n": 104,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.842170943040401e-14
+    },
+    {
+      "n": 105,
+      "before": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 3,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 8.100187187665142e-13
+    },
+    {
+      "n": 106,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 107,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4210854715202004e-14
+    },
+    {
+      "n": 108,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 3.979039320256561e-13
+    },
+    {
+      "n": 109,
+      "before": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 5.382366197181909e-08
+    },
+    {
+      "n": 110,
+      "before": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 7.105427357601002e-15
+    },
+    {
+      "n": 111,
+      "before": {
+        "boundary": 8,
+        "grouping": 6,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 8,
+        "grouping": 6,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 112,
+      "before": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 113,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 1.4495071809506044e-12
+    },
+    {
+      "n": 114,
+      "before": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 115,
+      "before": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.842170943040401e-14
+    },
+    {
+      "n": 116,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 6.223984385655967e-07
+    },
+    {
+      "n": 117,
+      "before": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 0.0
+    },
+    {
+      "n": 118,
+      "before": {
+        "boundary": 0,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 0,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 6.547480424501373e-08
+    },
+    {
+      "n": 119,
+      "before": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 2,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 2.4868995751603507e-13
+    },
+    {
+      "n": 120,
+      "before": {
+        "boundary": 1,
+        "grouping": 1,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped": {
+        "boundary": 1,
+        "grouping": 0,
+        "mib": 0,
+        "hard_feasible": true
+      },
+      "snapped_valid": true,
+      "max_coordinate_change": 9.586793296989526e-07
+    }
+  ],
+  "before_totals": {
+    "boundary": 65,
+    "grouping": 160,
+    "mib": 0
+  },
+  "snapped_totals": {
+    "boundary": 65,
+    "grouping": 95,
+    "mib": 0
+  },
+  "invalid_snapped_cases": []
+}

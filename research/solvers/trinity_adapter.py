@@ -172,7 +172,7 @@ def shelf_fallback(inst):
     return boxes
 
 
-def nonnegative_repack(inst, boxes):
+def nonnegative_repack(inst, boxes, repair_topology=False):
     """Keep the legalized topology but enforce physical nonnegative coordinates."""
     if np.min(boxes[:, :2]) >= 0:
         return boxes
@@ -194,7 +194,13 @@ def nonnegative_repack(inst, boxes):
             solver.Add(d >= v - float(boxes[i, axis]))
             solver.Add(d >= float(boxes[i, axis]) - v)
             solver.Objective().SetCoefficient(d, 1)
-    for axis, lo, hi in relations(boxes, inst.is_preplaced).values():
+    rel = relations(boxes, inst.is_preplaced)
+    if repair_topology:
+        from solvers.topology_repair import repair_relations
+        rel = repair_anchor_relations(inst, boxes, rel)
+        rel, _ = repair_relations(inst, boxes, rel, trust=1., max_states=256, max_depth=12, seconds=1.)
+        rel = reduce_relations(rel, inst.block_count)
+    for axis, lo, hi in rel.values():
         solver.Add(coords[axis][lo] + float(boxes[lo, axis + 2]) <= coords[axis][hi])
     solver.Objective().SetMinimization()
     if solver.Solve() not in (solver.OPTIMAL, solver.FEASIBLE):

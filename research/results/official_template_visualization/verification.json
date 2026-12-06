@@ -1,0 +1,15 @@
+{
+  "read_only_sources_sha256": {
+    "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\results\\official_template_smoke\\official_result.json": "2d8af7502e12790c58d7a81617636c0151cb82c1fbc9f2d2cf64a29505dee834",
+    "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\vendor\\FloorSet\\iccad2026contest\\optimizer_template.py": "24bb34ad4935a671c23abee33de7780956212787de57a9652fce66c41de638e3",
+    "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\vendor\\FloorSet\\iccad2026contest\\iccad2026_evaluate.py": "76d8690728697eac9632654bc4b28b8fa21703082ca0490ac6bf6c2166cea797"
+  },
+  "optimizer_executed": false,
+  "all_saved_metrics_reproduced": true,
+  "diagnostic_counts_match_official": true,
+  "test_ids": [
+    0,
+    39,
+    99
+  ]
+}

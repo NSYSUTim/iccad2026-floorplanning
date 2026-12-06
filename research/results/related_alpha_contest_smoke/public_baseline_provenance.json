@@ -1,0 +1,24 @@
+{
+  "code_revision": "9ae9048a23f26fcc956116e66322e7b1a6c52b4c",
+  "weights_revision": "7fb3af03c0b73568fa0c327d329a2f5399705592",
+  "weight_name": "direct_transformer_loss_5.6719_epoch_364.pt",
+  "weights_sha256": "61ef52e30e8a3e4de197a46454485c0a1034df77094c55e57354c85e48901e08",
+  "source_url": "https://huggingface.co/datasets/ZFTurbo/ICCAD-Contest-2026-The-FloorSet-Challenge-Weights/resolve/7fb3af03c0b73568fa0c327d329a2f5399705592/direct_transformer_loss_5.6719_epoch_364.pt",
+  "method": "Alpha-FloorPlan upstream contest entry",
+  "checkpoints": 1,
+  "adam_steps": 400,
+  "threads": 1,
+  "algorithm_changes": [],
+  "interface_changes": [
+    "Clone tensors to protect caller inputs"
+  ],
+  "reference_inputs": "No ground truth or reference metrics; unchanged upstream dummy normalization",
+  "source_sha256": {
+    "op_src.py": "3dd71277f24f860be8a45e5d7684a5afd5c6b104c107afcced8e14f4fae47aa5",
+    "input_only_optimizer.py": "d6d11e6448a1c0d433e08ad6c431928f8a0e83bbae6d5944405c093ae7f55e20",
+    "README.md": "c06ec28a5218447cabbd477fecca59fccd22eceb63af99494f120ea63ffa9030",
+    "LICENSE": "f078564487a630a244eb3f7626b64b19056aab5c35737d696ee7f57609e749aa",
+    "provenance.json": "11b819d6ae6ae6498508be8e9508192ccbd36ed9601e9f8ef6418a03640bddbf"
+  },
+  "timing": "Concurrent study run; not a speed comparison"
+}

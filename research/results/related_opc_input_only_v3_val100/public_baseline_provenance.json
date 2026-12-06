@@ -1,0 +1,19 @@
+{
+  "upstream": "https://github.com/Lawrence-eth/opc-eda-2026",
+  "revision": "1718513378918c2bb60b2adaeb2bf6668dbc6450",
+  "downloaded_on": "2026-12-06 Asia/Taipei",
+  "source_files_sha256": {
+    "dissect.py": "f23a70c059c2e1027277540a32c5799f3cfc5eec0053ec121f669745753fd988",
+    "input_only_optimizer.py": "874ae7bcfe3c4d9c41953df8a03617c3724b8a244366af58786a7179eadddbbd",
+    "my_optimizer.py": "8e60a54f899e2a2271149a21ad2fac380ca168d7db9d40169671dd7c28a12fd7",
+    "sequence_pair_sa.py": "5f09899e8feb8a02c7e00e288993ea20dd439218eb827d38b514c268ad418a4c",
+    "topology_polish.py": "a9b5e831a661f68957deb791f881e820bd44961d5d418003560bcef6b2556078"
+  },
+  "adapter": "Read-through output logging; no geometry modifications. OPC optional reference-baseline file lookup disabled.",
+  "protocol": "Unmodified Intel evaluator; public 100 cases; R=1; desktop single measurement; no equal-budget timing claim.",
+  "environment": {
+    "python": "3.13.18 (main, Dec  1 2026, 16:01:25) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "reproduction_limit": "Windows CPU environment differs from author platform and some dependency patch versions; no claim of identical author environment."
+}

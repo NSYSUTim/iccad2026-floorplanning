@@ -1,0 +1,2 @@
+test_id,block_count,is_feasible,hpwl_gap,area_gap,violations_relative,runtime_seconds,cost,error
+2,23,True,1.537932503571132,0.7294378424087008,0.6666666666666666,0.2014162540435791,8.094492938133367,

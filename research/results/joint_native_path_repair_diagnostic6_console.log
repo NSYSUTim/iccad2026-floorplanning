@@ -1,0 +1,24 @@
+{"experiment": "joint_native_path_repair_diagnostic6", "cases": "0,3,39,63,90,99", "seed": 20261206, "torch": "2.15.0+cpu", "cuda": false}
+Loading validation dataset...
+Loaded 100 validation cases
+
+Evaluating:   0%|          | 0/6 [00:00<?, ?it/s]
+Evaluating:  17%|█▋        | 1/6 [00:02<00:10,  2.10s/it]
+Evaluating:  33%|███▎      | 2/6 [00:05<00:11,  2.91s/it]
+Evaluating:  50%|█████     | 3/6 [00:06<00:06,  2.17s/it]
+Evaluating:  67%|██████▋   | 4/6 [00:08<00:04,  2.04s/it]
+Evaluating:  83%|████████▎ | 5/6 [00:11<00:02,  2.35s/it]
+Evaluating: 100%|██████████| 6/6 [00:18<00:00,  3.73s/it]
+Evaluating: 100%|██████████| 6/6 [00:18<00:00,  3.00s/it]
+
+NOTE: Local runtime scores use RuntimeFactor=1.0 (neutral).
+      Official scores reflect per-test-case cross-submission medians.
+{
+  "total_score": 1.4955850851084187,
+  "num_tests": 6,
+  "num_feasible": 6,
+  "avg_cost": 1.3586651194110468,
+  "avg_runtime": 2.521227757136027,
+  "total_solve_seconds": 15.127366542816162,
+  "errors": 0
+}

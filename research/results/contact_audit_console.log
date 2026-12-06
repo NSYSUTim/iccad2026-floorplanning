@@ -1,0 +1,14 @@
+{
+  "experiment": "trinity_joint_d192_zero_refine_val100",
+  "before_totals": {
+    "boundary": 65,
+    "grouping": 160,
+    "mib": 0
+  },
+  "snapped_totals": {
+    "boundary": 65,
+    "grouping": 95,
+    "mib": 0
+  },
+  "invalid_snapped_cases": []
+}

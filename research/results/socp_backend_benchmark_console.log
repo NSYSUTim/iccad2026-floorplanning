@@ -1,0 +1,26 @@
+[
+  {
+    "n": 21,
+    "cvxpy_median_wall_seconds": 0.18274959997506812,
+    "cvxpy_median_cpu_seconds": 0.171875,
+    "native_median_wall_seconds": 0.01407079998170957,
+    "native_median_cpu_seconds": 0.015625,
+    "backend_wall_speed_ratio": 12.987861401812385
+  },
+  {
+    "n": 60,
+    "cvxpy_median_wall_seconds": 0.30569279997143894,
+    "cvxpy_median_cpu_seconds": 0.3125,
+    "native_median_wall_seconds": 0.06751810002606362,
+    "native_median_cpu_seconds": 0.078125,
+    "backend_wall_speed_ratio": 4.527568161032881
+  },
+  {
+    "n": 120,
+    "cvxpy_median_wall_seconds": 0.7714257999905385,
+    "cvxpy_median_cpu_seconds": 0.71875,
+    "native_median_wall_seconds": 0.327820599952247,
+    "native_median_cpu_seconds": 0.3125,
+    "backend_wall_speed_ratio": 2.353195010023503
+  }
+]

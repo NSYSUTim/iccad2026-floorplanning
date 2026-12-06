@@ -1,0 +1,22 @@
+{
+  "note": "Calculated source predicate versus original official geometry checker; no native call.",
+  "source": "vendor\\parsac\\src\\c_src\\ca_sa.cpp",
+  "source_sha256": "961e239237494e9815a3d21c84316ad24ab81bffca88c287469396f08109e752",
+  "cases": [
+    {
+      "case": "positive_length_edge",
+      "source_predicate_connects": true,
+      "official_grouping_v_relative": 0.0
+    },
+    {
+      "case": "corner_only",
+      "source_predicate_connects": true,
+      "official_grouping_v_relative": 1.0
+    },
+    {
+      "case": "separated",
+      "source_predicate_connects": false,
+      "official_grouping_v_relative": 1.0
+    }
+  ]
+}

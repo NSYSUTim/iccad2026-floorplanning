@@ -1,0 +1,49 @@
+[
+  {
+    "n": 21,
+    "cvxpy_median_wall_seconds": 0.24455569998826832,
+    "cvxpy_median_cpu_seconds": 0.203125,
+    "native_median_wall_seconds": 0.015362099977210164,
+    "native_median_cpu_seconds": 0.015625,
+    "native_reduced_median_wall_seconds": 0.015040199970826507,
+    "native_reduced_median_cpu_seconds": 0.015625,
+    "backend_wall_speed_ratio": 15.919418591928789,
+    "native_reduction_wall_speed_ratio": 1.0214026413882826
+  },
+  {
+    "n": 60,
+    "cvxpy_median_wall_seconds": 0.35741380002582446,
+    "cvxpy_median_cpu_seconds": 0.265625,
+    "native_median_wall_seconds": 0.07774440001230687,
+    "native_median_cpu_seconds": 0.0625,
+    "native_reduced_median_wall_seconds": 0.0500577999628149,
+    "native_reduced_median_cpu_seconds": 0.046875,
+    "backend_wall_speed_ratio": 4.597293180849633,
+    "native_reduction_wall_speed_ratio": 1.5530926263251437
+  },
+  {
+    "n": 120,
+    "cvxpy_median_wall_seconds": 1.105554400011897,
+    "cvxpy_median_cpu_seconds": 0.734375,
+    "native_median_wall_seconds": 0.3665083000087179,
+    "native_median_cpu_seconds": 0.359375,
+    "native_reduced_median_wall_seconds": 0.1451977000106126,
+    "native_reduced_median_cpu_seconds": 0.125,
+    "backend_wall_speed_ratio": 3.0164511962910523,
+    "native_reduction_wall_speed_ratio": 2.524201829518853
+  }
+]
+{
+  "experiment": "joint_direct_native_d192_val100",
+  "before_totals": {
+    "boundary": 43,
+    "grouping": 94,
+    "mib": 0
+  },
+  "snapped_totals": {
+    "boundary": 43,
+    "grouping": 99,
+    "mib": 0
+  },
+  "invalid_snapped_cases": []
+}

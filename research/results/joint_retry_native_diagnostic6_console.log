@@ -1,0 +1,24 @@
+{"experiment": "joint_retry_native_d192_diagnostic6", "cases": "0,3,39,63,90,99", "seed": 20261206, "torch": "2.15.0+cpu", "cuda": false}
+Loading validation dataset...
+Loaded 100 validation cases
+
+Evaluating:   0%|          | 0/6 [00:00<?, ?it/s]
+Evaluating:  17%|█▋        | 1/6 [00:00<00:04,  1.14it/s]
+Evaluating:  33%|███▎      | 2/6 [00:01<00:03,  1.17it/s]
+Evaluating:  50%|█████     | 3/6 [00:03<00:03,  1.05s/it]
+Evaluating:  67%|██████▋   | 4/6 [00:05<00:03,  1.79s/it]
+Evaluating:  83%|████████▎ | 5/6 [00:10<00:02,  2.97s/it]
+Evaluating: 100%|██████████| 6/6 [00:19<00:00,  4.85s/it]
+Evaluating: 100%|██████████| 6/6 [00:19<00:00,  3.25s/it]
+
+NOTE: Local runtime scores use RuntimeFactor=1.0 (neutral).
+      Official scores reflect per-test-case cross-submission medians.
+{
+  "total_score": 1.5443410549397967,
+  "num_tests": 6,
+  "num_feasible": 6,
+  "avg_cost": 1.7539023865165364,
+  "avg_runtime": 2.9103084802627563,
+  "total_solve_seconds": 17.461850881576538,
+  "errors": 0
+}

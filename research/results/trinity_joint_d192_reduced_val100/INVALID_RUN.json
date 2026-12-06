@@ -1,0 +1,4 @@
+{
+  "invalid": true,
+  "reason": "Interrupted: NumPy int64 reachability shifts could overflow above node 63. Do not use partial results. Fixed by explicit Python int indices."
+}

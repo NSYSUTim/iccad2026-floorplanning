@@ -1,0 +1,18 @@
+Loading validation dataset...
+Loaded 100 validation cases
+Evaluating:   0%|          | 0/1 [00:00<?, ?it/s]Evaluating: 100%|██████████| 1/1 [00:06<00:00,  6.86s/it]Evaluating: 100%|██████████| 1/1 [00:06<00:00,  6.86s/it]
+
+NOTE: Local runtime scores use RuntimeFactor=1.0 (neutral).
+      Official scores reflect per-test-case cross-submission medians.
+
+============================================================
+EVALUATION RESULTS: optimizer
+============================================================
+
+Total Score: 1.0722
+Tests: 1
+Feasible: 1
+Avg Cost: 1.0722
+Avg Runtime: 5.87s
+
+Results saved to C:\Users\0402t\桌面\2026 ICCAD Problem C\results\standalone_bundle_case111\official_result.json

@@ -1,0 +1,10 @@
+{
+  "upstream_revision": "b29f75112e2833b482db86175cb18c8234a6cd5d",
+  "initializer": "Astra upstream input-only solver",
+  "Trinity_model_loaded": false,
+  "backend": "Inherited joint_exact.MyOptimizer.solve; same joint/exact-area settings as C",
+  "input_contract": "Exact copies of seven official arguments; dtypes and padding retained",
+  "incumbent_acceptance": "Keep original Astra unless repaired geometry has a reference-free quality certificate",
+  "selection_limit": "Evaluates this common-backend port; does not establish the best possible Astra hybrid",
+  "timing": "Concurrent study run; not a speed comparison"
+}

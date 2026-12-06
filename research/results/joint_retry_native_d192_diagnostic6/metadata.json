@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-06T03:06:14.563106+00:00",
+  "arguments": {
+    "optimizer": "solvers/joint_retry.py",
+    "name": "joint_retry_native_d192_diagnostic6",
+    "cases": "0,3,39,63,90,99",
+    "seed": 20261206,
+    "threads": 2,
+    "samples": 1,
+    "refine_steps": 0,
+    "model_dir": "models/Trinity/d192",
+    "sampling_steps": 8,
+    "socp_backend": "native",
+    "save_stages": true,
+    "no_reshape": false,
+    "no_anchor_repair": false,
+    "no_contact_snap": false,
+    "no_relation_reduction": false,
+    "relation_reduction": false,
+    "parsac_steps": 1000
+  },
+  "python": "3.13.18 (main, Dec  1 2026, 16:01:25) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.15.0+cpu",
+  "cuda_available": false,
+  "official_files_sha256": {
+    "vendor\\FloorSet\\iccad2026contest\\iccad2026_evaluate.py": "76d8690728697eac9632654bc4b28b8fa21703082ca0490ac6bf6c2166cea797",
+    "vendor\\FloorSet\\iccad2026contest\\optimizer_template.py": "24bb34ad4935a671c23abee33de7780956212787de57a9652fce66c41de638e3"
+  },
+  "scoring": "Unmodified Intel ContestEvaluator; official local RuntimeFactor=1.0",
+  "solver_inputs": "Only the seven official solve() arguments; no reference layout or metrics",
+  "timing_context": "CPU desktop measurement; comparable only to isolated same-machine runs, not A100 contest times",
+  "vendor_revisions": {
+    "FloorSet": "62734a5c14fc50c963dfb994a02e6d4a67695aa1",
+    "Trinity": "51334c5701945fd31f7b7f6797c85f2cb7098a6a",
+    "PARSAC": "bff459ba7cc4b71d3d78f016e146f9a71f5b62ab"
+  }
+}

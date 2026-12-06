@@ -74,7 +74,7 @@ class ConeModel:
         return solver.solve(), {"variables": count, "rows": len(rows), "matrix_nonzeros": A.nnz}
 
 
-def solve_native(inst, boxes, model_rel, abut, trust=2., seconds=3.):
+def solve_native(inst, boxes, model_rel, abut, trust=2., seconds=3., wire_weight=0.):
     start = time.perf_counter()
     n, s = inst.block_count, inst.s
     initial = boxes / s
@@ -139,6 +139,28 @@ def solve_native(inst, boxes, model_rel, abut, trust=2., seconds=3.):
             model.absolute({column: 1.}, value, .5 / n)
         for column, value in ((W[i], initial[i, 2]), (H[i], initial[i, 3])):
             model.absolute({column: 1.}, value, .1 / n)
+    # Two-terminal nets make the official weighted HPWL a sum of absolute
+    # center differences. The scale is this input-only candidate's wirelength;
+    # no reference geometry or evaluator metric enters the conic model.
+    wire_scale = None
+    if wire_weight:
+        from solvers.wire_objective import wire_scale_for
+        wire_scale = wire_scale_for(inst, boxes)
+        for i, j, weight in inst.b2b:
+            i, j = int(i), int(j)
+            if i == j or weight <= 0:
+                continue
+            for pos, size in ((X, W), (Y, H)):
+                model.absolute({pos[i]: 1., size[i]: .5, pos[j]: -1., size[j]: -.5},
+                               0., wire_weight * weight / wire_scale)
+        for pin, block, weight in inst.p2b:
+            pin, block = int(pin), int(block)
+            if weight <= 0:
+                continue
+            for axis, (pos, size) in enumerate(((X, W), (Y, H))):
+                model.absolute({pos[block]: 1., size[block]: .5},
+                               inst.pins_pos[pin, axis] / s,
+                               wire_weight * weight / wire_scale)
     built = time.perf_counter()
     solution, dimensions = model.solve(seconds)
     status = str(solution.status)
@@ -148,6 +170,7 @@ def solve_native(inst, boxes, model_rel, abut, trust=2., seconds=3.):
             "build_expression_seconds": built - start,
             "solve_seconds": float(solution.solve_time),
             "objective": float(solution.obj_val) if np.isfinite(solution.obj_val) else None, **dimensions}
+    info.update(wire_weight=float(wire_weight), wire_normalizer=wire_scale)
     if status not in ("Solved", "AlmostSolved"):
         return None, info
     primal = np.asarray(solution.x)

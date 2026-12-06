@@ -1,0 +1,339 @@
+{
+  "method": "exact_area_log_width_majorization",
+  "policy": "raw",
+  "before": [
+    403.6039000805323,
+    41862.1238751164,
+    0.30303030303030304
+  ],
+  "after": [
+    396.4844629708151,
+    38150.99768217219,
+    0.0
+  ],
+  "accepted": true,
+  "quality_ratio_bound": 0.5454955638202434,
+  "seconds": 2.077928200014867,
+  "history": [
+    {
+      "step": 0,
+      "status": "optimal",
+      "solve_seconds": 0.1385568,
+      "valid_candidates": 6,
+      "accepted_candidates": 2,
+      "objective": 1.6917600650052105,
+      "metrics": [
+        396.5828470272503,
+        38150.99980499219,
+        0.0
+      ],
+      "shape_step": 0.4054648838383623
+    },
+    {
+      "step": 1,
+      "status": "optimal",
+      "solve_seconds": 0.146257,
+      "valid_candidates": 6,
+      "accepted_candidates": 2,
+      "objective": 1.6848074004377143,
+      "metrics": [
+        396.4844629708151,
+        38150.99768217219,
+        0.0
+      ],
+      "shape_step": 0.35345707323629716
+    },
+    {
+      "status": "solver_error",
+      "error": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information."
+    }
+  ],
+  "diagnostic_total_seconds": 5.664560800010804,
+  "diagnostic_configuration": {
+    "stage": "results/joint_native_reduced_path_val100/stages/case_0091_n111.npz",
+    "seconds": 3.0,
+    "output": "results/exact111/raw_4.json",
+    "method": "exact",
+    "iterations": 4,
+    "socp_backend": "cvxpy",
+    "policy": "raw",
+    "trust": 2.0,
+    "repair_topology": true,
+    "relation_reduction": true
+  },
+  "input_only_objective": 4.643852279228986,
+  "official_local_metrics": {
+    "is_feasible": true,
+    "overlap_violations": 0,
+    "area_violations": 0,
+    "dimension_violations": 0,
+    "hpwl_b2b": 396.0857491330803,
+    "hpwl_p2b": 0.39871383773497404,
+    "hpwl_total": 396.4844629708153,
+    "hpwl_baseline": 381.77225548028946,
+    "hpwl_gap": 0.03853660730798025,
+    "bbox_area": 38150.99768217219,
+    "bbox_area_baseline": 34506.0,
+    "area_gap": 0.10563373564516856,
+    "fixed_violations": 0,
+    "preplaced_violations": 0,
+    "boundary_violations": 0,
+    "grouping_violations": 0,
+    "mib_violations": 0,
+    "total_soft_violations": 0,
+    "max_possible_violations": 66,
+    "violations_relative": 0.0,
+    "runtime_seconds": 1.0,
+    "cost": 1.0720851714765745
+  },
+  "baseline_official_local_metrics": {
+    "is_feasible": true,
+    "overlap_violations": 0,
+    "area_violations": 0,
+    "dimension_violations": 0,
+    "hpwl_b2b": 403.1722875924371,
+    "hpwl_p2b": 0.4316124880954522,
+    "hpwl_total": 403.6039000805325,
+    "hpwl_baseline": 381.77225548028946,
+    "hpwl_gap": 0.05718499520814501,
+    "bbox_area": 41862.1238751164,
+    "bbox_area_baseline": 34506.0,
+    "area_gap": 0.2131839064254448,
+    "fixed_violations": 1,
+    "preplaced_violations": 0,
+    "boundary_violations": 9,
+    "grouping_violations": 11,
+    "mib_violations": 0,
+    "total_soft_violations": 20,
+    "max_possible_violations": 66,
+    "violations_relative": 0.30303030303030304,
+    "runtime_seconds": 1.0,
+    "cost": 2.0810150001345766
+  }
+}
+{
+  "method": "exact_area_log_width_majorization",
+  "policy": "constraints",
+  "before": [
+    403.6039000805323,
+    41862.1238751164,
+    0.30303030303030304
+  ],
+  "after": [
+    396.4844629708151,
+    38150.99768217219,
+    0.0
+  ],
+  "accepted": true,
+  "quality_ratio_bound": 0.5454955638202434,
+  "seconds": 2.6362106000306085,
+  "history": [
+    {
+      "step": 0,
+      "status": "optimal",
+      "solve_seconds": 0.2061353,
+      "valid_candidates": 6,
+      "accepted_candidates": 2,
+      "objective": 1.6917600650052105,
+      "metrics": [
+        396.5828470272503,
+        38150.99980499219,
+        0.0
+      ],
+      "shape_step": 0.4054648838383623
+    },
+    {
+      "step": 1,
+      "status": "optimal",
+      "solve_seconds": 0.1732695,
+      "valid_candidates": 6,
+      "accepted_candidates": 2,
+      "objective": 1.6848074004377143,
+      "metrics": [
+        396.4844629708151,
+        38150.99768217219,
+        0.0
+      ],
+      "shape_step": 0.35345707323629716
+    },
+    {
+      "status": "solver_error",
+      "error": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information."
+    }
+  ],
+  "diagnostic_total_seconds": 2.641598000016529,
+  "diagnostic_configuration": {
+    "stage": "results/joint_native_reduced_path_val100/stages/case_0091_n111.npz",
+    "seconds": 3.0,
+    "output": "results/exact111/constraints_4.json",
+    "method": "exact",
+    "iterations": 4,
+    "socp_backend": "cvxpy",
+    "policy": "constraints",
+    "trust": 2.0,
+    "repair_topology": true,
+    "relation_reduction": true
+  },
+  "input_only_objective": 4.643852279228986,
+  "official_local_metrics": {
+    "is_feasible": true,
+    "overlap_violations": 0,
+    "area_violations": 0,
+    "dimension_violations": 0,
+    "hpwl_b2b": 396.0857491330803,
+    "hpwl_p2b": 0.39871383773497404,
+    "hpwl_total": 396.4844629708153,
+    "hpwl_baseline": 381.77225548028946,
+    "hpwl_gap": 0.03853660730798025,
+    "bbox_area": 38150.99768217219,
+    "bbox_area_baseline": 34506.0,
+    "area_gap": 0.10563373564516856,
+    "fixed_violations": 0,
+    "preplaced_violations": 0,
+    "boundary_violations": 0,
+    "grouping_violations": 0,
+    "mib_violations": 0,
+    "total_soft_violations": 0,
+    "max_possible_violations": 66,
+    "violations_relative": 0.0,
+    "runtime_seconds": 1.0,
+    "cost": 1.0720851714765745
+  },
+  "baseline_official_local_metrics": {
+    "is_feasible": true,
+    "overlap_violations": 0,
+    "area_violations": 0,
+    "dimension_violations": 0,
+    "hpwl_b2b": 403.1722875924371,
+    "hpwl_p2b": 0.4316124880954522,
+    "hpwl_total": 403.6039000805325,
+    "hpwl_baseline": 381.77225548028946,
+    "hpwl_gap": 0.05718499520814501,
+    "bbox_area": 41862.1238751164,
+    "bbox_area_baseline": 34506.0,
+    "area_gap": 0.2131839064254448,
+    "fixed_violations": 1,
+    "preplaced_violations": 0,
+    "boundary_violations": 9,
+    "grouping_violations": 11,
+    "mib_violations": 0,
+    "total_soft_violations": 20,
+    "max_possible_violations": 66,
+    "violations_relative": 0.30303030303030304,
+    "runtime_seconds": 1.0,
+    "cost": 2.0810150001345766
+  }
+}
+{
+  "method": "exact_area_log_width_majorization",
+  "policy": "constraints",
+  "before": [
+    403.6039000805323,
+    41862.1238751164,
+    0.30303030303030304
+  ],
+  "after": [
+    396.4844629708151,
+    38150.99768217219,
+    0.0
+  ],
+  "accepted": true,
+  "quality_ratio_bound": 0.5454955638202434,
+  "seconds": 2.0361573999980465,
+  "history": [
+    {
+      "step": 0,
+      "status": "optimal",
+      "solve_seconds": 0.1420755,
+      "valid_candidates": 6,
+      "accepted_candidates": 2,
+      "objective": 1.6917600650052105,
+      "metrics": [
+        396.5828470272503,
+        38150.99980499219,
+        0.0
+      ],
+      "shape_step": 0.4054648838383623
+    },
+    {
+      "step": 1,
+      "status": "optimal",
+      "solve_seconds": 0.1311974,
+      "valid_candidates": 6,
+      "accepted_candidates": 2,
+      "objective": 1.6848074004377143,
+      "metrics": [
+        396.4844629708151,
+        38150.99768217219,
+        0.0
+      ],
+      "shape_step": 0.35345707323629716
+    },
+    {
+      "status": "solver_error",
+      "error": "Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information."
+    }
+  ],
+  "diagnostic_total_seconds": 2.040189800027292,
+  "diagnostic_configuration": {
+    "stage": "results/joint_native_reduced_path_val100/stages/case_0091_n111.npz",
+    "seconds": 3.0,
+    "output": "results/exact111/constraints_8.json",
+    "method": "exact",
+    "iterations": 8,
+    "socp_backend": "cvxpy",
+    "policy": "constraints",
+    "trust": 2.0,
+    "repair_topology": true,
+    "relation_reduction": true
+  },
+  "input_only_objective": 4.643852279228986,
+  "official_local_metrics": {
+    "is_feasible": true,
+    "overlap_violations": 0,
+    "area_violations": 0,
+    "dimension_violations": 0,
+    "hpwl_b2b": 396.0857491330803,
+    "hpwl_p2b": 0.39871383773497404,
+    "hpwl_total": 396.4844629708153,
+    "hpwl_baseline": 381.77225548028946,
+    "hpwl_gap": 0.03853660730798025,
+    "bbox_area": 38150.99768217219,
+    "bbox_area_baseline": 34506.0,
+    "area_gap": 0.10563373564516856,
+    "fixed_violations": 0,
+    "preplaced_violations": 0,
+    "boundary_violations": 0,
+    "grouping_violations": 0,
+    "mib_violations": 0,
+    "total_soft_violations": 0,
+    "max_possible_violations": 66,
+    "violations_relative": 0.0,
+    "runtime_seconds": 1.0,
+    "cost": 1.0720851714765745
+  },
+  "baseline_official_local_metrics": {
+    "is_feasible": true,
+    "overlap_violations": 0,
+    "area_violations": 0,
+    "dimension_violations": 0,
+    "hpwl_b2b": 403.1722875924371,
+    "hpwl_p2b": 0.4316124880954522,
+    "hpwl_total": 403.6039000805325,
+    "hpwl_baseline": 381.77225548028946,
+    "hpwl_gap": 0.05718499520814501,
+    "bbox_area": 41862.1238751164,
+    "bbox_area_baseline": 34506.0,
+    "area_gap": 0.2131839064254448,
+    "fixed_violations": 1,
+    "preplaced_violations": 0,
+    "boundary_violations": 9,
+    "grouping_violations": 11,
+    "mib_violations": 0,
+    "total_soft_violations": 20,
+    "max_possible_violations": 66,
+    "violations_relative": 0.30303030303030304,
+    "runtime_seconds": 1.0,
+    "cost": 2.0810150001345766
+  }
+}

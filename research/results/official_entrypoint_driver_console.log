@@ -1,0 +1,14 @@
+Running original official CLI: --validate
+Running original official CLI: --evaluate
+{
+  "official_local_score": 1.0409669612436605,
+  "num_tests": 100,
+  "feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 107.51734828948975,
+  "official_source_unchanged": true,
+  "reference_score": 1.0409669612436605,
+  "score_absolute_delta": 0.0,
+  "shared_cases": 100,
+  "max_case_cost_delta": 0.0
+}

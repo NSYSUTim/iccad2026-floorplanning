@@ -1,0 +1,290 @@
+[
+  {
+    "experiment": "joint_contacts_synthetic23",
+    "path": "research/results/joint_contacts_synthetic23/evidence.zip",
+    "files": 16,
+    "bytes": 29129
+  },
+  {
+    "experiment": "joint_direct_d192_val100",
+    "path": "research/results/joint_direct_d192_val100/evidence.zip",
+    "files": 122,
+    "bytes": 749048
+  },
+  {
+    "experiment": "joint_direct_graph_ref100_smoke",
+    "path": "research/results/joint_direct_graph_ref100_smoke/evidence.zip",
+    "files": 27,
+    "bytes": 71862
+  },
+  {
+    "experiment": "joint_direct_graph_val100",
+    "path": "research/results/joint_direct_graph_val100/evidence.zip",
+    "files": 123,
+    "bytes": 701486
+  },
+  {
+    "experiment": "joint_direct_native_d192_val100",
+    "path": "research/results/joint_direct_native_d192_val100/evidence.zip",
+    "files": 124,
+    "bytes": 752485
+  },
+  {
+    "experiment": "joint_exact_native_synthetic23",
+    "path": "research/results/joint_exact_native_synthetic23/evidence.zip",
+    "files": 24,
+    "bytes": 42913
+  },
+  {
+    "experiment": "joint_exact_native_val100",
+    "path": "research/results/joint_exact_native_val100/evidence.zip",
+    "files": 133,
+    "bytes": 780621
+  },
+  {
+    "experiment": "joint_native_path_repair_diagnostic6",
+    "path": "research/results/joint_native_path_repair_diagnostic6/evidence.zip",
+    "files": 31,
+    "bytes": 94811
+  },
+  {
+    "experiment": "joint_native_reduced_path_val100",
+    "path": "research/results/joint_native_reduced_path_val100/evidence.zip",
+    "files": 125,
+    "bytes": 754676
+  },
+  {
+    "experiment": "joint_retry_native_d192_diagnostic6",
+    "path": "research/results/joint_retry_native_d192_diagnostic6/evidence.zip",
+    "files": 39,
+    "bytes": 116203
+  },
+  {
+    "experiment": "official_entrypoint_val100",
+    "path": "research/results/official_entrypoint_val100/evidence.zip",
+    "files": 26,
+    "bytes": 43764
+  },
+  {
+    "experiment": "official_template_smoke",
+    "path": "research/results/official_template_smoke/evidence.zip",
+    "files": 6,
+    "bytes": 7992
+  },
+  {
+    "experiment": "parsac_hybrid_smoke",
+    "path": "research/results/parsac_hybrid_smoke/evidence.zip",
+    "files": 18,
+    "bytes": 56508
+  },
+  {
+    "experiment": "related_alpha_contest_smoke",
+    "path": "research/results/related_alpha_contest_smoke/evidence.zip",
+    "files": 34,
+    "bytes": 85765
+  },
+  {
+    "experiment": "related_alpha_contest_val100",
+    "path": "research/results/related_alpha_contest_val100/evidence.zip",
+    "files": 38,
+    "bytes": 90605
+  },
+  {
+    "experiment": "related_alpha_nonnegative_case76",
+    "path": "research/results/related_alpha_nonnegative_case76/evidence.zip",
+    "files": 34,
+    "bytes": 66524
+  },
+  {
+    "experiment": "related_alpha_nonnegative_topology_case76",
+    "path": "research/results/related_alpha_nonnegative_topology_case76/evidence.zip",
+    "files": 35,
+    "bytes": 67703
+  },
+  {
+    "experiment": "related_astra_common_backend_val100",
+    "path": "research/results/related_astra_common_backend_val100/evidence.zip",
+    "files": 256,
+    "bytes": 1019294
+  },
+  {
+    "experiment": "related_astra_guarded_common_val100",
+    "path": "research/results/related_astra_guarded_common_val100/evidence.zip",
+    "files": 356,
+    "bytes": 1376450
+  },
+  {
+    "experiment": "related_astra_input_only_val100",
+    "path": "research/results/related_astra_input_only_val100/evidence.zip",
+    "files": 131,
+    "bytes": 251208
+  },
+  {
+    "experiment": "related_current_frozen_val100",
+    "path": "research/results/related_current_frozen_val100/evidence.zip",
+    "files": 28,
+    "bytes": 59778
+  },
+  {
+    "experiment": "related_d192_lp_zero_refine_val100",
+    "path": "research/results/related_d192_lp_zero_refine_val100/evidence.zip",
+    "files": 128,
+    "bytes": 738527
+  },
+  {
+    "experiment": "related_opc_input_only_v2_val100",
+    "path": "research/results/related_opc_input_only_v2_val100/evidence.zip",
+    "files": 127,
+    "bytes": 210773
+  },
+  {
+    "experiment": "related_opc_input_only_v3_val100",
+    "path": "research/results/related_opc_input_only_v3_val100/evidence.zip",
+    "files": 133,
+    "bytes": 284263
+  },
+  {
+    "experiment": "related_opc_input_only_val100",
+    "path": "research/results/related_opc_input_only_val100/evidence.zip",
+    "files": 28,
+    "bytes": 59778
+  },
+  {
+    "experiment": "related_opc_nonnegative_case23",
+    "path": "research/results/related_opc_nonnegative_case23/evidence.zip",
+    "files": 35,
+    "bytes": 67231
+  },
+  {
+    "experiment": "related_opc_nonnegative_topology_case23",
+    "path": "research/results/related_opc_nonnegative_topology_case23/evidence.zip",
+    "files": 36,
+    "bytes": 68410
+  },
+  {
+    "experiment": "related_parsac_staged100k_smoke",
+    "path": "research/results/related_parsac_staged100k_smoke/evidence.zip",
+    "files": 34,
+    "bytes": 82076
+  },
+  {
+    "experiment": "related_parsac_staged2k_val100",
+    "path": "research/results/related_parsac_staged2k_val100/evidence.zip",
+    "files": 133,
+    "bytes": 762446
+  },
+  {
+    "experiment": "related_wire_ordered_val100",
+    "path": "research/results/related_wire_ordered_val100/evidence.zip",
+    "files": 239,
+    "bytes": 1139603
+  },
+  {
+    "experiment": "related_wire_pareto_v2_val100",
+    "path": "research/results/related_wire_pareto_v2_val100/evidence.zip",
+    "files": 238,
+    "bytes": 1121499
+  },
+  {
+    "experiment": "related_wire_pareto_val100",
+    "path": "research/results/related_wire_pareto_val100/evidence.zip",
+    "files": 138,
+    "bytes": 786598
+  },
+  {
+    "experiment": "related_wire_weight1_val100",
+    "path": "research/results/related_wire_weight1_val100/evidence.zip",
+    "files": 137,
+    "bytes": 783205
+  },
+  {
+    "experiment": "trinity_d192_smoke",
+    "path": "research/results/trinity_d192_smoke/evidence.zip",
+    "files": 6,
+    "bytes": 7992
+  },
+  {
+    "experiment": "trinity_flagship_diagnostic120",
+    "path": "research/results/trinity_flagship_diagnostic120/evidence.zip",
+    "files": 7,
+    "bytes": 15510
+  },
+  {
+    "experiment": "trinity_flagship_free_smoke",
+    "path": "research/results/trinity_flagship_free_smoke/evidence.zip",
+    "files": 13,
+    "bytes": 39547
+  },
+  {
+    "experiment": "trinity_flagship_nonnegative_smoke",
+    "path": "research/results/trinity_flagship_nonnegative_smoke/evidence.zip",
+    "files": 10,
+    "bytes": 31833
+  },
+  {
+    "experiment": "trinity_flagship_smoke_400x4",
+    "path": "research/results/trinity_flagship_smoke_400x4/evidence.zip",
+    "files": 6,
+    "bytes": 7992
+  },
+  {
+    "experiment": "trinity_flagship_v3_smoke",
+    "path": "research/results/trinity_flagship_v3_smoke/evidence.zip",
+    "files": 11,
+    "bytes": 36874
+  },
+  {
+    "experiment": "trinity_flagship_v3_val100",
+    "path": "research/results/trinity_flagship_v3_val100/evidence.zip",
+    "files": 8,
+    "bytes": 18088
+  },
+  {
+    "experiment": "trinity_joint_d192_contacts_val100",
+    "path": "research/results/trinity_joint_d192_contacts_val100/evidence.zip",
+    "files": 218,
+    "bytes": 1115736
+  },
+  {
+    "experiment": "trinity_joint_d192_reduced_v2_val100",
+    "path": "research/results/trinity_joint_d192_reduced_v2_val100/evidence.zip",
+    "files": 221,
+    "bytes": 1119907
+  },
+  {
+    "experiment": "trinity_joint_d192_reduced_val100",
+    "path": "research/results/trinity_joint_d192_reduced_val100/evidence.zip",
+    "files": 160,
+    "bytes": 651033
+  },
+  {
+    "experiment": "trinity_joint_d192_zero_refine_smoke",
+    "path": "research/results/trinity_joint_d192_zero_refine_smoke/evidence.zip",
+    "files": 23,
+    "bytes": 73926
+  },
+  {
+    "experiment": "trinity_joint_d192_zero_refine_val100",
+    "path": "research/results/trinity_joint_d192_zero_refine_val100/evidence.zip",
+    "files": 217,
+    "bytes": 1090403
+  },
+  {
+    "experiment": "trinity_joint_smoke",
+    "path": "research/results/trinity_joint_smoke/evidence.zip",
+    "files": 23,
+    "bytes": 73341
+  },
+  {
+    "experiment": "trinity_prior_smoke",
+    "path": "research/results/trinity_prior_smoke/evidence.zip",
+    "files": 6,
+    "bytes": 7992
+  },
+  {
+    "experiment": "wire_pareto_synthetic23",
+    "path": "research/results/wire_pareto_synthetic23/evidence.zip",
+    "files": 28,
+    "bytes": 47479
+  }
+]

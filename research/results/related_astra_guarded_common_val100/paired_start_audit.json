@@ -1,0 +1,715 @@
+{
+  "kind": "Paired quality audit using starts saved in this same inference run",
+  "cases": 100,
+  "initial_feasible": 100,
+  "initial_weighted_cost": 1.0851022164755297,
+  "selected_weighted_cost": 1.0784984502019455,
+  "better": 12,
+  "equal": 88,
+  "worse": 0,
+  "selected_stage_matches_official": 100,
+  "exact_start_matches_earlier_separate_astra_run": 3,
+  "cross_run_limit": "Separate-process Astra starts differ; do not ascribe that difference solely to repair or precision.",
+  "test_results": [
+    {
+      "test_id": 0,
+      "block_count": 21,
+      "initial_cost": 1.4038588258876294,
+      "selected_cost": 1.4038588258876294,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 1,
+      "block_count": 22,
+      "initial_cost": 1.74398272715279,
+      "selected_cost": 1.74398272715279,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 2,
+      "block_count": 23,
+      "initial_cost": 1.5994821361465765,
+      "selected_cost": 1.5994821361465765,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 3,
+      "block_count": 24,
+      "initial_cost": 1.2364232128138395,
+      "selected_cost": 1.2364232128138395,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 4,
+      "block_count": 25,
+      "initial_cost": 1.549914848758326,
+      "selected_cost": 1.549914848758326,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 5,
+      "block_count": 26,
+      "initial_cost": 1.9187292004678702,
+      "selected_cost": 1.7202584429446157,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 6,
+      "block_count": 27,
+      "initial_cost": 1.5440142165910051,
+      "selected_cost": 1.3673644984060795,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 7,
+      "block_count": 28,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 8,
+      "block_count": 29,
+      "initial_cost": 1.0239210720618166,
+      "selected_cost": 1.0239210720618166,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 9,
+      "block_count": 30,
+      "initial_cost": 1.034570847950841,
+      "selected_cost": 1.034570847950841,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 10,
+      "block_count": 31,
+      "initial_cost": 1.5930415332284475,
+      "selected_cost": 1.5930415332284475,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 11,
+      "block_count": 32,
+      "initial_cost": 1.2205381205754176,
+      "selected_cost": 1.2205381205754176,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 12,
+      "block_count": 33,
+      "initial_cost": 1.6818352696107477,
+      "selected_cost": 1.6818352696107477,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 13,
+      "block_count": 34,
+      "initial_cost": 1.5083587750263672,
+      "selected_cost": 1.5083587750263672,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 14,
+      "block_count": 35,
+      "initial_cost": 1.25281734584268,
+      "selected_cost": 1.25281734584268,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 15,
+      "block_count": 36,
+      "initial_cost": 1.2137750516898813,
+      "selected_cost": 1.1277145747642616,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 16,
+      "block_count": 37,
+      "initial_cost": 1.0000619844056722,
+      "selected_cost": 1.0000619844056722,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 17,
+      "block_count": 38,
+      "initial_cost": 1.2176538496626936,
+      "selected_cost": 1.2176538496626936,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 18,
+      "block_count": 39,
+      "initial_cost": 1.1658293037653875,
+      "selected_cost": 1.1658293037653875,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 19,
+      "block_count": 40,
+      "initial_cost": 1.3047403069805192,
+      "selected_cost": 1.3047403069805192,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 20,
+      "block_count": 41,
+      "initial_cost": 1.8221103881944574,
+      "selected_cost": 1.8221103881944574,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 21,
+      "block_count": 42,
+      "initial_cost": 2.128894444652667,
+      "selected_cost": 2.128894444652667,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 22,
+      "block_count": 43,
+      "initial_cost": 1.4547919059640912,
+      "selected_cost": 1.293841148749463,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 23,
+      "block_count": 44,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 24,
+      "block_count": 45,
+      "initial_cost": 1.6226211912235433,
+      "selected_cost": 1.6226211912235433,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 25,
+      "block_count": 46,
+      "initial_cost": 1.00047872398686,
+      "selected_cost": 1.00047872398686,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 26,
+      "block_count": 47,
+      "initial_cost": 1.3392603072828866,
+      "selected_cost": 1.3392603072828866,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 27,
+      "block_count": 48,
+      "initial_cost": 1.2647353579483185,
+      "selected_cost": 1.2073057142051065,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 28,
+      "block_count": 49,
+      "initial_cost": 1.4890144411645465,
+      "selected_cost": 1.4890144411645465,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 29,
+      "block_count": 50,
+      "initial_cost": 1.4634440726404465,
+      "selected_cost": 1.4634440726404465,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 30,
+      "block_count": 51,
+      "initial_cost": 1.1293137122337897,
+      "selected_cost": 1.1293137122337897,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 31,
+      "block_count": 52,
+      "initial_cost": 1.0524833813506438,
+      "selected_cost": 1.0524833813506438,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 32,
+      "block_count": 53,
+      "initial_cost": 1.0314554124200286,
+      "selected_cost": 1.0314554124200286,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 33,
+      "block_count": 54,
+      "initial_cost": 1.5002713094505378,
+      "selected_cost": 1.5002713094505378,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 34,
+      "block_count": 55,
+      "initial_cost": 1.491990827083137,
+      "selected_cost": 1.491990827083137,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 35,
+      "block_count": 56,
+      "initial_cost": 1.7903858525059388,
+      "selected_cost": 1.7903858525059388,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 36,
+      "block_count": 57,
+      "initial_cost": 1.354501538614563,
+      "selected_cost": 1.354501538614563,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 37,
+      "block_count": 58,
+      "initial_cost": 1.4089051313590248,
+      "selected_cost": 1.4089051313590248,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 38,
+      "block_count": 59,
+      "initial_cost": 1.0015111794434848,
+      "selected_cost": 1.0015111794434848,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 39,
+      "block_count": 60,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 40,
+      "block_count": 61,
+      "initial_cost": 2.0134443273494362,
+      "selected_cost": 2.0134443273494362,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 41,
+      "block_count": 62,
+      "initial_cost": 1.5496334175800361,
+      "selected_cost": 1.5496334175800361,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 42,
+      "block_count": 63,
+      "initial_cost": 1.822938366215719,
+      "selected_cost": 1.822938366215719,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 43,
+      "block_count": 64,
+      "initial_cost": 1.3959121956625826,
+      "selected_cost": 1.3959121956625826,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 44,
+      "block_count": 65,
+      "initial_cost": 1.1985297502839987,
+      "selected_cost": 1.0817553771304922,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 45,
+      "block_count": 66,
+      "initial_cost": 1.264056470174145,
+      "selected_cost": 1.264056470174145,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 46,
+      "block_count": 67,
+      "initial_cost": 1.989193583716962,
+      "selected_cost": 1.989193583716962,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 47,
+      "block_count": 68,
+      "initial_cost": 1.3031088094396002,
+      "selected_cost": 1.3031088094396002,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 48,
+      "block_count": 69,
+      "initial_cost": 1.0002158813997197,
+      "selected_cost": 1.0002158813997197,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 49,
+      "block_count": 70,
+      "initial_cost": 1.221643632092226,
+      "selected_cost": 1.221643632092226,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 50,
+      "block_count": 71,
+      "initial_cost": 1.3840687170322272,
+      "selected_cost": 1.3840687170322272,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 51,
+      "block_count": 72,
+      "initial_cost": 1.2621744317565866,
+      "selected_cost": 1.2621744317565866,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 52,
+      "block_count": 73,
+      "initial_cost": 1.049724034629026,
+      "selected_cost": 1.0253523550131165,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 53,
+      "block_count": 74,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 54,
+      "block_count": 75,
+      "initial_cost": 2.048671284934115,
+      "selected_cost": 2.048671284934115,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 55,
+      "block_count": 76,
+      "initial_cost": 1.2365757049923283,
+      "selected_cost": 1.2365757049923283,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 56,
+      "block_count": 77,
+      "initial_cost": 1.332543086572304,
+      "selected_cost": 1.332543086572304,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 57,
+      "block_count": 78,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 58,
+      "block_count": 79,
+      "initial_cost": 1.2020438257872255,
+      "selected_cost": 1.2020438257872255,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 59,
+      "block_count": 80,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 60,
+      "block_count": 81,
+      "initial_cost": 1.0130439133328941,
+      "selected_cost": 1.0120549376952297,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 61,
+      "block_count": 82,
+      "initial_cost": 2.4755026276404326,
+      "selected_cost": 2.4755026276404326,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 62,
+      "block_count": 83,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 63,
+      "block_count": 84,
+      "initial_cost": 1.3453258203300666,
+      "selected_cost": 1.3453258203300666,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 64,
+      "block_count": 85,
+      "initial_cost": 1.0596139580624848,
+      "selected_cost": 1.0596139580624848,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 65,
+      "block_count": 86,
+      "initial_cost": 2.3514074487615564,
+      "selected_cost": 2.3514074487615564,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 66,
+      "block_count": 87,
+      "initial_cost": 1.3730888675595492,
+      "selected_cost": 1.3730888675595492,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 67,
+      "block_count": 88,
+      "initial_cost": 1.2657383471127794,
+      "selected_cost": 1.2657383471127794,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 68,
+      "block_count": 89,
+      "initial_cost": 1.5838492148455952,
+      "selected_cost": 1.5838492148455952,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 69,
+      "block_count": 90,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 70,
+      "block_count": 91,
+      "initial_cost": 1.4110778789601535,
+      "selected_cost": 1.4110778789601535,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 71,
+      "block_count": 92,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 72,
+      "block_count": 93,
+      "initial_cost": 1.0003219164713208,
+      "selected_cost": 1.0003219164713208,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 73,
+      "block_count": 94,
+      "initial_cost": 1.0008715506195105,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 74,
+      "block_count": 95,
+      "initial_cost": 1.6617613929691457,
+      "selected_cost": 1.6617613929691457,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 75,
+      "block_count": 96,
+      "initial_cost": 1.1539872084976688,
+      "selected_cost": 1.1539872084976688,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 76,
+      "block_count": 97,
+      "initial_cost": 1.4687647860991817,
+      "selected_cost": 1.4687647860991817,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 77,
+      "block_count": 98,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 78,
+      "block_count": 99,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 79,
+      "block_count": 100,
+      "initial_cost": 1.1998237637257856,
+      "selected_cost": 1.1998237637257856,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 80,
+      "block_count": 101,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 81,
+      "block_count": 102,
+      "initial_cost": 1.0350841819432672,
+      "selected_cost": 1.0350841819432672,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 82,
+      "block_count": 103,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 83,
+      "block_count": 104,
+      "initial_cost": 1.0529976160596848,
+      "selected_cost": 1.0529976160596848,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 84,
+      "block_count": 105,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 85,
+      "block_count": 106,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 86,
+      "block_count": 107,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 87,
+      "block_count": 108,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 88,
+      "block_count": 109,
+      "initial_cost": 1.03225531193291,
+      "selected_cost": 1.03225531193291,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 89,
+      "block_count": 110,
+      "initial_cost": 1.0384568872793174,
+      "selected_cost": 1.0384568872793174,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 90,
+      "block_count": 111,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 91,
+      "block_count": 112,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 92,
+      "block_count": 113,
+      "initial_cost": 1.4431173510551958,
+      "selected_cost": 1.3867597155492246,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 93,
+      "block_count": 114,
+      "initial_cost": 1.036691852633121,
+      "selected_cost": 1.0363878985999189,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 94,
+      "block_count": 115,
+      "initial_cost": 1.1723796406030693,
+      "selected_cost": 1.0988348615095178,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 95,
+      "block_count": 116,
+      "initial_cost": 1.002966476552656,
+      "selected_cost": 1.002966476552656,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 96,
+      "block_count": 117,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 97,
+      "block_count": 118,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 98,
+      "block_count": 119,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    },
+    {
+      "test_id": 99,
+      "block_count": 120,
+      "initial_cost": 1.0,
+      "selected_cost": 1.0,
+      "initial_feasible": true
+    }
+  ]
+}

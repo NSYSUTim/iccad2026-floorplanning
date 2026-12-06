@@ -1,0 +1,12 @@
+{
+  "benchmark": "Independent synthetic guillotine-partition stress test; not contest data/scores",
+  "settings": {
+    "name": "joint_contacts_synthetic23",
+    "model_dir": "models/Trinity/d192"
+  },
+  "cases": 23,
+  "hard_feasible": 23,
+  "nonnegative_finite": 23,
+  "unchanged_inputs": 23,
+  "total_solve_seconds": 47.450825200008694
+}

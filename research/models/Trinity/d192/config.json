@@ -1,0 +1,45 @@
+{
+  "format": "trinity-release-v1",
+  "arch": {
+    "latent_dim": 3,
+    "feature_dim": 19,
+    "graph_pe_dim": 2,
+    "hidden": 192,
+    "depth": 12,
+    "heads": 3,
+    "head_dim": 64,
+    "norm": "rmsnorm",
+    "mlp": "swiglu",
+    "mlp_ratio": 4.0,
+    "attn": "sdpa_graph",
+    "qk_norm": true,
+    "graph_bias": true,
+    "graph_mix": {
+      "name": "mp",
+      "normalize": "row"
+    },
+    "time_cond": "token",
+    "output_kind": "x0",
+    "post_norm": false,
+    "time_scale": 1000.0,
+    "grad_ckpt": false
+  },
+  "backbone": null,
+  "latent_param": "s_only",
+  "framing": "rectified_flow",
+  "graph_pe": {
+    "name": "spectral_draw",
+    "k": 2,
+    "normalize": "log1p"
+  },
+  "cond_options": {
+    "pin_pull_normalize": true,
+    "graph_bias_normalize": true,
+    "mib_anchor": "group_mean"
+  },
+  "sampler": {
+    "name": "euler",
+    "num_steps": 16
+  },
+  "name": "d192"
+}

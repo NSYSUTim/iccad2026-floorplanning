@@ -1,0 +1,35 @@
+{"n": 21, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.6162252000067383}
+{"n": 40, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.001673299993854}
+{"n": 60, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.402014599996619}
+{"n": 80, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.9967634999775328}
+{"n": 100, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.615395399974659}
+{"n": 120, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 3.6418390000471845}
+{"n": 21, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.5195321999490261}
+{"n": 40, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.8894262000103481}
+{"n": 60, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.4571530999965034}
+{"n": 80, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.384243900014553}
+{"n": 100, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.8606732999905944}
+{"n": 120, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 3.8208753999788314}
+{"n": 21, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.6854837000137195}
+{"n": 40, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.9316519999993034}
+{"n": 60, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.448981499997899}
+{"n": 80, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.5705465000355616}
+{"n": 100, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 4.00782200001413}
+{"n": 120, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 4.011716800043359}
+{"n": 120, "seed": 6004, "scale": 0.1, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 3.9596031000255607}
+{"n": 120, "seed": 6005, "scale": 10.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 3.491874800005462}
+{"n": 60, "seed": 6006, "scale": 1.0, "mode": "soft", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.1042219999944791}
+{"n": 60, "seed": 6007, "scale": 1.0, "mode": "fixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.0550192999653518}
+{"n": 60, "seed": 6008, "scale": 1.0, "mode": "preplaced", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.9780883999774233}
+{
+  "benchmark": "Independent synthetic guillotine-partition stress test; not contest data/scores",
+  "settings": {
+    "name": "joint_contacts_synthetic23",
+    "model_dir": "models/Trinity/d192"
+  },
+  "cases": 23,
+  "hard_feasible": 23,
+  "nonnegative_finite": 23,
+  "unchanged_inputs": 23,
+  "total_solve_seconds": 47.450825200008694
+}

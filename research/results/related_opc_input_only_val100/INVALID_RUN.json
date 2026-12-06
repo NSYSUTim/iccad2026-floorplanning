@@ -1,0 +1,5 @@
+{
+  "invalid": true,
+  "reason": "Research output-saving adapter did not create its output directory; 100 wrapper errors, not upstream solver failures.",
+  "replaced_by": "related_opc_input_only_v3_val100"
+}

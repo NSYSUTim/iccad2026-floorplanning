@@ -1,0 +1,31 @@
+{
+  "upstream": "https://github.com/kai-rayward/astra-floorset",
+  "revision": "b29f75112e2833b482db86175cb18c8234a6cd5d",
+  "downloaded_on": "2026-12-06 Asia/Taipei",
+  "source_files_sha256": {
+    "input_only_optimizer.py": "f989d8c5b2625669a1571ba736bfae1b3165bf83d5b0395568675a203bc9ed74",
+    "op_wrapper.py": "17113ac302d711d08f2ac49a4fe14fa0b12fe8781bf34d1558fced6ebba51bfd"
+  },
+  "adapter": "Read-through output logging; no geometry modifications. OPC optional reference-baseline file lookup disabled.",
+  "protocol": "Unmodified Intel evaluator; public 100 cases; R=1; desktop single measurement; no equal-budget timing claim.",
+  "environment": {
+    "python": "3.13.18 (main, Dec  1 2026, 16:01:25) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "reproduction_limit": "Windows CPU environment differs from author platform and some dependency patch versions; no claim of identical author environment.",
+  "local_versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0+cpu",
+    "numba": "0.67.0",
+    "llvmlite": "0.49.0"
+  },
+  "extra_packages_target": "tmp/research/related_site",
+  "upstream_requirements": "source_snapshot/public_baseline/upstream_requirements.txt",
+  "known_differences": [
+    "Windows CPU versus Debian 13",
+    "NumPy 2.5.5 versus 2.5.3",
+    "Torch 2.15.0+cpu versus 2.14.0",
+    "remaining dependency versions not all pinned to upstream"
+  ]
+}

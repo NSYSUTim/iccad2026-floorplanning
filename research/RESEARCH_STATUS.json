@@ -1,5 +1,5 @@
 {
-  "stage": "Validated CPU research candidate packaged and independently replayed",
+  "stage": "Frozen default C retained; expanded related-method study and wire-repair prototypes validated",
   "official_evaluator_modified": false,
   "completed": [
     "Official original 21/60/120-block baseline",
@@ -35,12 +35,32 @@
     "Selected pipeline independent synthetic23:23/23 hard-feasible, finite/nonnegative, inputs unchanged",
     "Research bundle:149 files, no benchmark data or saved answers, SHA256 c9067534f8732e13b2d2926c20e54a9b891ffe1a82bd4ce88dc86e7b54ddf4f6",
     "Independent venv installed99 compatible packages offline; extracted bundle module origins verified; n111 cost1.0722140539998224 exactly matches workspace",
-    "Cost/runtime ablation and before/after n111 layout figures rendered and visually checked; official FloorSet git working tree remains clean"
+    "Cost/runtime ablation and before/after n111 layout figures rendered and visually checked; official FloorSet git working tree remains clean",
+    "Related-methods review: verified Trinity as a preprint; separated paper mean 1.0144 from weighted total 1.0213 and documented reference-based best-of-N selection.",
+    "Audited nine public solver/research implementations and the ICCAD2026 SDP/ALM/SOCP prior art; created detailed review and admissions-ready statement.",
+    "Same-model LP control: 100/100 official-feasible, cost 2.09453549267742; all100 raw candidates bit-identical to current; 96 better/1 tie/3 worse for current pipeline.",
+    "Astra pinned-source Windows CPU run: 100/100 official-feasible and nonnegative; cost 1.0873366525070232; not an exact reproduction of author environment/result.",
+    "OPC v32 input-only run: official cost 1.6153787745353914,100/100 official-feasible; separate QA audit finds negative coordinates on n23 (minimum -48.95914961015719).",
+    "Frozen current pipeline re-evaluated after external baselines:100/100 official-feasible,cost1.0409669612436605,solve115.0561s;per-case cost and position identity audited.",
+    "Read the two referenced ChatGPT answers; mapped 12 mechanism families to Problem C input/constraint requirements and reproducibility.",
+    "Alpha upstream contest entry: full100 evaluated with pinned public checkpoint; one negative-coordinate output identified separately from official feasibility.",
+    "PARSAC serial CA-SA: 100-stage 2,000-step full100 plus 100,000-step n21/60/120; limited port, not full parallel paper reproduction.",
+    "PARSAC source contact predicate accepts corner-only touching; contrast with original official checker documented without claiming native-call execution.",
+    "Direct HPWL objective weight1: full100 score1.0763883489; worse than frozen C despite 57 improved cases; negative result retained.",
+    "Fixed-shape wire LP: full100 score1.0356471065,42 better/58 ties/0 worse; all100 incumbents exactly match frozen C; added LP time recorded.",
+    "Ordered-center LP: full100 score1.0383388701,42 better/58 ties/0 worse; maximum244 variables; all100 incumbents match frozen C.",
+    "Full-wire prototype: independent synthetic23 all hard-feasible, nonnegative/finite and inputs unchanged.",
+    "Alpha/OPC negative-coordinate cases repaired by input-only relation/position LP; cached100 geometry re-evaluated, changed-case actual entry outputs exactly matched.",
+    "47 tests passed, including official-loader selection, weighted-pin conic objective, incumbent preservation and exact official dtype forwarding.",
+    "Astra with shared geometric core and incumbent quality certificate evaluated full100; same-call start-versus-selected audit recorded separately from cross-process differences."
   ],
   "pending": [
     "Comparable NVIDIA GPU timing and evaluation on unseen contest-like cases",
     "Independent quality/generalization study beyond the public development set",
-    "Further runtime optimization; hidden contest ranking cannot be inferred from the local neutral-runtime score"
+    "Further runtime optimization; hidden contest ranking cannot be inferred from the local neutral-runtime score",
+    "Equal-time/core-budget frontier against full PARSAC, input-only Trinity paper-style settings, Astra and other strong initializers.",
+    "Independent quality evaluation disjoint from optimizer tuning and, where verifiable, pretrained-model training; audit raw versus MIB-fixed protocols.",
+    "Controlled local-topology-search experiment against random neighborhoods, additional model draws and short SA."
   ],
   "limitations": [
     "No NVIDIA GPU on this machine",
@@ -63,7 +83,8 @@
     "polish_steps": 2,
     "polish_min_violation": 0.1,
     "polish_min_area_ratio": 1.01,
-    "seed": 20261206
+    "seed": 20261206,
+    "selection_note": "Frozen selected default; not the lowest experimental neutral-runtime quality score."
   },
   "artifacts": {
     "entrypoint": "optimizer.py",
@@ -72,5 +93,85 @@
     "independent_replay": "results/standalone_bundle_case111/verification.json",
     "plot": "results/figures/exact_area_ablation.png",
     "layout_plot": "results/figures/layout111_exact_area.png"
+  },
+  "related_methods_review": {
+    "date": "2026-12-06 Asia/Taipei",
+    "review": "docs/RELATED_METHODS_REVIEW.md",
+    "admissions_statement": "docs/ADMISSIONS_RESEARCH_STATEMENT.md",
+    "numeric_audit": "results/related_methods_review/audit.json",
+    "raw_pair_audit": "results/related_raw_pair_audit.json",
+    "claim_scope": "Initial development-set evidence; no academic novelty, equal-budget dominance, exact paper replication, or hidden-contest-ranking claim.",
+    "source_pins": "tmp/research/related_work_sources/repo_pins.json",
+    "completed_runs": {
+      "alpha": {
+        "experiment": "related_alpha_contest_val100",
+        "total_score": 1.164348326846577,
+        "num_tests": 100,
+        "num_feasible": 100,
+        "avg_cost": 1.1887968913554345,
+        "avg_runtime": 10.436386351585389,
+        "total_solve_seconds": 1043.6386351585388,
+        "errors": 0
+      },
+      "parsac_serial": {
+        "experiment": "related_parsac_staged2k_val100",
+        "total_score": 7.211965581402994,
+        "num_tests": 100,
+        "num_feasible": 100,
+        "avg_cost": 5.473725014267969,
+        "avg_runtime": 5.623156456947327,
+        "total_solve_seconds": 562.3156456947327,
+        "errors": 0
+      },
+      "wire_joint": {
+        "experiment": "related_wire_weight1_val100",
+        "total_score": 1.0763883489331127,
+        "num_tests": 100,
+        "num_feasible": 100,
+        "avg_cost": 1.079806837687141,
+        "avg_runtime": 2.201226284503937,
+        "total_solve_seconds": 220.12262845039368,
+        "errors": 0
+      },
+      "wire_full": {
+        "experiment": "related_wire_pareto_v2_val100",
+        "total_score": 1.0356471064525339,
+        "num_tests": 100,
+        "num_feasible": 100,
+        "avg_cost": 1.0709718443545286,
+        "avg_runtime": 2.9055816388130187,
+        "total_solve_seconds": 290.5581638813019,
+        "errors": 0
+      },
+      "wire_ordered": {
+        "experiment": "related_wire_ordered_val100",
+        "total_score": 1.0383388701488463,
+        "num_tests": 100,
+        "num_feasible": 100,
+        "avg_cost": 1.074432509745487,
+        "avg_runtime": 2.486983609199524,
+        "total_solve_seconds": 248.6983609199524,
+        "errors": 0
+      },
+      "astra_guarded": {
+        "experiment": "related_astra_guarded_common_val100",
+        "total_score": 1.0784984502019455,
+        "num_tests": 100,
+        "num_feasible": 100,
+        "avg_cost": 1.280595490375521,
+        "avg_runtime": 3.5368252778053284,
+        "total_solve_seconds": 353.68252778053284,
+        "errors": 0
+      }
+    },
+    "wire_audit": "results/related_methods_review/wire_study.json",
+    "validation": "results/related_methods_review/validation.json",
+    "source_semantics": "results/related_methods_review/contact_semantics.json",
+    "astra_same_call_pairing": "results/related_astra_guarded_common_val100/paired_start_audit.json"
+  },
+  "best_experimental_quality": {
+    "experiment": "related_wire_pareto_v2_val100",
+    "official_local_score": 1.0356471064525339,
+    "scope": "Public development100, R=1, not a runtime or generalization result"
   }
 }

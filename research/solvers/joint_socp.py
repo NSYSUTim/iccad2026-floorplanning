@@ -31,7 +31,7 @@ def initialize_backend():
     # probing optional CVXPY solvers when they will never be used.
 
 
-def solve_cvxpy(inst, boxes, model_rel, abut, seconds=3.0, trust=2.0):
+def solve_cvxpy(inst, boxes, model_rel, abut, seconds=3.0, trust=2.0, wire_weight=0.):
     """Reference expression model, retained for independent matrix validation."""
     import cvxpy as cp
 
@@ -84,8 +84,22 @@ def solve_cvxpy(inst, boxes, model_rel, abut, seconds=3.0, trust=2.0):
     span = np.maximum(np.ptp(normalized[:, :2], axis=0) + normalized[:, 2:].max(0), 1e-3)
     displacement = (cp.norm1(x - normalized[:, 0]) + cp.norm1(y - normalized[:, 1])) / n
     shape_deviation = (cp.norm1(w - normalized[:, 2]) + cp.norm1(h - normalized[:, 3])) / n
+    wire_term = 0.
+    if wire_weight:
+        from solvers.wire_objective import wire_scale_for
+        wire_scale = wire_scale_for(inst, boxes)
+        for i, j, weight in inst.b2b:
+            i, j = int(i), int(j)
+            wire_term += weight * (cp.abs(x[i] + w[i]/2 - x[j] - w[j]/2)
+                                   + cp.abs(y[i] + h[i]/2 - y[j] - h[j]/2))
+        for pin, block, weight in inst.p2b:
+            pin, block = int(pin), int(block)
+            wire_term += weight * (cp.abs(x[block] + w[block]/2 - inst.pins_pos[pin, 0]/s)
+                                   + cp.abs(y[block] + h[block]/2 - inst.pins_pos[pin, 1]/s))
+        wire_term *= wire_weight / wire_scale
     problem = cp.Problem(cp.Minimize((R - L) / span[0] + (T - B) / span[1]
-                                     + 10 * penalty + 0.5 * displacement + 0.1 * shape_deviation), c)
+                                     + 10 * penalty + 0.5 * displacement + 0.1 * shape_deviation
+                                     + wire_term), c)
     try:
         problem.solve(solver="CLARABEL", max_iter=150, time_limit=float(seconds),
                       tol_gap_abs=1e-8, tol_feas=1e-8, tol_gap_rel=1e-8)
@@ -136,12 +150,15 @@ def prepare_problem(inst, prediction, trust=2.0, policy=None):
 
 def repair_joint(inst, prediction, seconds=3.0, trust=2.0, exact_contacts=True, backend=None, policy=None):
     start = time.perf_counter()
+    wire_weight = float(os.environ.get("FLOORPLAN_WIRE_WEIGHT", "0"))
+    if not np.isfinite(wire_weight) or wire_weight < 0:
+        raise ValueError("Wirelength weight must be finite and nonnegative")
     boxes, model_rel, abut, relation_count = prepare_problem(inst, prediction, trust, policy)
     backend = backend or os.environ.get("FLOORPLAN_SOCP_BACKEND", "cvxpy")
     if backend == "cvxpy":
-        out, info = solve_cvxpy(inst, boxes, model_rel, abut, seconds, trust)
+        out, info = solve_cvxpy(inst, boxes, model_rel, abut, seconds, trust, wire_weight)
     elif backend == "native":
-        out, info = solve_native(inst, boxes, model_rel, abut, trust, seconds)
+        out, info = solve_native(inst, boxes, model_rel, abut, trust, seconds, wire_weight)
     else:
         raise ValueError(f"Unknown SOCP backend: {backend}")
     info.update(original_relations=relation_count, active_relations=len(model_rel))

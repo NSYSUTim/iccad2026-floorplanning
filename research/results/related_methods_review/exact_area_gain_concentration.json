@@ -1,0 +1,32 @@
+[
+  {
+    "test_id": 2,
+    "blocks": 23,
+    "weighted_gain": 9.473082020492829e-06,
+    "fraction_total_gain": 0.00022757962774128733
+  },
+  {
+    "test_id": 18,
+    "blocks": 39,
+    "weighted_gain": 4.727698442289234e-06,
+    "fraction_total_gain": 0.00011357738159996146
+  },
+  {
+    "test_id": 58,
+    "blocks": 79,
+    "weighted_gain": 0.0011349673450870618,
+    "fraction_total_gain": 0.027266252454551543
+  },
+  {
+    "test_id": 74,
+    "blocks": 95,
+    "weighted_gain": 0.0023662816147284635,
+    "fraction_total_gain": 0.05684712618828778
+  },
+  {
+    "test_id": 90,
+    "blocks": 111,
+    "weighted_gain": 0.03810990185429333,
+    "fraction_total_gain": 0.9155454643478179
+  }
+]

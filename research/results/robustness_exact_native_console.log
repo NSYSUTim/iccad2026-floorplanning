@@ -1,0 +1,43 @@
+{"n": 21, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.6114441999816336}
+{"n": 40, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.8565361999790184}
+{"n": 60, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.9478855999768712}
+{"n": 80, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.8913124999962747}
+{"n": 100, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.2225228000315838}
+{"n": 120, "seed": 6001, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.918598700023722}
+{"n": 21, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.6329073999659158}
+{"n": 40, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.9676725000026636}
+{"n": 60, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.316894499992486}
+{"n": 80, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.063093500037212}
+{"n": 100, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.6375704999663867}
+{"n": 120, "seed": 6002, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 3.245855399989523}
+{"n": 21, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.6117887999862432}
+{"n": 40, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.7457237000344321}
+{"n": 60, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.302650400029961}
+{"n": 80, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.3052090000128374}
+{"n": 100, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.153848599991761}
+{"n": 120, "seed": 6003, "scale": 1.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.7527888999902643}
+{"n": 120, "seed": 6004, "scale": 0.1, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.21718839998357}
+{"n": 120, "seed": 6005, "scale": 10.0, "mode": "mixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 2.9563277999986894}
+{"n": 60, "seed": 6006, "scale": 1.0, "mode": "soft", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 1.2388665999751538}
+{"n": 60, "seed": 6007, "scale": 1.0, "mode": "fixed", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.5740823000087403}
+{"n": 60, "seed": 6008, "scale": 1.0, "mode": "preplaced", "input_unchanged": true, "nonnegative_finite": true, "feasible": true, "seconds": 0.5675478000193834}
+{
+  "benchmark": "Independent synthetic guillotine-partition stress test; not contest data/scores",
+  "settings": {
+    "name": "joint_exact_native_synthetic23",
+    "optimizer": "solvers/joint_exact.py",
+    "model_dir": "models/Trinity/d192",
+    "relation_reduction": true,
+    "socp_backend": "native",
+    "repair_topology": true,
+    "topology_policy": "raw",
+    "polish_steps": 2,
+    "polish_min_violation": 0.1,
+    "polish_min_area_ratio": 1.01
+  },
+  "cases": 23,
+  "hard_feasible": 23,
+  "nonnegative_finite": 23,
+  "unchanged_inputs": 23,
+  "total_solve_seconds": 36.73831609997433
+}

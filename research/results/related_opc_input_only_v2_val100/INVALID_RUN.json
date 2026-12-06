@@ -1,0 +1,5 @@
+{
+  "invalid": true,
+  "reason": "Strict nonnegative-coordinate wrapper raised on one upstream layout; preserve as diagnostic, exclude from stock-evaluator quality comparisons.",
+  "replaced_by": "related_opc_input_only_v3_val100"
+}

@@ -1,0 +1,21 @@
+{
+  "upstream": "https://github.com/IntelLabs/parsac/tree/bff459ba7cc4b71d3d78f016e146f9a71f5b62ab",
+  "steps": 100000,
+  "workers": 1,
+  "stages": 100,
+  "seed_source": "Input hash",
+  "geometry": "Integer native geometry, exact floating-area conversion and common joint repair",
+  "changes": [
+    "Weighted nets and per-instance normalization reset",
+    "No fixed outline",
+    "Compatible MIB dimensions shared and locked",
+    "100-stage cooling schedule"
+  ],
+  "limitations": [
+    "Not the paper's parallel configuration",
+    "No synchronized MIB shape moves",
+    "Native corner-contact definition differs from official edge connectivity",
+    "Common backend differs from standalone original PARSAC"
+  ],
+  "timing": "Concurrent study run; not a speed comparison"
+}

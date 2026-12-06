@@ -1,6 +1,8 @@
 # ICCAD 2026 Problem C research workspace
 
-目前以 Trinity 公開預訓練 d192 為起點，加入幾何最佳化與合法性修補。完整問題說明、四方塊範例、方法歸屬、實驗證據與待研究方向，見 [研究摘要](../RESEARCH_BRIEF.md)。
+目前以 Trinity 公開預訓練小模型（作者代號 d192）為起點，加入幾何最佳化與合法性修補。完整問題說明、四方塊範例、方法歸屬、實驗證據與待研究方向，見 [研究摘要](RESEARCH_BRIEF.md)。
+
+相關方法的選擇理由、公開實作、原論文評估差異與研究缺口，見 [相關方法研究](docs/RELATED_METHODS_REVIEW.md)；備審可使用的正文及問答見 [初步研究說明](docs/ADMISSIONS_RESEARCH_STATEMENT.md)。Trinity 目前以預印本引用，未宣稱已發表國際會議或已超越原論文最佳設定。
 
 原始 Intel 評分器未修改。公開驗證 100 題全部硬限制合法，官方本機加權成本 **1.0409669612436605**；其中 51 題軟違規為零，49 題仍有軟違規。原始官方 CLI 重跑 solve 總時間 **107.52 秒**。這些數字不能直接宣稱勝過隱藏測資的得獎者。
 
@@ -10,7 +12,7 @@
 
 - `solvers/`：研究用轉接與最佳化程式，`joint_exact.py` 是目前選定流程。
 - `scripts/`：評估、分析、穩健性測試、繪圖與封裝。
-- `tests/`：目前已完成 38 項程式測試；歷史紀錄見 `results/tests_exact_pipeline.log`。
+- `tests/`：目前已完成 47 項程式測試；先前 38 項的歷史紀錄見 `results/tests_exact_pipeline.log`，新增驗證見相關方法研究。
 - `patches/`：Trinity 與 PARSAC 的競賽轉接／建置差異。
 - `results/official_entrypoint_val100/verification.json`：原始官方入口重跑驗證。
 - `results/joint_native_reduced_path_val100/`：精確面積修補前的對照 B。

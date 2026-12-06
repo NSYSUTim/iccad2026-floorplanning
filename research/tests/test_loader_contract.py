@@ -6,7 +6,7 @@ from iccad2026_evaluate import ContestEvaluator
 from solvers import trinity_adapter
 
 
-@pytest.mark.parametrize("entry", ["joint_prior.py", "joint_direct_prior.py", "joint_retry.py", "joint_direct.py", "joint_exact.py"])
+@pytest.mark.parametrize("entry", ["joint_prior.py", "joint_direct_prior.py", "joint_retry.py", "joint_direct.py", "joint_exact.py", "joint_wire_polish.py", "joint_wire_ordered.py"])
 def test_official_loader_selects_the_declared_optimizer(entry, monkeypatch):
     # Class selection is tested without loading a model or performing any solve.
     monkeypatch.setattr(trinity_adapter.TrinityModelOptimizer, "__init__", lambda self, verbose=False: None)

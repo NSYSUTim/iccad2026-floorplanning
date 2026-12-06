@@ -1,0 +1,9 @@
+{
+  "total_score": 1.0301161015406834,
+  "num_tests": 3,
+  "num_feasible": 3,
+  "avg_cost": 1.0434568334658245,
+  "avg_runtime": 11.537423451741537,
+  "total_solve_seconds": 34.61227035522461,
+  "errors": 0
+}

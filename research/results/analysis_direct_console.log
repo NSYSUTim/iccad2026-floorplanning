@@ -1,0 +1,137 @@
+{
+  "experiment": "joint_direct_d192_val100",
+  "official_local_score": 1.1003932321968142,
+  "num_cases": 100,
+  "feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 251.3450152873993,
+  "mean_hpwl_gap": 0.020363880913393754,
+  "mean_area_gap": 0.03576641307783063,
+  "mean_soft_violation": 0.030734981858659197,
+  "zero_soft_violation_cases": 51,
+  "cases_cost_at_most_1_1": 70,
+  "cases_cost_above_2": 2,
+  "worst_cost_cases": [
+    {
+      "test_id": 63,
+      "block_count": 84,
+      "cost": 2.789500870566257,
+      "hpwl_gap": 0.484126463659729,
+      "area_gap": 1.1613167245535068,
+      "violations_relative": 0.2127659574468085
+    },
+    {
+      "test_id": 90,
+      "block_count": 111,
+      "cost": 2.496020961140057,
+      "hpwl_gap": 0.057239285915003595,
+      "area_gap": 0.21318390321100364,
+      "violations_relative": 0.3939393939393939
+    },
+    {
+      "test_id": 58,
+      "block_count": 79,
+      "cost": 1.8202814582387679,
+      "hpwl_gap": 0.07836024878726512,
+      "area_gap": 0.18295777777714156,
+      "violations_relative": 0.23809523809523808
+    },
+    {
+      "test_id": 2,
+      "block_count": 23,
+      "cost": 1.5875178234923129,
+      "hpwl_gap": 0.14361221128752516,
+      "area_gap": 0.21723977111546844,
+      "violations_relative": 0.14814814814814814
+    },
+    {
+      "test_id": 22,
+      "block_count": 43,
+      "cost": 1.486702749591729,
+      "hpwl_gap": 0.18962168871449536,
+      "area_gap": 0.3153548212333372,
+      "violations_relative": 0.08571428571428572
+    },
+    {
+      "test_id": 47,
+      "block_count": 68,
+      "cost": 1.2932977249805073,
+      "hpwl_gap": 0.08786166427437463,
+      "area_gap": 0.1758576606893924,
+      "violations_relative": 0.06666666666666667
+    },
+    {
+      "test_id": 84,
+      "block_count": 105,
+      "cost": 1.2708403259851913,
+      "hpwl_gap": 0.06534784005438737,
+      "area_gap": 0.0977366628104372,
+      "violations_relative": 0.08064516129032258
+    },
+    {
+      "test_id": 27,
+      "block_count": 48,
+      "cost": 1.2582415140297405,
+      "hpwl_gap": 0.11364555425445562,
+      "area_gap": 0.15753144816033438,
+      "violations_relative": 0.05128205128205128
+    },
+    {
+      "test_id": 24,
+      "block_count": 45,
+      "cost": 1.2523582130862443,
+      "hpwl_gap": 0.061998866368969,
+      "area_gap": 0.10928444862121911,
+      "violations_relative": 0.07142857142857142
+    },
+    {
+      "test_id": 66,
+      "block_count": 87,
+      "cost": 1.2435627623630225,
+      "hpwl_gap": 0.05723245723140122,
+      "area_gap": 0.06215611104322731,
+      "violations_relative": 0.08
+    },
+    {
+      "test_id": 62,
+      "block_count": 83,
+      "cost": 1.240067404214562,
+      "hpwl_gap": 0.08491880459447877,
+      "area_gap": 0.12975553963573705,
+      "violations_relative": 0.05660377358490566
+    },
+    {
+      "test_id": 79,
+      "block_count": 100,
+      "cost": 1.2331782560568616,
+      "hpwl_gap": 0.056276492552460075,
+      "area_gap": 0.15517936167495316,
+      "violations_relative": 0.05454545454545454
+    }
+  ],
+  "stage_seconds": {
+    "initialize_seconds": 89.30042269959813,
+    "refine_seconds": 0.3969782000640407,
+    "legalize_seconds": 159.75901999982307
+  },
+  "shelf_fallback_cases": 0,
+  "legalizer_rungs": {
+    "4": 1
+  },
+  "direct": {
+    "statuses": {
+      "optimal": 99,
+      "infeasible": 1
+    },
+    "lp_fallbacks": 1
+  },
+  "comparison": {
+    "experiment": "trinity_joint_d192_contacts_val100",
+    "shared_cases": 100,
+    "same_complete_case_set": true,
+    "previous_official_local_score": 1.102180986864787,
+    "cost_better": 4,
+    "cost_worse": 3,
+    "cost_equal": 93
+  }
+}

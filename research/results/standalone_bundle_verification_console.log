@@ -1,0 +1,20 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "scope": "Independent venv + extracted bundle, selected difficult case; not a new leaderboard score",
+  "file_hashes_verified": 148,
+  "benchmark_data_in_bundle": false,
+  "module_origins": {
+    "python": "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\.venv-bundle\\Scripts\\python.exe",
+    "torch": "2.15.0+cpu",
+    "optimizer": "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\artifacts\\standalone_v1\\optimizer.py",
+    "solvers": "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\artifacts\\standalone_v1\\solvers\\__init__.py",
+    "trinity": "C:\\Users\\0402t\\\u684c\u9762\\2026 ICCAD Problem C\\artifacts\\standalone_v1\\vendor\\Trinity\\src\\trinity\\__init__.py"
+  },
+  "test_id": 90,
+  "block_count": 111,
+  "hard_feasible": true,
+  "official_local_cost": 1.0722140539998224,
+  "workspace_case_cost": 1.0722140539998224,
+  "cost_absolute_delta": 0.0,
+  "error": null
+}

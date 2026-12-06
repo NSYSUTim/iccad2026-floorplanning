@@ -1,0 +1,156 @@
+{
+  "related_d192_lp_zero_refine_val100": {
+    "violation_counts": {
+      "boundary": 495,
+      "grouping": 164,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 87,
+      "grouping": 72,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "joint_native_reduced_path_val100": {
+    "violation_counts": {
+      "boundary": 41,
+      "grouping": 92,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 23,
+      "grouping": 43,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "joint_exact_native_val100": {
+    "violation_counts": {
+      "boundary": 24,
+      "grouping": 72,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 20,
+      "grouping": 42,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_astra_input_only_val100": {
+    "violation_counts": {
+      "boundary": 80,
+      "grouping": 107,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 30,
+      "grouping": 55,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_opc_input_only_v3_val100": {
+    "violation_counts": {
+      "boundary": 323,
+      "grouping": 55,
+      "mib": 126
+    },
+    "cases_with_violation": {
+      "boundary": 97,
+      "grouping": 42,
+      "mib": 82
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_alpha_contest_val100": {
+    "violation_counts": {
+      "boundary": 76,
+      "grouping": 122,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 51,
+      "grouping": 68,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_parsac_staged2k_val100": {
+    "violation_counts": {
+      "boundary": 1648,
+      "grouping": 816,
+      "mib": 1
+    },
+    "cases_with_violation": {
+      "boundary": 100,
+      "grouping": 99,
+      "mib": 1
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_wire_weight1_val100": {
+    "violation_counts": {
+      "boundary": 34,
+      "grouping": 75,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 19,
+      "grouping": 42,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_wire_pareto_v2_val100": {
+    "violation_counts": {
+      "boundary": 24,
+      "grouping": 65,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 20,
+      "grouping": 40,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_wire_ordered_val100": {
+    "violation_counts": {
+      "boundary": 24,
+      "grouping": 68,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 20,
+      "grouping": 40,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  },
+  "related_astra_guarded_common_val100": {
+    "violation_counts": {
+      "boundary": 78,
+      "grouping": 105,
+      "mib": 0
+    },
+    "cases_with_violation": {
+      "boundary": 29,
+      "grouping": 52,
+      "mib": 0
+    },
+    "official_v_matches": 100,
+    "cases": 100
+  }
+}

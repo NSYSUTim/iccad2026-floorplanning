@@ -1,0 +1,7 @@
+{
+  "code_revision": "9ae9048a23f26fcc956116e66322e7b1a6c52b4c",
+  "weights_revision": "7fb3af03c0b73568fa0c327d329a2f5399705592",
+  "weight_name": "direct_transformer_loss_5.6719_epoch_364.pt",
+  "weights_sha256": "61ef52e30e8a3e4de197a46454485c0a1034df77094c55e57354c85e48901e08",
+  "source_url": "https://huggingface.co/datasets/ZFTurbo/ICCAD-Contest-2026-The-FloorSet-Challenge-Weights/resolve/7fb3af03c0b73568fa0c327d329a2f5399705592/direct_transformer_loss_5.6719_epoch_364.pt"
+}
