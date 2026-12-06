@@ -102,7 +102,8 @@ def solve_cvxpy(inst, boxes, model_rel, abut, seconds=3.0, trust=2.0, wire_weigh
                                      + wire_term), c)
     try:
         problem.solve(solver="CLARABEL", max_iter=150, time_limit=float(seconds),
-                      tol_gap_abs=1e-8, tol_feas=1e-8, tol_gap_rel=1e-8)
+                      tol_gap_abs=1e-8, tol_feas=1e-8, tol_gap_rel=1e-8,
+                      max_threads=int(os.environ.get("FLOORPLAN_SOLVER_THREADS", "0")))
     except cp.SolverError as error:
         return None, {"status": "solver_error", "error": str(error), "seconds": time.perf_counter() - start}
     info = {"status": problem.status, "backend": "cvxpy", "seconds": time.perf_counter() - start,

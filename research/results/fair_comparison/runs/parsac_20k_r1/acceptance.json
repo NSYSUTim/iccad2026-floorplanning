@@ -1,0 +1,16 @@
+{
+  "host_mean_percent": 26.543748352307766,
+  "host_p95_percent": 36.067708333333336,
+  "sample_count": 344,
+  "returncode": 0,
+  "process_wall_seconds": 413.9062240123749,
+  "functional_compatibility_ok": false,
+  "full_process_host_mean_percent": 26.67649722205249,
+  "full_process_host_p95_percent": 36.848958333333336,
+  "cpu_affinity": [
+    0
+  ],
+  "host_mean_limit": 28.333333333333336,
+  "host_p95_limit": 43.333333333333336,
+  "resource_ok": true
+}

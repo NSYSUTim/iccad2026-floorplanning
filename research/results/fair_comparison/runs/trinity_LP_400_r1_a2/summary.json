@@ -1,0 +1,14 @@
+{
+  "method": "trinity_LP_400",
+  "repeat": 1,
+  "cases": 100,
+  "total_score": 2.1436141185463984,
+  "hard_feasible": 100,
+  "qa_feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 414.9182356980018,
+  "init_seconds": 13.31155406400103,
+  "warmup_seconds": 2.4997023840005568,
+  "start_epoch": 1796582662.2449713,
+  "end_epoch": 1796583114.6104789
+}

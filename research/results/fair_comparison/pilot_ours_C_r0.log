@@ -1,0 +1,4 @@
+{"method": "ours_C", "repeat": 0, "done": 1, "n": 21, "seconds": 0.3687, "error": null}
+{"method": "ours_C", "repeat": 0, "done": 2, "n": 60, "seconds": 0.7984, "error": null}
+{"method": "ours_C", "repeat": 0, "done": 3, "n": 120, "seconds": 4.3902, "error": null}
+{"method": "ours_C", "repeat": 0, "cases": 3, "total_score": 1.0300913626083186, "hard_feasible": 3, "qa_feasible": 3, "errors": 0, "total_solve_seconds": 5.557365390000086, "init_seconds": 243.74564835899992, "warmup_seconds": 1.366278118000082, "start_epoch": 1796569590.7289817, "end_epoch": 1796569596.7488403}

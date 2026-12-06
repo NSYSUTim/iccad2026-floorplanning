@@ -1,0 +1,818 @@
+{
+  "data/LiteTensorDataTest/config_100/litedata_1.pth": {
+    "bytes": 1649724,
+    "sha256": "ba2612f28481ab909331661188f5436774e43f3545ec792328851bd19eb49ddc"
+  },
+  "data/LiteTensorDataTest/config_100/litelabel_1.pth": {
+    "bytes": 8565,
+    "sha256": "408555db31089f7d795da44dc839d13224a57c92b2305548576d79f93917973b"
+  },
+  "data/LiteTensorDataTest/config_101/litedata_1.pth": {
+    "bytes": 7225086,
+    "sha256": "125f37bcbf223fbe26d331b0c2356d41c11c07c3fc4c023a2eca5f2ec6801bd6"
+  },
+  "data/LiteTensorDataTest/config_101/litelabel_1.pth": {
+    "bytes": 8630,
+    "sha256": "1272998e9a429663f1a1cb1332e638a483607aa7d209c4dbe6cd84d088ebbedc"
+  },
+  "data/LiteTensorDataTest/config_102/litedata_1.pth": {
+    "bytes": 3471293,
+    "sha256": "ffa7a3ebcc9a1eef6965cd9f5a9f910377e5804ab76e5adb50e0ab49eaaa42f1"
+  },
+  "data/LiteTensorDataTest/config_102/litelabel_1.pth": {
+    "bytes": 8631,
+    "sha256": "835e0edd7964757f9c111186105b29efcc83a4fa39121e79155de9fd2cf260ae"
+  },
+  "data/LiteTensorDataTest/config_103/litedata_1.pth": {
+    "bytes": 7568252,
+    "sha256": "58486b4b3ecb1e2c2e0187481b06df94bd5d0bf8716261ee7cb415199142c30c"
+  },
+  "data/LiteTensorDataTest/config_103/litelabel_1.pth": {
+    "bytes": 8694,
+    "sha256": "a4e8fe3f5207c4b75d07a48c26392ed4caa35559727c45f4472cd243644bf05d"
+  },
+  "data/LiteTensorDataTest/config_104/litedata_1.pth": {
+    "bytes": 2822143,
+    "sha256": "ab760736976c806a5ecd92175a1698c62fb234473c688fd1164a021e0050954d"
+  },
+  "data/LiteTensorDataTest/config_104/litelabel_1.pth": {
+    "bytes": 8757,
+    "sha256": "3d6c82ae0fa4eff133c6d32ff33253bacdf454d99fac14ea8d51d161c0cd412f"
+  },
+  "data/LiteTensorDataTest/config_105/litedata_1.pth": {
+    "bytes": 2986108,
+    "sha256": "61ce69fc523cf5ddba47870c47d6f64f2346a1fd62e348e04d01914aa72d557e"
+  },
+  "data/LiteTensorDataTest/config_105/litelabel_1.pth": {
+    "bytes": 8757,
+    "sha256": "65decac9cb76f044e923026bab41b8d6dc22f1f8e80bb8c93e7e06d350629000"
+  },
+  "data/LiteTensorDataTest/config_106/litedata_1.pth": {
+    "bytes": 5137852,
+    "sha256": "544da9af7b5b806402db1b17eee7f8340b76fe649c864cd745d8dfbcc9d3a69a"
+  },
+  "data/LiteTensorDataTest/config_106/litelabel_1.pth": {
+    "bytes": 8823,
+    "sha256": "b9544e002a2921c5bfafa84550f6f1f2719b33a325adcc03f1c72f7f6e3c5fcf"
+  },
+  "data/LiteTensorDataTest/config_107/litedata_1.pth": {
+    "bytes": 6857726,
+    "sha256": "3db24b5ac9a5ec4e06b26c3532dbaed2397337704fafccd1a62e1e41d495a12d"
+  },
+  "data/LiteTensorDataTest/config_107/litelabel_1.pth": {
+    "bytes": 8823,
+    "sha256": "218ad7b9ca4648d1457b674f19115cc58b59eefd55ab633be959bff547053251"
+  },
+  "data/LiteTensorDataTest/config_108/litedata_1.pth": {
+    "bytes": 3468604,
+    "sha256": "71fc655c984103fd44bf23aaa6ecdc6cceaec650645c8ee8d827fe52b19e7110"
+  },
+  "data/LiteTensorDataTest/config_108/litelabel_1.pth": {
+    "bytes": 8885,
+    "sha256": "0f3992747585d147a6a727f5741b4b3b533a6c5adb1325c23c77568efbbd1ade"
+  },
+  "data/LiteTensorDataTest/config_109/litedata_1.pth": {
+    "bytes": 3685886,
+    "sha256": "82fc84b489fcc12131145050f8c862525038eb38550b5e26e3fcc521967eda02"
+  },
+  "data/LiteTensorDataTest/config_109/litelabel_1.pth": {
+    "bytes": 8949,
+    "sha256": "5b5b1a4b1c4c4147cb1293c505e47bb35293ff082d1571e47846bb3864edabcc"
+  },
+  "data/LiteTensorDataTest/config_110/litedata_1.pth": {
+    "bytes": 6266814,
+    "sha256": "95855a7c041d132a3a6a76a8160780164b7a03e38335388a0d56112c92d2b96f"
+  },
+  "data/LiteTensorDataTest/config_110/litelabel_1.pth": {
+    "bytes": 8950,
+    "sha256": "7ada1d0d131d6de4080d2bc5abad29cb26710467f66ff795d1a32473f660bcf0"
+  },
+  "data/LiteTensorDataTest/config_111/litedata_1.pth": {
+    "bytes": 3881212,
+    "sha256": "cf5c3efc299219bcad9d518921611137dd4cd4976708b3721c6d5fbabb80c0ed"
+  },
+  "data/LiteTensorDataTest/config_111/litelabel_1.pth": {
+    "bytes": 9015,
+    "sha256": "084ed462013ee2ec1bba27674ae5f54b04ba90ff0c0e351690db40045fa9a187"
+  },
+  "data/LiteTensorDataTest/config_112/litedata_1.pth": {
+    "bytes": 9738814,
+    "sha256": "f9b2bd89457a8daaf25a6c92c47336cb22ab66f97a432b4cab7caa031859c6fc"
+  },
+  "data/LiteTensorDataTest/config_112/litelabel_1.pth": {
+    "bytes": 9078,
+    "sha256": "6141b2d53ed5036568900059077bfbe11993ea85202aaaf8b5c252fc26b31974"
+  },
+  "data/LiteTensorDataTest/config_113/litedata_1.pth": {
+    "bytes": 3282239,
+    "sha256": "ad2a37e590a7b8048ae38798a4d56dc26a45c81dfc2daabe35c615edeb2bbc24"
+  },
+  "data/LiteTensorDataTest/config_113/litelabel_1.pth": {
+    "bytes": 9077,
+    "sha256": "9dc9e629b6da8a6c3df211a78f3962ddfaff3b3c99d8613d6b4dfa0a22faccbb"
+  },
+  "data/LiteTensorDataTest/config_114/litedata_1.pth": {
+    "bytes": 3215037,
+    "sha256": "e50cdc1afccb839bf2a315c66e9680ec056ada9c4bb5617226f7a14ef37da60b"
+  },
+  "data/LiteTensorDataTest/config_114/litelabel_1.pth": {
+    "bytes": 9142,
+    "sha256": "fad17dd2e61d6eadfa3a1e1f6e02d8bfc1b5da5f6d2d2f42dd8fc7587241ff9d"
+  },
+  "data/LiteTensorDataTest/config_115/litedata_1.pth": {
+    "bytes": 5344382,
+    "sha256": "ed3b7e542dcf7817035259a3a81f62583e9ce79f3dc6cf65c3f6f4c9d05ac826"
+  },
+  "data/LiteTensorDataTest/config_115/litelabel_1.pth": {
+    "bytes": 9142,
+    "sha256": "90f59a78271fcd554cee6556610458183089ecfc2be7e352a3cf0343186a754b"
+  },
+  "data/LiteTensorDataTest/config_116/litedata_1.pth": {
+    "bytes": 8103166,
+    "sha256": "e12f7d7ad956dc0765a58b7a339776576f17ad2f9af817767e22de58e1340cad"
+  },
+  "data/LiteTensorDataTest/config_116/litelabel_1.pth": {
+    "bytes": 9206,
+    "sha256": "3955c30d3b957ffc32d01b6016fcfb336e5217eaf7769886185de81b7b9752da"
+  },
+  "data/LiteTensorDataTest/config_117/litedata_1.pth": {
+    "bytes": 9811836,
+    "sha256": "23596ab2c78853d23e5d09418d328ededc99638fabe43c836166ce1f669a91c6"
+  },
+  "data/LiteTensorDataTest/config_117/litelabel_1.pth": {
+    "bytes": 9270,
+    "sha256": "7ea54abbb86acf038bb5e4adac3966d1f1a6b07e8569d946be6ef7bf689f4d99"
+  },
+  "data/LiteTensorDataTest/config_118/litedata_1.pth": {
+    "bytes": 8911807,
+    "sha256": "9ace1f9a5033b4cdbe266bc1a85e2b427ea4abad6ce16346bfbcceec52378def"
+  },
+  "data/LiteTensorDataTest/config_118/litelabel_1.pth": {
+    "bytes": 9271,
+    "sha256": "d7c9fd7263b23fe5e37387c2aae656cd6ece96aab28ba2e7f7af54fa0edb0259"
+  },
+  "data/LiteTensorDataTest/config_119/litedata_1.pth": {
+    "bytes": 4205119,
+    "sha256": "633e2be4129648000d75f5329d2195779c84624b6c67e9e0100c6a043c036747"
+  },
+  "data/LiteTensorDataTest/config_119/litelabel_1.pth": {
+    "bytes": 9333,
+    "sha256": "c91ff4d50d8ddcfcd2c47e900d8ce7e8ad748ec0db5beef131a3847307888458"
+  },
+  "data/LiteTensorDataTest/config_120/litedata_1.pth": {
+    "bytes": 14839293,
+    "sha256": "3cce63e6a5c242641e404b884faf22ab63edaac2fd17a334af102f3e2a493dfa"
+  },
+  "data/LiteTensorDataTest/config_120/litelabel_1.pth": {
+    "bytes": 9398,
+    "sha256": "afb5afceb7503ca44147b11ac534361111ecbcca6f428cc0ec83b1d86bc26883"
+  },
+  "data/LiteTensorDataTest/config_21/litedata_1.pth": {
+    "bytes": 292286,
+    "sha256": "f6c509d12242404092a8ce0833232bc2eb7a83dabf6a13e0fda455c4832b0485"
+  },
+  "data/LiteTensorDataTest/config_21/litelabel_1.pth": {
+    "bytes": 5430,
+    "sha256": "85fed99b9eb01fd4634f16a999b9a6d05d621ce1b6ca7fe39ecc7730f4e6432a"
+  },
+  "data/LiteTensorDataTest/config_22/litedata_1.pth": {
+    "bytes": 350975,
+    "sha256": "1bc1d7b1e3e6930c9d5b4d435af7bdd0425979cc563d69f747afea5b34cb35fe"
+  },
+  "data/LiteTensorDataTest/config_22/litelabel_1.pth": {
+    "bytes": 5430,
+    "sha256": "05c44a82db8f2613285ebe19df56ceb1bd2a2752ae8ae3c57156f32a5ae61714"
+  },
+  "data/LiteTensorDataTest/config_23/litedata_1.pth": {
+    "bytes": 454014,
+    "sha256": "9901edb4cbbaee8a7a4c88d960789b7c6e6d416899fa42d13d00e581d4189831"
+  },
+  "data/LiteTensorDataTest/config_23/litelabel_1.pth": {
+    "bytes": 5494,
+    "sha256": "3216c33cec0ec47918d047f42d00e94322fde4c864557eda719a2f09c5e04dc7"
+  },
+  "data/LiteTensorDataTest/config_24/litedata_1.pth": {
+    "bytes": 190142,
+    "sha256": "748c3635138b271f75a727ae65fd96f11dafe3863936972a261ac40f24e66d10"
+  },
+  "data/LiteTensorDataTest/config_24/litelabel_1.pth": {
+    "bytes": 5557,
+    "sha256": "89fe70143a740a622d8fe139db4b3020ece5ea279a1497b4993fcfa10829e6f5"
+  },
+  "data/LiteTensorDataTest/config_25/litedata_1.pth": {
+    "bytes": 438782,
+    "sha256": "05dddf025b0684a25633d696620f212808136b422310d453c40259fa6f58d296"
+  },
+  "data/LiteTensorDataTest/config_25/litelabel_1.pth": {
+    "bytes": 5559,
+    "sha256": "77cbb6320ab0a6371faf56aec6578bb10a36ffbff42daeb3d222103d95b1f22b"
+  },
+  "data/LiteTensorDataTest/config_26/litedata_1.pth": {
+    "bytes": 501053,
+    "sha256": "aa7550dd803017d4303574b72842f037cc3030fa522147d09fd388be6b0c129b"
+  },
+  "data/LiteTensorDataTest/config_26/litelabel_1.pth": {
+    "bytes": 5623,
+    "sha256": "2443619e83005d952403207b5b31e8f9fde7cc8ee1a589c0b61a4509e23c6ee9"
+  },
+  "data/LiteTensorDataTest/config_27/litedata_1.pth": {
+    "bytes": 372031,
+    "sha256": "7657f5095a5741b1546f9408a1e48b1aa205510a3e0beba7009267e67429e587"
+  },
+  "data/LiteTensorDataTest/config_27/litelabel_1.pth": {
+    "bytes": 5621,
+    "sha256": "80a30ea537a394fed05151ec758bead8019853257445a3f115504dd14b8235b5"
+  },
+  "data/LiteTensorDataTest/config_28/litedata_1.pth": {
+    "bytes": 692799,
+    "sha256": "961e0e062d2be447a6ad475f02f07e2c4c808908c6aa7c4d28825e6f6e7be12e"
+  },
+  "data/LiteTensorDataTest/config_28/litelabel_1.pth": {
+    "bytes": 5685,
+    "sha256": "f85f75eb5209d4df0babe6b6818de36f5c05d7c549139b3145fb24fed0fc1c15"
+  },
+  "data/LiteTensorDataTest/config_29/litedata_1.pth": {
+    "bytes": 477309,
+    "sha256": "5b170fb875cc27fbff12017d2fa061aa4cf442ae10df9e1f6b6b3ac2bf87f8e0"
+  },
+  "data/LiteTensorDataTest/config_29/litelabel_1.pth": {
+    "bytes": 5750,
+    "sha256": "4fa4eb5f82be3859781a5f89134eee4554af198c5ab1c7ed867c795e30b28047"
+  },
+  "data/LiteTensorDataTest/config_30/litedata_1.pth": {
+    "bytes": 486716,
+    "sha256": "c46d49c4f802b653c304c7e6138d9930f3e8167726067b79330db841422b5b9c"
+  },
+  "data/LiteTensorDataTest/config_30/litelabel_1.pth": {
+    "bytes": 5750,
+    "sha256": "141cb7f149b59f756818bf70cd233b18c5a53e8f54a121f5963210a1c0d2c79c"
+  },
+  "data/LiteTensorDataTest/config_31/litedata_1.pth": {
+    "bytes": 538687,
+    "sha256": "b037511eb5b551baeda0fba1ac6edf1e3265f674b9a3032cef53fd4fbdf6db98"
+  },
+  "data/LiteTensorDataTest/config_31/litelabel_1.pth": {
+    "bytes": 5813,
+    "sha256": "8c612e3d0f769f5361d02be426394f68a33634852b5b6726a6eeb87c67b93411"
+  },
+  "data/LiteTensorDataTest/config_32/litedata_1.pth": {
+    "bytes": 332605,
+    "sha256": "99277c86b7527b951a46d9d0c96d7dcd2360e1e5a24e0954af92d46234d14710"
+  },
+  "data/LiteTensorDataTest/config_32/litelabel_1.pth": {
+    "bytes": 5878,
+    "sha256": "454c0dfcdf6345037cdd20d4bcaf839c35d47b5701b5b313ae709b4283a127b9"
+  },
+  "data/LiteTensorDataTest/config_33/litedata_1.pth": {
+    "bytes": 797628,
+    "sha256": "3bd53a0ee4ebacc9c4c691f116169f802573b379579190c09c159f9dbd1589fb"
+  },
+  "data/LiteTensorDataTest/config_33/litelabel_1.pth": {
+    "bytes": 5878,
+    "sha256": "9914ae39fc890242785b23a269415c707118072918e3fc37f58887d2c042f154"
+  },
+  "data/LiteTensorDataTest/config_34/litedata_1.pth": {
+    "bytes": 565566,
+    "sha256": "43342752bb375e94ee9079b8193a4c364e985a71ede18b55883f779083b6281b"
+  },
+  "data/LiteTensorDataTest/config_34/litelabel_1.pth": {
+    "bytes": 5942,
+    "sha256": "76a41f60952033597cb0d5f76209dd1f3988ca164090a93f3a86e6414bb882e4"
+  },
+  "data/LiteTensorDataTest/config_35/litedata_1.pth": {
+    "bytes": 676221,
+    "sha256": "bec67f8fac9822af3d22dff1036be78522c7877c0146749ed00a2db84afb66d7"
+  },
+  "data/LiteTensorDataTest/config_35/litelabel_1.pth": {
+    "bytes": 5943,
+    "sha256": "c6b0460bda9dc0c9df23df462073297ee047dfe08a6d99cca722a4bdfe5f9418"
+  },
+  "data/LiteTensorDataTest/config_36/litedata_1.pth": {
+    "bytes": 668604,
+    "sha256": "f55f0f1d4d182294e98e043e5e9437c2b865c44a310337aa085d3df0af4182b1"
+  },
+  "data/LiteTensorDataTest/config_36/litelabel_1.pth": {
+    "bytes": 6005,
+    "sha256": "9be35037c35fc1db199d6c9e33799ba28595ab177201e345f7f08e6096f73855"
+  },
+  "data/LiteTensorDataTest/config_37/litedata_1.pth": {
+    "bytes": 624703,
+    "sha256": "6673c08f5f63e9776741b56cb38c304fcdce077fc57ec65a70ea2b9bd043b58f"
+  },
+  "data/LiteTensorDataTest/config_37/litelabel_1.pth": {
+    "bytes": 6071,
+    "sha256": "2a32d0c402db6df21f0e1b6d692025754e57d6d808e2ccdb1e62cd1a9e03844a"
+  },
+  "data/LiteTensorDataTest/config_38/litedata_1.pth": {
+    "bytes": 434301,
+    "sha256": "889716b22d13eb7803a32a02b58e0c00139e6009ea985a3bc202a39ad3d43a5d"
+  },
+  "data/LiteTensorDataTest/config_38/litelabel_1.pth": {
+    "bytes": 6070,
+    "sha256": "a1494223abb0bf945cf8890b55042a6ac29a7050c9cc344388f7f225417d57cd"
+  },
+  "data/LiteTensorDataTest/config_39/litedata_1.pth": {
+    "bytes": 432509,
+    "sha256": "449e24f0d78595ea0e889a69fdea8edce9eecc1b09142a340771665cd03ffa77"
+  },
+  "data/LiteTensorDataTest/config_39/litelabel_1.pth": {
+    "bytes": 6134,
+    "sha256": "ca97250d17b4e4df6b74a6de554aa7ad39928dd97eb1080006c2e01810944416"
+  },
+  "data/LiteTensorDataTest/config_40/litedata_1.pth": {
+    "bytes": 555711,
+    "sha256": "1ba91059e49fe6281b4d142a971213b0b112ee7dffdf1434d41f6d786f76c8ac"
+  },
+  "data/LiteTensorDataTest/config_40/litelabel_1.pth": {
+    "bytes": 6198,
+    "sha256": "74de2eec0602beb15bca56e4024e46e228be26e6b218d472bbc12c4ffe89325e"
+  },
+  "data/LiteTensorDataTest/config_41/litedata_1.pth": {
+    "bytes": 1010876,
+    "sha256": "ca961d30f08c01f420b7239387950a9db4c4420085fa154366b20125494af025"
+  },
+  "data/LiteTensorDataTest/config_41/litelabel_1.pth": {
+    "bytes": 6198,
+    "sha256": "1ad6581be5536b0337f8fe8ec8aa87c8703efb68f45f4402b221d9f0a665118d"
+  },
+  "data/LiteTensorDataTest/config_42/litedata_1.pth": {
+    "bytes": 889022,
+    "sha256": "5e73fee8d79ed0e7fca3edec39381a725166c257bad546bf0dbdce9a3729455a"
+  },
+  "data/LiteTensorDataTest/config_42/litelabel_1.pth": {
+    "bytes": 6261,
+    "sha256": "f8e4b6ba801ee181f05887315fe7e37dd38de46774b323a2d4e6db90853be3bb"
+  },
+  "data/LiteTensorDataTest/config_43/litedata_1.pth": {
+    "bytes": 609918,
+    "sha256": "de11493cef10e64c8f48a28edebd60b180ec9c55a54a1f29d21890099af9a56d"
+  },
+  "data/LiteTensorDataTest/config_43/litelabel_1.pth": {
+    "bytes": 6263,
+    "sha256": "eb8cba02e2f18108b57dc502516a92af4f344d76293c30afe98f065ba97510d4"
+  },
+  "data/LiteTensorDataTest/config_44/litedata_1.pth": {
+    "bytes": 2038588,
+    "sha256": "e46a5048f46875e2c5451047fc82ac8a40f641c489ddb928e5ded4bc340463e5"
+  },
+  "data/LiteTensorDataTest/config_44/litelabel_1.pth": {
+    "bytes": 6325,
+    "sha256": "5dfb1d49484916e2b05ebbf87ae7d5891630348bf24e570d05357016549b94e7"
+  },
+  "data/LiteTensorDataTest/config_45/litedata_1.pth": {
+    "bytes": 927101,
+    "sha256": "f4a537bd8a7b111c9b9a1084b987610a2fca0e7dc3f2e2c9cd7751a48821641b"
+  },
+  "data/LiteTensorDataTest/config_45/litelabel_1.pth": {
+    "bytes": 6390,
+    "sha256": "a797de7f6822f9343781832bb6fd63df86d52e65f0fb4b5b4c947552360bd45c"
+  },
+  "data/LiteTensorDataTest/config_46/litedata_1.pth": {
+    "bytes": 1067325,
+    "sha256": "73a5c4444aebb2ef1aaa0e3a6a6716da63a825d2efaa0c2521a733b56d299771"
+  },
+  "data/LiteTensorDataTest/config_46/litelabel_1.pth": {
+    "bytes": 6390,
+    "sha256": "ce758f70cb34e0e97ee87a6223ba2f68d503d19a0231712ba2ae4d27697dc19f"
+  },
+  "data/LiteTensorDataTest/config_47/litedata_1.pth": {
+    "bytes": 686526,
+    "sha256": "a45e7101c246b024f58dc5ec3de3ad617db3c2312206071580eb4a306ce37b80"
+  },
+  "data/LiteTensorDataTest/config_47/litelabel_1.pth": {
+    "bytes": 6454,
+    "sha256": "c1477c7d62f10c94f315ffda7302d1932780b2a461267f3c481420d7a61e7be9"
+  },
+  "data/LiteTensorDataTest/config_48/litedata_1.pth": {
+    "bytes": 711165,
+    "sha256": "ca5b01a775848a79299d6810b94532f0e2ae3fc9c54e262abdd27a823c6a39c1"
+  },
+  "data/LiteTensorDataTest/config_48/litelabel_1.pth": {
+    "bytes": 6518,
+    "sha256": "e9bfa6dec585479ec9bf8cda0234b6440db93c7778de94265dd55c6e316ebc5a"
+  },
+  "data/LiteTensorDataTest/config_49/litedata_1.pth": {
+    "bytes": 1128254,
+    "sha256": "0e537cbedd6eb76250415ba986f5e677ee24acec75639dab69393cfc1be369aa"
+  },
+  "data/LiteTensorDataTest/config_49/litelabel_1.pth": {
+    "bytes": 6518,
+    "sha256": "50ddbd97b6df313d1732b48e08a66eb6910c28932c6d7444c6837bf194912bbd"
+  },
+  "data/LiteTensorDataTest/config_50/litedata_1.pth": {
+    "bytes": 631422,
+    "sha256": "40a5d9038c571086c49f4a3f01d88f9fa21dd0b2336fa8f6959d257002782978"
+  },
+  "data/LiteTensorDataTest/config_50/litelabel_1.pth": {
+    "bytes": 6582,
+    "sha256": "89072e3448203ee0022c23526bd843968522a97c534bf1b22ca6d6c671f80135"
+  },
+  "data/LiteTensorDataTest/config_51/litedata_1.pth": {
+    "bytes": 1621950,
+    "sha256": "1ac9c104e0b1e385c7f8653c4cc592d86d628b059491510ed7cf8d7a7577559f"
+  },
+  "data/LiteTensorDataTest/config_51/litelabel_1.pth": {
+    "bytes": 6582,
+    "sha256": "7f4155d750b5a2b1181eb9e010f2a8e5421eb057d91cdb7ab6468cc7fc064918"
+  },
+  "data/LiteTensorDataTest/config_52/litedata_1.pth": {
+    "bytes": 2026494,
+    "sha256": "58d81e829a046b90ac7b6db0436a34d2b1f90adbe09ae1746098542ecf28be75"
+  },
+  "data/LiteTensorDataTest/config_52/litelabel_1.pth": {
+    "bytes": 6645,
+    "sha256": "9a18d4edf45ed08260ee68ea5dd3413988e835edbe82ea82c07764a2a0b5e841"
+  },
+  "data/LiteTensorDataTest/config_53/litedata_1.pth": {
+    "bytes": 788221,
+    "sha256": "3fb41709d3c922bae57dabd4bbc51a40688542ab7b56d3692bcf8f63e9319aee"
+  },
+  "data/LiteTensorDataTest/config_53/litelabel_1.pth": {
+    "bytes": 6710,
+    "sha256": "06ed3514f561d76ed6d32c57e525c715174e23be2ffefb5b2f4f077414e59a8f"
+  },
+  "data/LiteTensorDataTest/config_54/litedata_1.pth": {
+    "bytes": 971005,
+    "sha256": "1db1e422d0aac360d42f49587502dbd9e449ffd448c18249d940552f4cf91612"
+  },
+  "data/LiteTensorDataTest/config_54/litelabel_1.pth": {
+    "bytes": 6711,
+    "sha256": "777139cef560c9ec0528cf835775723765b70d434e7c7f6942b88b38b42afa70"
+  },
+  "data/LiteTensorDataTest/config_55/litedata_1.pth": {
+    "bytes": 891262,
+    "sha256": "3750362ecc0ca9605a0200fcb170d742bdeb5c85341723676fe43ff999e3b886"
+  },
+  "data/LiteTensorDataTest/config_55/litelabel_1.pth": {
+    "bytes": 6774,
+    "sha256": "7f33d1d95ca6444545324746708f4f2535bc7ff3dfe7a318b405a4e899bf84c4"
+  },
+  "data/LiteTensorDataTest/config_56/litedata_1.pth": {
+    "bytes": 812414,
+    "sha256": "297b18fcf5445eb1c8c4d1e570160bfd229000b8c1d210868de15469c58ff842"
+  },
+  "data/LiteTensorDataTest/config_56/litelabel_1.pth": {
+    "bytes": 6838,
+    "sha256": "f2efd058ff6e90771c52a2a1de2994a27b9e63f972a16a6cf3f9835e371f28cf"
+  },
+  "data/LiteTensorDataTest/config_57/litedata_1.pth": {
+    "bytes": 1373310,
+    "sha256": "4a3379c9f1eae49d1f150b55f217b83a3449a55f0783e3c9872378828c2f2571"
+  },
+  "data/LiteTensorDataTest/config_57/litelabel_1.pth": {
+    "bytes": 6838,
+    "sha256": "c2a63d1f32a74ba32795404d443dbbbe4071cbfa2ecab327708406feba777c52"
+  },
+  "data/LiteTensorDataTest/config_58/litedata_1.pth": {
+    "bytes": 1639869,
+    "sha256": "a03cd7657a45a2a08713685914fcf6b4895cd79f9868c7ce63ea00cff3f51582"
+  },
+  "data/LiteTensorDataTest/config_58/litelabel_1.pth": {
+    "bytes": 6901,
+    "sha256": "cb3658ff5e8f87f52fa6322cf29f1917b15d4c14e0fc6407860f31528148594c"
+  },
+  "data/LiteTensorDataTest/config_59/litedata_1.pth": {
+    "bytes": 1627326,
+    "sha256": "a639d163db606bed4c10b1e6529a48a8263159846fd1a305a152e34267a0cc98"
+  },
+  "data/LiteTensorDataTest/config_59/litelabel_1.pth": {
+    "bytes": 6902,
+    "sha256": "77c4545ed030e1a609b8c8aeae046531931030ba22a2b33a84f859f5d53a35cb"
+  },
+  "data/LiteTensorDataTest/config_60/litedata_1.pth": {
+    "bytes": 1557885,
+    "sha256": "1f25e1320ad017c9f4832d54bdebcfb079d36c5b877baea1bafc65bdfb260f79"
+  },
+  "data/LiteTensorDataTest/config_60/litelabel_1.pth": {
+    "bytes": 6967,
+    "sha256": "233fb34ef8023ed14c73303cf01790bc0b0f39c2e855864899d9fa0f8a19855f"
+  },
+  "data/LiteTensorDataTest/config_61/litedata_1.pth": {
+    "bytes": 1669438,
+    "sha256": "c1a862295507d51745c422d7113132ee9d5c9bb509e1a8f18d73394423b6a58c"
+  },
+  "data/LiteTensorDataTest/config_61/litelabel_1.pth": {
+    "bytes": 7029,
+    "sha256": "c8bdf839eae0a37074b1c1e2b0088a65936ad7726e9a49bb340ddb2070ed8bff"
+  },
+  "data/LiteTensorDataTest/config_62/litedata_1.pth": {
+    "bytes": 1246974,
+    "sha256": "da0064a9d150e7e107338f7579f848d6319fa876884626387c365736eb8222c5"
+  },
+  "data/LiteTensorDataTest/config_62/litelabel_1.pth": {
+    "bytes": 7030,
+    "sha256": "2f0aec1be0395a3c8928419c63bb164e4855bf184481f21932672611d1048332"
+  },
+  "data/LiteTensorDataTest/config_63/litedata_1.pth": {
+    "bytes": 957117,
+    "sha256": "8a24e360cc010cc897ca2845ecff4aa799b87d4fbce8fda9afd3455da8d74d78"
+  },
+  "data/LiteTensorDataTest/config_63/litelabel_1.pth": {
+    "bytes": 7093,
+    "sha256": "7af7255b8dd4502ccdf986286732181a0881f23757add7ff787cbd55810a62c8"
+  },
+  "data/LiteTensorDataTest/config_64/litedata_1.pth": {
+    "bytes": 1236671,
+    "sha256": "754d43d88efbde7e8d56d57207d8e53c1ee06139b3533ed84c712cfc00413074"
+  },
+  "data/LiteTensorDataTest/config_64/litelabel_1.pth": {
+    "bytes": 7159,
+    "sha256": "65cbfecd7012a1288d244fc1776fa4e05841bf9463c934b1d9379bd13e200b84"
+  },
+  "data/LiteTensorDataTest/config_65/litedata_1.pth": {
+    "bytes": 2111165,
+    "sha256": "7911b23353d496d6c4dc993ccc6018d5d5e55112a25f8c1ce8a2e4463db55139"
+  },
+  "data/LiteTensorDataTest/config_65/litelabel_1.pth": {
+    "bytes": 7157,
+    "sha256": "865592ffefe1a73e3fbac81843e3e9d11569087ade0b12a439e13007dfa1ae1d"
+  },
+  "data/LiteTensorDataTest/config_66/litedata_1.pth": {
+    "bytes": 1922110,
+    "sha256": "c5180f1d4bfc5d71dfbab51b1f05228b54b773207eb4f04154d1ac475c4b0d80"
+  },
+  "data/LiteTensorDataTest/config_66/litelabel_1.pth": {
+    "bytes": 7221,
+    "sha256": "fdfdfed2ff8ff251cab060abebff2f832d18c7a9e6e88dd724dc3feb8f906953"
+  },
+  "data/LiteTensorDataTest/config_67/litedata_1.pth": {
+    "bytes": 2425214,
+    "sha256": "a5816220d7e2f040175ee79109c8c99c11927a79dc859b65f88ba9dbfa99cd86"
+  },
+  "data/LiteTensorDataTest/config_67/litelabel_1.pth": {
+    "bytes": 7223,
+    "sha256": "99f1e4cc3792e8256932910f34eb5a5b7edff2ed583945d60f26f742d790d811"
+  },
+  "data/LiteTensorDataTest/config_68/litedata_1.pth": {
+    "bytes": 870652,
+    "sha256": "8737be7fa9e402a4a82fefb2a1f03fb5078d1a1745d32bfffff7a32ebf33959e"
+  },
+  "data/LiteTensorDataTest/config_68/litelabel_1.pth": {
+    "bytes": 7286,
+    "sha256": "7232a7600666b0a3fbb9e96af57c20bbd7506072637f708ef1f43da68caf4c90"
+  },
+  "data/LiteTensorDataTest/config_69/litedata_1.pth": {
+    "bytes": 2253182,
+    "sha256": "5e6809e777355e57c25a0d1ffbdb7e79b429defa5267addea213d90e854f1156"
+  },
+  "data/LiteTensorDataTest/config_69/litelabel_1.pth": {
+    "bytes": 7350,
+    "sha256": "be0c22c780b5c261ab09cfe32e5703dda389934be6fa2b7a1407e9221aeb16ae"
+  },
+  "data/LiteTensorDataTest/config_70/litedata_1.pth": {
+    "bytes": 1489790,
+    "sha256": "494ef6459071e5e203136e02350930eef530cd2f186e0c2b2b679eabdc5e77ad"
+  },
+  "data/LiteTensorDataTest/config_70/litelabel_1.pth": {
+    "bytes": 7349,
+    "sha256": "fefc6981ba8cf52baddd7bf00948d62b7e65fbbbc37423ebb3012f93a35391e7"
+  },
+  "data/LiteTensorDataTest/config_71/litedata_1.pth": {
+    "bytes": 983101,
+    "sha256": "f14dc69b3327d0448ee0e3a519b4430b13dea1cd77f99faf4fd59419243728e5"
+  },
+  "data/LiteTensorDataTest/config_71/litelabel_1.pth": {
+    "bytes": 7415,
+    "sha256": "1c498c205143758f524998ae1762e14f079d78c2ab8fdddbde2b406f4d90157a"
+  },
+  "data/LiteTensorDataTest/config_72/litedata_1.pth": {
+    "bytes": 2936829,
+    "sha256": "9b841f29af6cde70686b6989a390c337d44d89b2a9508ee28a39dec62dcb8937"
+  },
+  "data/LiteTensorDataTest/config_72/litelabel_1.pth": {
+    "bytes": 7478,
+    "sha256": "a9b1fc0050ccfbd8027dc133b1ee72a6dd1dd74f51e2a166544a2f00ddd11c0a"
+  },
+  "data/LiteTensorDataTest/config_73/litedata_1.pth": {
+    "bytes": 1467390,
+    "sha256": "d595c5b0a66b8ff63a0c3ec820ebbb5a88e8f30e9f2bb31e43f5339cec0d05b0"
+  },
+  "data/LiteTensorDataTest/config_73/litelabel_1.pth": {
+    "bytes": 7479,
+    "sha256": "8a793d1517abf2495d57dc3ae2f8fdb9f15f9265a202c629d9694e682d280c98"
+  },
+  "data/LiteTensorDataTest/config_74/litedata_1.pth": {
+    "bytes": 2323965,
+    "sha256": "be651e6b15622d8b15d476bc9b7ad8a0355e92d623526e3c5a9a5107fe2a2f4a"
+  },
+  "data/LiteTensorDataTest/config_74/litelabel_1.pth": {
+    "bytes": 7542,
+    "sha256": "29d7320408569d059a1247be555d5bc7b318466b00f5212050d887ae7333e632"
+  },
+  "data/LiteTensorDataTest/config_75/litedata_1.pth": {
+    "bytes": 1457086,
+    "sha256": "ed179ac2e299296b83b77778a25737cecc09a470df8cf450a79505ffaddd83f5"
+  },
+  "data/LiteTensorDataTest/config_75/litelabel_1.pth": {
+    "bytes": 7542,
+    "sha256": "13330e07492b6b6e731988fc359a6db1d87e08354f26f71ba144d2e59580180b"
+  },
+  "data/LiteTensorDataTest/config_76/litedata_1.pth": {
+    "bytes": 3127230,
+    "sha256": "ea18b331dd505e2cf274edddc2261acda66ee4af0bf465e17f64edbe182a6319"
+  },
+  "data/LiteTensorDataTest/config_76/litelabel_1.pth": {
+    "bytes": 7607,
+    "sha256": "363d1b2ad214f49e6c8f7408c28f5850f9653767dc407a7c151433cd88696f7a"
+  },
+  "data/LiteTensorDataTest/config_77/litedata_1.pth": {
+    "bytes": 1066428,
+    "sha256": "e614feaacf8bb822e61f590bbf233bb308f4880d8d67a730908d843d7b2f95b3"
+  },
+  "data/LiteTensorDataTest/config_77/litelabel_1.pth": {
+    "bytes": 7670,
+    "sha256": "7bde3d38307a49a17269c33f004093acf61d25fbb4be89bd5d502ce27ee0ec24"
+  },
+  "data/LiteTensorDataTest/config_78/litedata_1.pth": {
+    "bytes": 3964543,
+    "sha256": "311c3d25b966965b67bae30798604a8a2dc3045f2d09b655e38d3086581178e1"
+  },
+  "data/LiteTensorDataTest/config_78/litelabel_1.pth": {
+    "bytes": 7670,
+    "sha256": "3f455995ca0c79ce38b787d6d8b3b180bbbb6f9c383b6fa0de9fc9842bb949fb"
+  },
+  "data/LiteTensorDataTest/config_79/litedata_1.pth": {
+    "bytes": 1407357,
+    "sha256": "27adc3fdce939583b9b1248b80c2ab3cedb09e0424e7b7cccb3f0761b347f1fb"
+  },
+  "data/LiteTensorDataTest/config_79/litelabel_1.pth": {
+    "bytes": 7735,
+    "sha256": "8cc7585e6183f2cfa08cd483a7036046d90423696e9fc7801aad928b3dfc729b"
+  },
+  "data/LiteTensorDataTest/config_80/litedata_1.pth": {
+    "bytes": 4891901,
+    "sha256": "9fc2ac4ed7e4d840dc8472a800fd66d77253397af872590627cfca1f7a6667f1"
+  },
+  "data/LiteTensorDataTest/config_80/litelabel_1.pth": {
+    "bytes": 7798,
+    "sha256": "89d890df293fc90caacab84b521f0d3183ad284b811c654ae81865699cc73ec4"
+  },
+  "data/LiteTensorDataTest/config_81/litedata_1.pth": {
+    "bytes": 1395263,
+    "sha256": "80e0f81ab7d19280beb9b06ce7aea07179aa9645b5683559f5a6c4cccc75543c"
+  },
+  "data/LiteTensorDataTest/config_81/litelabel_1.pth": {
+    "bytes": 7798,
+    "sha256": "c01aef2cca1cb541090afa1116bb87b47187bec53a86659ee5268801e91092d3"
+  },
+  "data/LiteTensorDataTest/config_82/litedata_1.pth": {
+    "bytes": 2759868,
+    "sha256": "df933e8cd8ad89e8c4fb1615c228a0b2b9d60ce396d07e3be6a9ec4181719fa9"
+  },
+  "data/LiteTensorDataTest/config_82/litelabel_1.pth": {
+    "bytes": 7862,
+    "sha256": "9c3b126be6860e770f09926e60529c20857e9dd890129b24d55bbf0e89a49fcc"
+  },
+  "data/LiteTensorDataTest/config_83/litedata_1.pth": {
+    "bytes": 2731197,
+    "sha256": "2a468797a78420dcc2b60bfa5a4f11ebee5df7bf08c2ecb054f85b6935ff9865"
+  },
+  "data/LiteTensorDataTest/config_83/litelabel_1.pth": {
+    "bytes": 7863,
+    "sha256": "6cca413f5392d24966097897efc202ca327237b66607c63808baf1c918b5dac5"
+  },
+  "data/LiteTensorDataTest/config_84/litedata_1.pth": {
+    "bytes": 1773823,
+    "sha256": "f5b7e3f042aa65914e65e0f9acddc3a6f35181067f05edfa59e7abbb5a4f4672"
+  },
+  "data/LiteTensorDataTest/config_84/litelabel_1.pth": {
+    "bytes": 7926,
+    "sha256": "6503eed57db9f732a920ecd69707e189d013a56c7fb44abef4b3520114640685"
+  },
+  "data/LiteTensorDataTest/config_85/litedata_1.pth": {
+    "bytes": 3689469,
+    "sha256": "676dc7d980ef46688657b90bd95a911e9ad0e8751c4dd0a7ff8cf906c32bacaa"
+  },
+  "data/LiteTensorDataTest/config_85/litelabel_1.pth": {
+    "bytes": 7989,
+    "sha256": "c5e963eed86eba06c2fda95ae610874da1938b6bd9121344d3bb5b6204bdf792"
+  },
+  "data/LiteTensorDataTest/config_86/litedata_1.pth": {
+    "bytes": 2818108,
+    "sha256": "c5aa7ebd0e02fbc78e5a68c72ddf33e51cc43c0c7007e0303f49063b53299bfd"
+  },
+  "data/LiteTensorDataTest/config_86/litelabel_1.pth": {
+    "bytes": 7990,
+    "sha256": "60f7446106abbc69c22a70dd8f8c310a73bb0f405f8754b6a1cf4a093f1d0fa5"
+  },
+  "data/LiteTensorDataTest/config_87/litedata_1.pth": {
+    "bytes": 1504126,
+    "sha256": "923d8c1715604ec636ab60bb2bc19e6a34386f8e8d4e0ab20437f030ab9c8d47"
+  },
+  "data/LiteTensorDataTest/config_87/litelabel_1.pth": {
+    "bytes": 8055,
+    "sha256": "6c254d905a128d0421f220789d4218ba15b2c2a1e6095e78f797e031f920b958"
+  },
+  "data/LiteTensorDataTest/config_88/litedata_1.pth": {
+    "bytes": 1712893,
+    "sha256": "a250853d9126a36eff07b0d7688f7f0bd43878f1435900f4443e1d49bad7d01e"
+  },
+  "data/LiteTensorDataTest/config_88/litelabel_1.pth": {
+    "bytes": 8118,
+    "sha256": "6aae637f20df95d2b1f3748234af7bb3a1d6ba6b0a787e6887bd8aca8042e79c"
+  },
+  "data/LiteTensorDataTest/config_89/litedata_1.pth": {
+    "bytes": 2525565,
+    "sha256": "f425a4040fdc43d4320319472b4bdae4d6612732b37dd984f91d57d60158a18c"
+  },
+  "data/LiteTensorDataTest/config_89/litelabel_1.pth": {
+    "bytes": 8117,
+    "sha256": "dba984e1e4bf15c7de73a5262116fe59aea63c2795bd6fe9287bb66373f7e182"
+  },
+  "data/LiteTensorDataTest/config_90/litedata_1.pth": {
+    "bytes": 3314495,
+    "sha256": "c8c87037bc569b81cb2efb15b70c7c97db2ab99b4734919eaad71c380571f07c"
+  },
+  "data/LiteTensorDataTest/config_90/litelabel_1.pth": {
+    "bytes": 8181,
+    "sha256": "8348b98ae8765bc3f158c2bd1d244e3c56d2d1409d5fd6947734571f9019621f"
+  },
+  "data/LiteTensorDataTest/config_91/litedata_1.pth": {
+    "bytes": 3091836,
+    "sha256": "531a029b1aac612de68a990df2602d1e67f9d93b00561f5bda471b1c9ba4024e"
+  },
+  "data/LiteTensorDataTest/config_91/litelabel_1.pth": {
+    "bytes": 8183,
+    "sha256": "a0a9d79ebbe03445e1422d26354294202761b2df04834da4a497506b6d7c7fe8"
+  },
+  "data/LiteTensorDataTest/config_92/litedata_1.pth": {
+    "bytes": 5140989,
+    "sha256": "3cd2491ba0181211e7405874db31919624f494ea52252fc328dda8805057af87"
+  },
+  "data/LiteTensorDataTest/config_92/litelabel_1.pth": {
+    "bytes": 8246,
+    "sha256": "fb3fb30e0e4f40fd4032c11232e91a16f321fe7e64e2a2cc0c4b480ee62724e5"
+  },
+  "data/LiteTensorDataTest/config_93/litedata_1.pth": {
+    "bytes": 5604223,
+    "sha256": "5466f96d57fe235968dad5da5c12f070dba7291dab541fca348c140e966daa6a"
+  },
+  "data/LiteTensorDataTest/config_93/litelabel_1.pth": {
+    "bytes": 8309,
+    "sha256": "2aa7a9009f15cb2f3eb925a8974d05300fda1e21d359039cba5a99d38c6efdd0"
+  },
+  "data/LiteTensorDataTest/config_94/litedata_1.pth": {
+    "bytes": 5821501,
+    "sha256": "609254ae2dd56db0bdedcf57e4afed1c5f9c3314a5bf3627f677b5d9c694b397"
+  },
+  "data/LiteTensorDataTest/config_94/litelabel_1.pth": {
+    "bytes": 8310,
+    "sha256": "3ab8d3cf2d10874ee16ef43b4282871ce391b2cfee7b6d58cfc8261c9d3fbf1d"
+  },
+  "data/LiteTensorDataTest/config_95/litedata_1.pth": {
+    "bytes": 3677822,
+    "sha256": "0b51e05cd29d86169f6471c40410b9369b0a05abed2e443a9e04eaaa96ab91cc"
+  },
+  "data/LiteTensorDataTest/config_95/litelabel_1.pth": {
+    "bytes": 8374,
+    "sha256": "0c5245c9d1818bd99216b46ad1e0f566e87b6cf619c679e931c16db3674493ac"
+  },
+  "data/LiteTensorDataTest/config_96/litedata_1.pth": {
+    "bytes": 2026494,
+    "sha256": "763d431515213841d2a6dfa5ffae95e128e7fd27b53b6e823e0f1697711560c1"
+  },
+  "data/LiteTensorDataTest/config_96/litelabel_1.pth": {
+    "bytes": 8438,
+    "sha256": "cc17e3182ba9bd7886ac1bb4e28ccc6beb6538757772903914a30934d66622a4"
+  },
+  "data/LiteTensorDataTest/config_97/litedata_1.pth": {
+    "bytes": 4223484,
+    "sha256": "c3ad2ae433681ffbe6b387f0d0f859eacda59368692d1027705834aaba6b7df5"
+  },
+  "data/LiteTensorDataTest/config_97/litelabel_1.pth": {
+    "bytes": 8438,
+    "sha256": "7beee60c443c0331ad414d6ffbfb5eda6d6b131936afcbe26213f9bd1e2e3992"
+  },
+  "data/LiteTensorDataTest/config_98/litedata_1.pth": {
+    "bytes": 7745215,
+    "sha256": "2c38b5f062c45b431e7bfdf3b1819d917b23fbdd5e5aff0e0a9f15dd1c461b91"
+  },
+  "data/LiteTensorDataTest/config_98/litelabel_1.pth": {
+    "bytes": 8502,
+    "sha256": "c18d471ff0d632c662431538ab22db46c57c989bd79d2fda20b89b3c1a3979bf"
+  },
+  "data/LiteTensorDataTest/config_99/litedata_1.pth": {
+    "bytes": 9331582,
+    "sha256": "e09f1efb4c6ad7dc0e91a7af99a53e29951176864e7f21cfebda53dedc88a736"
+  },
+  "data/LiteTensorDataTest/config_99/litelabel_1.pth": {
+    "bytes": 8502,
+    "sha256": "d4033cf8ff4b885109d89d3da29318dd5902815ef589f5d1d31a8bd0a87b1810"
+  },
+  "models/Trinity/d192/config.json": {
+    "bytes": 892,
+    "sha256": "fab30615c813574d4ec291a93bf6b0ebd50a286af329dbbe3552470e1d1b4168"
+  },
+  "models/Trinity/d192/hub_revision.txt": {
+    "bytes": 42,
+    "sha256": "1d249f0380b8dc8945e5cdb70725a17c97fb97ba67ca728c481104844588e244"
+  },
+  "models/Trinity/d192/model.safetensors": {
+    "bytes": 23437552,
+    "sha256": "017cc7ecf835f1eb8c03039e7896844181ef5546b52f86fc34b615b9ddd8cdec"
+  },
+  "tmp/research/public_baselines/alpha/weights/direct_transformer_loss_5.6719_epoch_364.pt": {
+    "bytes": 114212229,
+    "sha256": "61ef52e30e8a3e4de197a46454485c0a1034df77094c55e57354c85e48901e08"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "method": "opc_QA",
+  "repeat": 2,
+  "cases": 100,
+  "total_score": 1.6154133665121388,
+  "hard_feasible": 100,
+  "qa_feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 19.50302876799651,
+  "init_seconds": 0.12186706400098046,
+  "warmup_seconds": 0.16404771999987133,
+  "start_epoch": 1796588120.5420918,
+  "end_epoch": 1796588145.7421916
+}

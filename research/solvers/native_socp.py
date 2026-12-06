@@ -5,6 +5,7 @@ and solve tolerances match the reference formulation. No instance work is cached
 Clarabel interface: https://clarabel.org/stable/python/getting_started_py/
 """
 import time
+import os
 
 import clarabel
 import numpy as np
@@ -68,6 +69,7 @@ class ConeModel:
         settings = clarabel.DefaultSettings()
         settings.verbose = False
         settings.max_iter = 150
+        settings.max_threads = int(os.environ.get("FLOORPLAN_SOLVER_THREADS", "0"))
         settings.time_limit = float(seconds)
         settings.tol_gap_abs = settings.tol_gap_rel = settings.tol_feas = 1e-8
         solver = clarabel.DefaultSolver(P, np.asarray(self.q), A, np.asarray(rhs), cones, settings)

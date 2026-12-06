@@ -1,0 +1,14 @@
+{
+  "method": "parsac_20k",
+  "repeat": 0,
+  "cases": 3,
+  "total_score": 5.113970755077742,
+  "hard_feasible": 3,
+  "qa_feasible": 3,
+  "errors": 0,
+  "total_solve_seconds": 12.903476677999834,
+  "init_seconds": 4.523365560000002,
+  "warmup_seconds": 0.762543093999966,
+  "start_epoch": 1796572584.8633862,
+  "end_epoch": 1796572598.6667602
+}

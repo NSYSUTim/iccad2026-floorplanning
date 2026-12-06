@@ -1,0 +1,14 @@
+{
+  "method": "astra_default",
+  "repeat": 0,
+  "cases": 100,
+  "total_score": 1.0824782648056215,
+  "hard_feasible": 100,
+  "qa_feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 100.00887432699938,
+  "init_seconds": 21.333863291999933,
+  "warmup_seconds": 0.6522579170000427,
+  "start_epoch": 1796574128.4135268,
+  "end_epoch": 1796574237.9820333
+}

@@ -1,0 +1,13 @@
+{
+  "compiler_flags": [
+    "-O3"
+  ],
+  "mib_synchronized_move_test": true,
+  "native_corner_rejected_edge_accepted_test": true,
+  "task_changes": [
+    "Weighted nets (existing patch)",
+    "Exact edge contact instead of corner contact",
+    "Synchronized compatible MIB shape perturbation"
+  ],
+  "native_source_sha256": "cda6dab7e12808413a90c2a1616c3d859c3850f9675deb31ffe818782c67b45e"
+}

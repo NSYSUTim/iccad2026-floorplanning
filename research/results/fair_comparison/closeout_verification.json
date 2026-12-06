@@ -1,0 +1,16 @@
+{
+  "frozen_source_files_verified": 169,
+  "protocol_sha256": "056ca7782d35251a2e05fb76dfb9e2b740d7b0f7466960e2aa26507d91ba4090",
+  "accepted_runs": 33,
+  "saved_calls": 3300,
+  "official_sensitivity_replays": 3300,
+  "prototype_paired_public_runs": 6,
+  "prototype_new_tests_passed": 3,
+  "fixed_default_changed": false,
+  "official_evaluator_modified": false,
+  "notes": [
+    "Metadata functional_compatibility_ok is populated only for pilot runs; false on full runs is not a solve failure.",
+    "Frozen source set predates the optional numerical postprocessor and closeout documentation."
+  ],
+  "closeout_report_sha256": "c0f5f27763030477ac71ec9b8d008c43f61e451822c8cddeb86b991d36032d7f"
+}

@@ -1,0 +1,186 @@
+{
+  "version": 1,
+  "configs": [
+    {
+      "name": "ours_C",
+      "entry": "solvers/joint_exact.py"
+    },
+    {
+      "name": "ours_D_full",
+      "entry": "solvers/joint_wire_polish.py"
+    },
+    {
+      "name": "trinity_LP_100",
+      "entry": "solvers/trinity_model.py",
+      "env": {
+        "FLOORPLAN_REFINE_STEPS": "100"
+      }
+    },
+    {
+      "name": "trinity_LP_400",
+      "entry": "solvers/trinity_model.py",
+      "env": {
+        "FLOORPLAN_REFINE_STEPS": "400"
+      }
+    },
+    {
+      "name": "astra_default",
+      "entry": "tmp/research/public_baselines/astra/input_only_optimizer.py"
+    },
+    {
+      "name": "astra_starts4",
+      "entry": "tmp/research/public_baselines/astra/input_only_optimizer.py",
+      "env": {
+        "FLOORSET_STARTS": "4"
+      }
+    },
+    {
+      "name": "opc_QA",
+      "entry": "tmp/research/public_baselines/opc/repaired_optimizer.py"
+    },
+    {
+      "name": "alpha_100_QA",
+      "entry": "tmp/research/public_baselines/alpha/repaired_optimizer.py",
+      "alpha_steps": 100
+    },
+    {
+      "name": "alpha_400_QA",
+      "entry": "tmp/research/public_baselines/alpha/repaired_optimizer.py",
+      "alpha_steps": 400
+    },
+    {
+      "name": "parsac_20k",
+      "entry": "solvers/parsac_fair.py",
+      "env": {
+        "FLOORPLAN_PARSAC_STEPS": "20000"
+      }
+    },
+    {
+      "name": "parsac_100k",
+      "entry": "solvers/parsac_fair.py",
+      "env": {
+        "FLOORPLAN_PARSAC_STEPS": "100000"
+      }
+    }
+  ],
+  "common_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_DYNAMIC": "FALSE",
+    "FLOORSET_WORKERS": "1",
+    "FLOORSET_CANDIDATE_WORKERS": "1",
+    "FLOORSET_EMBED_WORKERS": "1",
+    "FLOORSET_SEARCH_WORKERS": "1",
+    "NUMBA_NUM_THREADS": "1",
+    "FLOORPLAN_SAMPLES": "1",
+    "FLOORPLAN_SAMPLING_STEPS": "8",
+    "FLOORPLAN_REFINE_STEPS": "0",
+    "FLOORPLAN_SOCP_BACKEND": "native",
+    "FLOORPLAN_REDUCE_RELATIONS": "1",
+    "FLOORPLAN_TOPOLOGY_REPAIR": "1",
+    "FLOORPLAN_TOPOLOGY_POLICY": "raw",
+    "FLOORPLAN_RESHAPE": "1",
+    "FLOORPLAN_ANCHOR_REPAIR": "1",
+    "FLOORPLAN_EXACT_CONTACTS": "1",
+    "FLOORPLAN_POLISH_STEPS": "2",
+    "FLOORPLAN_POLISH_MIN_V": ".1",
+    "FLOORPLAN_POLISH_MIN_AREA_RATIO": "1.01",
+    "FLOORPLAN_WIRE_WEIGHT": "0",
+    "WANDB_MODE": "disabled",
+    "HF_HUB_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1"
+  },
+  "repeats": 3,
+  "seeds": [
+    20261206,
+    20261207,
+    20261208
+  ],
+  "dataset": "Existing official public validation100; no new quality data",
+  "resource": "One identical allowed Linux logical CPU for every solver and descendants; CPU-only",
+  "order": "Method order rotated by 4 configurations per repetition; shared randomized case order per repetition",
+  "warmup": "One identical synthetic21 case (seed903070), not included in timed quality cases; costs separately recorded",
+  "quality": "Unmodified official quality at R=1, plus original QA nonnegativity audit",
+  "comparison": "Joint quality/time tables and empirical Pareto fronts across declared presets. No quality-only algorithm ranking across unequal time.",
+  "budgets": "Steps are method-specific. Two predeclared search levels for tunable related methods; actual end-to-end solve time is measured.",
+  "native_threads": 1,
+  "extra_workers": 1,
+  "host_load_gate": {
+    "pre_mean_max": 20,
+    "accepted_run_mean_max": 20,
+    "accepted_run_p95_max": 35,
+    "window": "Union of actual solve intervals. Cold initialization and external grading excluded; full-process load separately retained."
+  },
+  "source_sha256": {
+    "solvers/astra_joint_exact.py": "559e035ae5a8268ce48a30bede9165dbd06d3cebcbab46818478cf22c7d66c6a",
+    "solvers/contact_snap.py": "10bb99d1386280c672b07666b939c5550667c19cff0a24caf8811a0f0ecd8271",
+    "solvers/exact_area.py": "abd3d192b6d082cf2b500920593da20d7e1e8ee4f94c224ff7d205ad584b0412",
+    "solvers/joint_direct.py": "11cba3217c117b46244f9700f24e8047cd24ae25eb8c49e2c592a24717827952",
+    "solvers/joint_direct_prior.py": "597539ffc40f5294dbc3aaefdfed5f03340134c142ff2fa3025b13c6a1bc6315",
+    "solvers/joint_exact.py": "6f0a7dffda023721ec58850799a07b98d188c38f82424ba1904e1eaa43d17cdb",
+    "solvers/joint_prior.py": "34556d4b6f80e856d21f9470e21720212c01fc9ed7a3cc191e032ad2854b8de5",
+    "solvers/joint_retry.py": "4cafd6565126af28d64bb7a7e1a78c64faad036f72e84e444ed93e68d43cf66f",
+    "solvers/joint_socp.py": "f3b3884e333136c4ff3495f9c33c106b60a8c4e0b20f955b07c0692993999421",
+    "solvers/joint_wire_ordered.py": "13fb7733f31a1c334189fead65863f3cdb570ddd1488a0a4a0ed71447cc14bed",
+    "solvers/joint_wire_polish.py": "a6f0ad17d7ef03f0e5da5b7dc4fc02de5021bde4c0dcb9b553c450b6d1b5f0ba",
+    "solvers/local_mip.py": "48bb8c27225740deeefa452944a8ff7567a3b29d9ad7de9abf94f5ab508be72e",
+    "solvers/native_socp.py": "a1790bb5bb900da5de619e4ad536c31fc8ce9c54b1299f014848ece767bb3ad2",
+    "solvers/parsac_adapter.py": "6344a5216f8c558ee5767e3895843e409e13d3a1d4a5f06adb0a41f37b760c15",
+    "solvers/parsac_fair.py": "194c97173b5fd0a0965acff15dca302c2521bd9e386d5beb68196e49101b84cd",
+    "solvers/parsac_hybrid.py": "81c98fe8b9252884398348a070be4e95a9fbcdb2b37823f7a9260016e9723a00",
+    "solvers/parsac_staged.py": "cb671746903e46ff4d1bb68c78ccb15ef877e7cf5e7ce2206c03cb41f6422f8f",
+    "solvers/quality_bound.py": "44f40d43785f42bb0b478949fc54a93fe5dbd5c70f2f8c568b6c02a44f74e790",
+    "solvers/relation_reduction.py": "7a052a844049923db4cbee27056050488ec56922c486e87bfceca7cf2cc032bb",
+    "solvers/topology_repair.py": "e964af406886660ab757a933c025ca8418acfd885701c232f78241c8fbc29fa8",
+    "solvers/trinity_adapter.py": "a8ad9399bf419425e224d20a31acc37a7e7a73bd1a029625afc3075e73e209f2",
+    "solvers/trinity_free.py": "1688026eff53cfa23d556ff19b33b27e11f467cff08f5d33c04d8b06df997fe2",
+    "solvers/trinity_joint.py": "4af02fd16d93bd92497cc58e86d78ad503026e34bcf1d4c5244ebf36021be649",
+    "solvers/trinity_model.py": "ac4460c4626e235e45d5f1ed647d26aa9c5de30ce0e763b7c373db65b30f7dd6",
+    "solvers/trinity_prior.py": "45c8cb606ab5c699d6b01d959967b90ff6b444367672bcc610cd449eec44846c",
+    "solvers/wire_compaction.py": "4a43fa3ee35244ee482717aa68c156e75a313f11b4b8378af5a597bdb6f4ebae",
+    "solvers/wire_objective.py": "7861f049adb3985bf696f0eac1634464f317a40fa2bdb768e42a4c5117f62492",
+    "solvers/__init__.py": "679a88f082085412ae2936d476813a137c6fb548f7f995b7beec5510898a4097",
+    "scripts/fair_configurations.py": "6b0c4548275fca4c3b1da54a3c983a6c4628ef075dc19433ba290845952e06bf",
+    "scripts/fair_worker.py": "bbdae11439b3567def26df4512337f443d49ec684dd5d08a67070220b7d275fe",
+    "scripts/fair_suite.py": "2f6ec48e699d2249b4f0061e5a7a5543907e8ef51b67a9652cb34f97a9ed8c82",
+    "scripts/fair_host_monitor.py": "25710d4db548014323e47cbb27557fa39d4fbfe693fc808325f3aed736570a15",
+    "scripts/build_fair_parsac.py": "0f2a118c0c01a437e0800b698ee20e0999511a981059af6619367d3b45f82236",
+    "scripts/parsac_fair_worker.py": "0f347394f2c43d0e12e5f4d0b4109db76c533a58464ac39582d4905012a80634",
+    "tmp/research/public_baselines/alpha/input_only_optimizer.py": "d6d11e6448a1c0d433e08ad6c431928f8a0e83bbae6d5944405c093ae7f55e20",
+    "tmp/research/public_baselines/alpha/op_src.py": "3dd71277f24f860be8a45e5d7684a5afd5c6b104c107afcced8e14f4fae47aa5",
+    "tmp/research/public_baselines/alpha/repaired_optimizer.py": "bff0d17f83fb67708572d132b6c18480dad46cf1523509c5e9f0e5edc1041644",
+    "tmp/research/public_baselines/astra/input_only_optimizer.py": "f989d8c5b2625669a1571ba736bfae1b3165bf83d5b0395568675a203bc9ed74",
+    "tmp/research/public_baselines/astra/op_wrapper.py": "17113ac302d711d08f2ac49a4fe14fa0b12fe8781bf34d1558fced6ebba51bfd",
+    "tmp/research/public_baselines/opc/dissect.py": "f23a70c059c2e1027277540a32c5799f3cfc5eec0053ec121f669745753fd988",
+    "tmp/research/public_baselines/opc/input_only_optimizer.py": "874ae7bcfe3c4d9c41953df8a03617c3724b8a244366af58786a7179eadddbbd",
+    "tmp/research/public_baselines/opc/my_optimizer.py": "8e60a54f899e2a2271149a21ad2fac380ca168d7db9d40169671dd7c28a12fd7",
+    "tmp/research/public_baselines/opc/repaired_optimizer.py": "fc1ce05b7d50e82b08af30f4ccc3bcf5b5745e92a679ee092d65e7a5f1dd948f",
+    "tmp/research/public_baselines/opc/sequence_pair_sa.py": "5f09899e8feb8a02c7e00e288993ea20dd439218eb827d38b514c268ad418a4c",
+    "tmp/research/public_baselines/opc/topology_polish.py": "a9b5e831a661f68957deb791f881e820bd44961d5d418003560bcef6b2556078",
+    "vendor/FloorSet/iccad2026contest/iccad2026_evaluate.py": "76d8690728697eac9632654bc4b28b8fa21703082ca0490ac6bf6c2166cea797",
+    "vendor/parsac/src/c_src/ca_sa.cpp": "961e239237494e9815a3d21c84316ad24ab81bffca88c287469396f08109e752",
+    "scripts/bootstrap_fair_linux.sh": "82b78d8dae67f609f5a52b70947ec2203034e3e79492a0db7a87b52fc6e1364c",
+    "scripts/run_fair_comparison.sh": "ff4e8f0d14b35cbd84905d8067d5f5802bf01bfcd4b16f98314e253ae92f64bf",
+    "results/fair_comparison/setup/inputs_manifest.json": "23850d4f225a81e6da4765dcf12034fe46235b6fb4fda229d1f557b7336e0245",
+    "results/fair_comparison/setup/requirements.input.txt": "19478c824469040299f6192c2af241eac61437f476fbc1b28051afc9aebdebec",
+    "results/fair_comparison/setup/requirements.linux.lock.txt": "33d03fb5c03f9e088b0c41a2f65cd8b68f837cc5fe68e2e7ecb9c88bf81987dc",
+    "results/fair_comparison/setup/parsac_build.json": "6b02f5603c66e7c72db0bb48aecbd08964e53c4643034f86e338e1c09366d5b4"
+  },
+  "limitations": [
+    "The 100 cases have already been used for development; this controls resources, not generalization.",
+    "WSL logical CPU affinity is not a claim of a physically isolated bare-metal core.",
+    "Baseline capabilities and Problem-C ports are disclosed; full parallel original-paper results are not claimed.",
+    "No equal historical hyperparameter-tuning effort is claimed."
+  ],
+  "parsac_port": [
+    "Single native CA-SA worker with O3",
+    "Weighted nets",
+    "Exact edge-contact grouping",
+    "Synchronized MIB shape moves",
+    "Hard-only rounding/legalization fallback; no Trinity model or joint SOCP"
+  ]
+}

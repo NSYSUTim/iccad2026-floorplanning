@@ -1,0 +1,2165 @@
+{
+  "cases": [
+    {
+      "test_id": 0,
+      "block_count": 21,
+      "area_min": 105.0,
+      "area_max": 522.0,
+      "area_sum": 6662.0,
+      "area_max_min_ratio": 4.971428394317627,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 11,
+      "grouping_sizes": [
+        3,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 1,
+      "block_count": 22,
+      "area_min": 40.0,
+      "area_max": 756.0,
+      "area_sum": 9383.0,
+      "area_max_min_ratio": 18.899999618530273,
+      "fixed_blocks": 1,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.006892590317875147,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 2,
+      "block_count": 23,
+      "area_min": 60.0,
+      "area_max": 624.0,
+      "area_sum": 8907.0,
+      "area_max_min_ratio": 10.399999618530273,
+      "fixed_blocks": 1,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        3,
+        4,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 3,
+      "block_count": 24,
+      "area_min": 96.0,
+      "area_max": 754.0,
+      "area_sum": 8100.0,
+      "area_max_min_ratio": 7.854166507720947,
+      "fixed_blocks": 1,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 14,
+      "grouping_sizes": [
+        3,
+        3,
+        4
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.005169442854821682,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 4,
+      "block_count": 25,
+      "area_min": 42.0,
+      "area_max": 638.0,
+      "area_sum": 7082.0,
+      "area_max_min_ratio": 15.190476417541504,
+      "fixed_blocks": 1,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        3,
+        3,
+        4,
+        3
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 5,
+      "block_count": 26,
+      "area_min": 30.0,
+      "area_max": 725.0,
+      "area_sum": 7893.0,
+      "area_max_min_ratio": 24.16666603088379,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 12,
+      "grouping_sizes": [
+        3,
+        3,
+        4,
+        3
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 6,
+      "block_count": 27,
+      "area_min": 21.0,
+      "area_max": 675.0,
+      "area_sum": 6550.0,
+      "area_max_min_ratio": 32.14285659790039,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 7,
+      "block_count": 28,
+      "area_min": 30.0,
+      "area_max": 725.0,
+      "area_sum": 10174.0,
+      "area_max_min_ratio": 24.16666603088379,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 18,
+      "grouping_sizes": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 8,
+      "block_count": 29,
+      "area_min": 65.0,
+      "area_max": 702.0,
+      "area_sum": 8505.0,
+      "area_max_min_ratio": 10.800000190734863,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        3,
+        3,
+        4
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 9,
+      "block_count": 30,
+      "area_min": 60.0,
+      "area_max": 702.0,
+      "area_sum": 9628.0,
+      "area_max_min_ratio": 11.699999809265137,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 17,
+      "grouping_sizes": [
+        3,
+        4,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 10,
+      "block_count": 31,
+      "area_min": 40.0,
+      "area_max": 756.0,
+      "area_sum": 9175.0,
+      "area_max_min_ratio": 18.899999618530273,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 13,
+      "grouping_sizes": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 11,
+      "block_count": 32,
+      "area_min": 44.0,
+      "area_max": 552.0,
+      "area_sum": 9435.0,
+      "area_max_min_ratio": 12.545454978942871,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 16,
+      "grouping_sizes": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 12,
+      "block_count": 33,
+      "area_min": 36.0,
+      "area_max": 567.0,
+      "area_sum": 9727.0,
+      "area_max_min_ratio": 15.75,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 14,
+      "grouping_sizes": [
+        3,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 13,
+      "block_count": 34,
+      "area_min": 35.0,
+      "area_max": 700.0,
+      "area_sum": 9305.0,
+      "area_max_min_ratio": 20.0,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        4,
+        3,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 14,
+      "block_count": 35,
+      "area_min": 20.0,
+      "area_max": 648.0,
+      "area_sum": 8091.0,
+      "area_max_min_ratio": 32.400001525878906,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 19,
+      "grouping_sizes": [
+        3,
+        3,
+        4
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 15,
+      "block_count": 36,
+      "area_min": 48.0,
+      "area_max": 810.0,
+      "area_sum": 10479.0,
+      "area_max_min_ratio": 16.875,
+      "fixed_blocks": 2,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 19,
+      "grouping_sizes": [
+        4,
+        4,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 16,
+      "block_count": 37,
+      "area_min": 40.0,
+      "area_max": 841.0,
+      "area_sum": 11255.0,
+      "area_max_min_ratio": 21.024999618530273,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 19,
+      "grouping_sizes": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 17,
+      "block_count": 38,
+      "area_min": 24.0,
+      "area_max": 756.0,
+      "area_sum": 15666.0,
+      "area_max_min_ratio": 31.5,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 19,
+      "grouping_sizes": [
+        5,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 18,
+      "block_count": 39,
+      "area_min": 42.0,
+      "area_max": 810.0,
+      "area_sum": 11238.0,
+      "area_max_min_ratio": 19.285715103149414,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 18,
+      "grouping_sizes": [
+        3,
+        4,
+        5
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 19,
+      "block_count": 40,
+      "area_min": 48.0,
+      "area_max": 784.0,
+      "area_sum": 12290.0,
+      "area_max_min_ratio": 16.33333396911621,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 20,
+      "grouping_sizes": [
+        5,
+        3,
+        4
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 20,
+      "block_count": 41,
+      "area_min": 54.0,
+      "area_max": 676.0,
+      "area_sum": 11463.0,
+      "area_max_min_ratio": 12.518518447875977,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        4,
+        4,
+        5,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 21,
+      "block_count": 42,
+      "area_min": 98.0,
+      "area_max": 702.0,
+      "area_sum": 12959.0,
+      "area_max_min_ratio": 7.163265228271484,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 18,
+      "grouping_sizes": [
+        3,
+        4,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 22,
+      "block_count": 43,
+      "area_min": 20.0,
+      "area_max": 672.0,
+      "area_sum": 13371.0,
+      "area_max_min_ratio": 33.599998474121094,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 18,
+      "grouping_sizes": [
+        3,
+        5,
+        4,
+        5
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 23,
+      "block_count": 44,
+      "area_min": 16.0,
+      "area_max": 784.0,
+      "area_sum": 11230.0,
+      "area_max_min_ratio": 49.0,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 17,
+      "grouping_sizes": [
+        4,
+        4,
+        5,
+        4
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 24,
+      "block_count": 45,
+      "area_min": 24.0,
+      "area_max": 702.0,
+      "area_sum": 13164.0,
+      "area_max_min_ratio": 29.25,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 15,
+      "grouping_sizes": [
+        4,
+        4,
+        5
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 25,
+      "block_count": 46,
+      "area_min": 20.0,
+      "area_max": 729.0,
+      "area_sum": 12449.0,
+      "area_max_min_ratio": 36.45000076293945,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 17,
+      "grouping_sizes": [
+        5,
+        5,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 26,
+      "block_count": 47,
+      "area_min": 25.0,
+      "area_max": 728.0,
+      "area_sum": 17529.0,
+      "area_max_min_ratio": 29.1200008392334,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 17,
+      "grouping_sizes": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 27,
+      "block_count": 48,
+      "area_min": 35.0,
+      "area_max": 644.0,
+      "area_sum": 15515.0,
+      "area_max_min_ratio": 18.399999618530273,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 21,
+      "grouping_sizes": [
+        5,
+        4,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 28,
+      "block_count": 49,
+      "area_min": 28.0,
+      "area_max": 754.0,
+      "area_sum": 15159.0,
+      "area_max_min_ratio": 26.928571701049805,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 18,
+      "grouping_sizes": [
+        5,
+        5,
+        5
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.010338885709643364,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 29,
+      "block_count": 50,
+      "area_min": 20.0,
+      "area_max": 768.0,
+      "area_sum": 19332.0,
+      "area_max_min_ratio": 38.400001525878906,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 21,
+      "grouping_sizes": [
+        4,
+        4,
+        5,
+        4
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 30,
+      "block_count": 51,
+      "area_min": 20.0,
+      "area_max": 756.0,
+      "area_sum": 17903.0,
+      "area_max_min_ratio": 37.79999923706055,
+      "fixed_blocks": 3,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 20,
+      "grouping_sizes": [
+        5,
+        5,
+        5,
+        4
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 31,
+      "block_count": 52,
+      "area_min": 20.0,
+      "area_max": 806.0,
+      "area_sum": 16834.0,
+      "area_max_min_ratio": 40.29999923706055,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 20,
+      "grouping_sizes": [
+        5,
+        5,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 32,
+      "block_count": 53,
+      "area_min": 20.0,
+      "area_max": 784.0,
+      "area_sum": 15771.0,
+      "area_max_min_ratio": 39.20000076293945,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 21,
+      "grouping_sizes": [
+        4,
+        4,
+        6,
+        5
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 33,
+      "block_count": 54,
+      "area_min": 21.0,
+      "area_max": 784.0,
+      "area_sum": 17498.0,
+      "area_max_min_ratio": 37.33333206176758,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        5,
+        5,
+        4
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.019529005512595177,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 34,
+      "block_count": 55,
+      "area_min": 25.0,
+      "area_max": 644.0,
+      "area_sum": 15837.0,
+      "area_max_min_ratio": 25.760000228881836,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 19,
+      "grouping_sizes": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 35,
+      "block_count": 56,
+      "area_min": 25.0,
+      "area_max": 728.0,
+      "area_sum": 16762.0,
+      "area_max_min_ratio": 29.1200008392334,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 21,
+      "grouping_sizes": [
+        5,
+        4,
+        4
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.01148765068501234,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 36,
+      "block_count": 57,
+      "area_min": 48.0,
+      "area_max": 812.0,
+      "area_sum": 19034.0,
+      "area_max_min_ratio": 16.91666603088379,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        5,
+        6,
+        2,
+        4
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 37,
+      "block_count": 58,
+      "area_min": 16.0,
+      "area_max": 648.0,
+      "area_sum": 16211.0,
+      "area_max_min_ratio": 40.5,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        5,
+        5,
+        4,
+        5
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 38,
+      "block_count": 59,
+      "area_min": 20.0,
+      "area_max": 810.0,
+      "area_sum": 17219.0,
+      "area_max_min_ratio": 40.5,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        5,
+        4,
+        6,
+        5
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 39,
+      "block_count": 60,
+      "area_min": 20.0,
+      "area_max": 812.0,
+      "area_sum": 17100.0,
+      "area_max_min_ratio": 40.599998474121094,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        5,
+        5,
+        5
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 40,
+      "block_count": 61,
+      "area_min": 40.0,
+      "area_max": 810.0,
+      "area_sum": 18798.0,
+      "area_max_min_ratio": 20.25,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        5,
+        5,
+        6,
+        3
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 41,
+      "block_count": 62,
+      "area_min": 44.0,
+      "area_max": 783.0,
+      "area_sum": 21084.0,
+      "area_max_min_ratio": 17.795454025268555,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        5,
+        6,
+        6
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 42,
+      "block_count": 63,
+      "area_min": 21.0,
+      "area_max": 783.0,
+      "area_sum": 17486.0,
+      "area_max_min_ratio": 37.28571319580078,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 22,
+      "grouping_sizes": [
+        4,
+        6,
+        5
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 43,
+      "block_count": 64,
+      "area_min": 30.0,
+      "area_max": 729.0,
+      "area_sum": 20009.0,
+      "area_max_min_ratio": 24.299999237060547,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        4,
+        5,
+        6
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 44,
+      "block_count": 65,
+      "area_min": 30.0,
+      "area_max": 810.0,
+      "area_sum": 18807.0,
+      "area_max_min_ratio": 27.0,
+      "fixed_blocks": 4,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 24,
+      "grouping_sizes": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 45,
+      "block_count": 66,
+      "area_min": 16.0,
+      "area_max": 700.0,
+      "area_sum": 19864.0,
+      "area_max_min_ratio": 43.75,
+      "fixed_blocks": 9,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 20,
+      "grouping_sizes": [
+        5,
+        6,
+        6,
+        5
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 46,
+      "block_count": 67,
+      "area_min": 20.0,
+      "area_max": 768.0,
+      "area_sum": 22552.0,
+      "area_max_min_ratio": 38.400001525878906,
+      "fixed_blocks": 9,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 22,
+      "grouping_sizes": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 47,
+      "block_count": 68,
+      "area_min": 42.0,
+      "area_max": 728.0,
+      "area_sum": 22736.0,
+      "area_max_min_ratio": 17.33333396911621,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 28,
+      "grouping_sizes": [
+        5,
+        6,
+        6
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 48,
+      "block_count": 69,
+      "area_min": 40.0,
+      "area_max": 754.0,
+      "area_sum": 23236.0,
+      "area_max_min_ratio": 18.850000381469727,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        5,
+        6,
+        6,
+        6
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 49,
+      "block_count": 70,
+      "area_min": 42.0,
+      "area_max": 792.0,
+      "area_sum": 21636.0,
+      "area_max_min_ratio": 18.85714340209961,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 25,
+      "grouping_sizes": [
+        6,
+        5,
+        6,
+        7
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 50,
+      "block_count": 71,
+      "area_min": 28.0,
+      "area_max": 756.0,
+      "area_sum": 19129.0,
+      "area_max_min_ratio": 27.0,
+      "fixed_blocks": 9,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 28,
+      "grouping_sizes": [
+        5,
+        5,
+        6
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 51,
+      "block_count": 72,
+      "area_min": 16.0,
+      "area_max": 837.0,
+      "area_sum": 23110.0,
+      "area_max_min_ratio": 52.3125,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        6,
+        7,
+        7,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.019529005512595177,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 52,
+      "block_count": 73,
+      "area_min": 24.0,
+      "area_max": 702.0,
+      "area_sum": 18693.0,
+      "area_max_min_ratio": 29.25,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        5,
+        7,
+        6
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.019529005512595177,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 53,
+      "block_count": 74,
+      "area_min": 30.0,
+      "area_max": 783.0,
+      "area_sum": 23744.0,
+      "area_max_min_ratio": 26.100000381469727,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        6,
+        7,
+        5
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 54,
+      "block_count": 75,
+      "area_min": 63.0,
+      "area_max": 825.0,
+      "area_sum": 25876.0,
+      "area_max_min_ratio": 13.095237731933594,
+      "fixed_blocks": 11,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 24,
+      "grouping_sizes": [
+        6,
+        6,
+        7,
+        6
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 55,
+      "block_count": 76,
+      "area_min": 21.0,
+      "area_max": 812.0,
+      "area_sum": 22829.0,
+      "area_max_min_ratio": 38.66666793823242,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 23,
+      "grouping_sizes": [
+        6,
+        7,
+        5,
+        6
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 56,
+      "block_count": 77,
+      "area_min": 32.0,
+      "area_max": 736.0,
+      "area_sum": 25602.0,
+      "area_max_min_ratio": 23.0,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        7,
+        6,
+        7
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 57,
+      "block_count": 78,
+      "area_min": 30.0,
+      "area_max": 756.0,
+      "area_sum": 23897.0,
+      "area_max_min_ratio": 25.200000762939453,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 25,
+      "grouping_sizes": [
+        6,
+        7,
+        2
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.013210798613727093,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 58,
+      "block_count": 79,
+      "area_min": 40.0,
+      "area_max": 756.0,
+      "area_sum": 23156.0,
+      "area_max_min_ratio": 18.899999618530273,
+      "fixed_blocks": 11,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        6,
+        7,
+        3
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 59,
+      "block_count": 80,
+      "area_min": 40.0,
+      "area_max": 800.0,
+      "area_sum": 24223.0,
+      "area_max_min_ratio": 20.0,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 5,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        6,
+        7,
+        7
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 60,
+      "block_count": 81,
+      "area_min": 21.0,
+      "area_max": 812.0,
+      "area_sum": 22222.0,
+      "area_max_min_ratio": 38.66666793823242,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        6,
+        2,
+        7,
+        4
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 61,
+      "block_count": 82,
+      "area_min": 21.0,
+      "area_max": 784.0,
+      "area_sum": 21153.0,
+      "area_max_min_ratio": 37.33333206176758,
+      "fixed_blocks": 12,
+      "preplaced_blocks": 7,
+      "boundary_blocks": 22,
+      "grouping_sizes": [
+        7,
+        6,
+        7,
+        3
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 62,
+      "block_count": 83,
+      "area_min": 30.0,
+      "area_max": 729.0,
+      "area_sum": 23661.0,
+      "area_max_min_ratio": 24.299999237060547,
+      "fixed_blocks": 11,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        7,
+        7,
+        7,
+        6
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 63,
+      "block_count": 84,
+      "area_min": 40.0,
+      "area_max": 841.0,
+      "area_sum": 25200.0,
+      "area_max_min_ratio": 21.024999618530273,
+      "fixed_blocks": 12,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 25,
+      "grouping_sizes": [
+        7,
+        5,
+        6,
+        6
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 64,
+      "block_count": 85,
+      "area_min": 48.0,
+      "area_max": 783.0,
+      "area_sum": 26390.0,
+      "area_max_min_ratio": 16.3125,
+      "fixed_blocks": 5,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        8,
+        7,
+        7,
+        6
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 65,
+      "block_count": 86,
+      "area_min": 24.0,
+      "area_max": 850.0,
+      "area_sum": 27600.0,
+      "area_max_min_ratio": 35.41666793823242,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 5,
+      "boundary_blocks": 28,
+      "grouping_sizes": [
+        6,
+        8,
+        7,
+        7
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 66,
+      "block_count": 87,
+      "area_min": 40.0,
+      "area_max": 760.0,
+      "area_sum": 27286.0,
+      "area_max_min_ratio": 19.0,
+      "fixed_blocks": 12,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 25,
+      "grouping_sizes": [
+        7,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 67,
+      "block_count": 88,
+      "area_min": 20.0,
+      "area_max": 841.0,
+      "area_sum": 26907.0,
+      "area_max_min_ratio": 42.04999923706055,
+      "fixed_blocks": 12,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 29,
+      "grouping_sizes": [
+        6,
+        7,
+        7,
+        4
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 68,
+      "block_count": 89,
+      "area_min": 16.0,
+      "area_max": 810.0,
+      "area_sum": 27649.0,
+      "area_max_min_ratio": 50.625,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 5,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        7,
+        8,
+        7,
+        6
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 69,
+      "block_count": 90,
+      "area_min": 24.0,
+      "area_max": 756.0,
+      "area_sum": 27785.0,
+      "area_max_min_ratio": 31.5,
+      "fixed_blocks": 13,
+      "preplaced_blocks": 6,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        7,
+        6,
+        7,
+        7
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 70,
+      "block_count": 91,
+      "area_min": 24.0,
+      "area_max": 812.0,
+      "area_sum": 28502.0,
+      "area_max_min_ratio": 33.83333206176758,
+      "fixed_blocks": 13,
+      "preplaced_blocks": 7,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        7,
+        7,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 71,
+      "block_count": 92,
+      "area_min": 16.0,
+      "area_max": 800.0,
+      "area_sum": 28295.0,
+      "area_max_min_ratio": 50.0,
+      "fixed_blocks": 6,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        8,
+        6,
+        7
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 72,
+      "block_count": 93,
+      "area_min": 24.0,
+      "area_max": 837.0,
+      "area_sum": 31015.0,
+      "area_max_min_ratio": 34.875,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 33,
+      "grouping_sizes": [
+        7,
+        8,
+        8,
+        1
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 73,
+      "block_count": 94,
+      "area_min": 20.0,
+      "area_max": 667.0,
+      "area_sum": 27283.0,
+      "area_max_min_ratio": 33.349998474121094,
+      "fixed_blocks": 9,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 28,
+      "grouping_sizes": [
+        7,
+        8,
+        8,
+        7
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 74,
+      "block_count": 95,
+      "area_min": 35.0,
+      "area_max": 728.0,
+      "area_sum": 29014.0,
+      "area_max_min_ratio": 20.799999237060547,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 35,
+      "grouping_sizes": [
+        8,
+        7,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.019529005512595177,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 75,
+      "block_count": 96,
+      "area_min": 35.0,
+      "area_max": 783.0,
+      "area_sum": 27053.0,
+      "area_max_min_ratio": 22.371429443359375,
+      "fixed_blocks": 13,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 30,
+      "grouping_sizes": [
+        8,
+        7,
+        7,
+        7
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 76,
+      "block_count": 97,
+      "area_min": 32.0,
+      "area_max": 725.0,
+      "area_sum": 27876.0,
+      "area_max_min_ratio": 22.65625,
+      "fixed_blocks": 14,
+      "preplaced_blocks": 4,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        7,
+        8,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 77,
+      "block_count": 98,
+      "area_min": 16.0,
+      "area_max": 784.0,
+      "area_sum": 27552.0,
+      "area_max_min_ratio": 49.0,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 29,
+      "grouping_sizes": [
+        7,
+        7,
+        7,
+        2
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 78,
+      "block_count": 99,
+      "area_min": 20.0,
+      "area_max": 812.0,
+      "area_sum": 29595.0,
+      "area_max_min_ratio": 40.599998474121094,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 31,
+      "grouping_sizes": [
+        7,
+        7,
+        9,
+        8
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 79,
+      "block_count": 100,
+      "area_min": 20.0,
+      "area_max": 784.0,
+      "area_sum": 28552.0,
+      "area_max_min_ratio": 39.20000076293945,
+      "fixed_blocks": 10,
+      "preplaced_blocks": 7,
+      "boundary_blocks": 30,
+      "grouping_sizes": [
+        9,
+        7,
+        8
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 80,
+      "block_count": 101,
+      "area_min": 20.0,
+      "area_max": 825.0,
+      "area_sum": 27680.0,
+      "area_max_min_ratio": 41.25,
+      "fixed_blocks": 15,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 30,
+      "grouping_sizes": [
+        7,
+        8,
+        9,
+        8
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 81,
+      "block_count": 102,
+      "area_min": 16.0,
+      "area_max": 729.0,
+      "area_sum": 27833.0,
+      "area_max_min_ratio": 45.5625,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 34,
+      "grouping_sizes": [
+        8,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 82,
+      "block_count": 103,
+      "area_min": 21.0,
+      "area_max": 756.0,
+      "area_sum": 29740.0,
+      "area_max_min_ratio": 36.0,
+      "fixed_blocks": 10,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 28,
+      "grouping_sizes": [
+        9,
+        7,
+        9,
+        7
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 83,
+      "block_count": 104,
+      "area_min": 36.0,
+      "area_max": 841.0,
+      "area_sum": 29288.0,
+      "area_max_min_ratio": 23.36111068725586,
+      "fixed_blocks": 10,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 31,
+      "grouping_sizes": [
+        9,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 84,
+      "block_count": 105,
+      "area_min": 20.0,
+      "area_max": 780.0,
+      "area_sum": 29634.0,
+      "area_max_min_ratio": 39.0,
+      "fixed_blocks": 14,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 31,
+      "grouping_sizes": [
+        9,
+        7,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 85,
+      "block_count": 106,
+      "area_min": 20.0,
+      "area_max": 841.0,
+      "area_sum": 30363.0,
+      "area_max_min_ratio": 42.04999923706055,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 32,
+      "grouping_sizes": [
+        8,
+        7,
+        8,
+        7
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 86,
+      "block_count": 107,
+      "area_min": 36.0,
+      "area_max": 825.0,
+      "area_sum": 34841.0,
+      "area_max_min_ratio": 22.91666603088379,
+      "fixed_blocks": 9,
+      "preplaced_blocks": 5,
+      "boundary_blocks": 27,
+      "grouping_sizes": [
+        8,
+        8,
+        9,
+        3
+      ],
+      "mib_sizes": [
+        5
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 87,
+      "block_count": 108,
+      "area_min": 32.0,
+      "area_max": 812.0,
+      "area_sum": 32724.0,
+      "area_max_min_ratio": 25.375,
+      "fixed_blocks": 15,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 26,
+      "grouping_sizes": [
+        7,
+        3,
+        7
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 88,
+      "block_count": 109,
+      "area_min": 20.0,
+      "area_max": 756.0,
+      "area_sum": 35968.0,
+      "area_max_min_ratio": 37.79999923706055,
+      "fixed_blocks": 15,
+      "preplaced_blocks": 6,
+      "boundary_blocks": 36,
+      "grouping_sizes": [
+        8,
+        9,
+        8
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 89,
+      "block_count": 110,
+      "area_min": 16.0,
+      "area_max": 800.0,
+      "area_sum": 28917.0,
+      "area_max_min_ratio": 50.0,
+      "fixed_blocks": 7,
+      "preplaced_blocks": 9,
+      "boundary_blocks": 29,
+      "grouping_sizes": [
+        9,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 90,
+      "block_count": 111,
+      "area_min": 25.0,
+      "area_max": 841.0,
+      "area_sum": 33298.0,
+      "area_max_min_ratio": 33.63999938964844,
+      "fixed_blocks": 15,
+      "preplaced_blocks": 5,
+      "boundary_blocks": 29,
+      "grouping_sizes": [
+        8,
+        9,
+        9,
+        9
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 91,
+      "block_count": 112,
+      "area_min": 20.0,
+      "area_max": 825.0,
+      "area_sum": 32107.0,
+      "area_max_min_ratio": 41.25,
+      "fixed_blocks": 11,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 33,
+      "grouping_sizes": [
+        8,
+        9,
+        6
+      ],
+      "mib_sizes": [
+        6
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 92,
+      "block_count": 113,
+      "area_min": 24.0,
+      "area_max": 800.0,
+      "area_sum": 31458.0,
+      "area_max_min_ratio": 33.33333206176758,
+      "fixed_blocks": 16,
+      "preplaced_blocks": 2,
+      "boundary_blocks": 33,
+      "grouping_sizes": [
+        9,
+        9,
+        5
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 93,
+      "block_count": 114,
+      "area_min": 21.0,
+      "area_max": 792.0,
+      "area_sum": 34072.0,
+      "area_max_min_ratio": 37.71428680419922,
+      "fixed_blocks": 11,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 34,
+      "grouping_sizes": [
+        9,
+        5,
+        8,
+        8
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 94,
+      "block_count": 115,
+      "area_min": 20.0,
+      "area_max": 783.0,
+      "area_sum": 35585.0,
+      "area_max_min_ratio": 39.150001525878906,
+      "fixed_blocks": 16,
+      "preplaced_blocks": 5,
+      "boundary_blocks": 35,
+      "grouping_sizes": [
+        9,
+        9,
+        5,
+        9
+      ],
+      "mib_sizes": [
+        3
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 95,
+      "block_count": 116,
+      "area_min": 25.0,
+      "area_max": 841.0,
+      "area_sum": 34143.0,
+      "area_max_min_ratio": 33.63999938964844,
+      "fixed_blocks": 10,
+      "preplaced_blocks": 6,
+      "boundary_blocks": 37,
+      "grouping_sizes": [
+        9,
+        8,
+        9
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 96,
+      "block_count": 117,
+      "area_min": 20.0,
+      "area_max": 825.0,
+      "area_sum": 35946.0,
+      "area_max_min_ratio": 41.25,
+      "fixed_blocks": 17,
+      "preplaced_blocks": 1,
+      "boundary_blocks": 33,
+      "grouping_sizes": [
+        9,
+        9,
+        7,
+        8
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 97,
+      "block_count": 118,
+      "area_min": 21.0,
+      "area_max": 729.0,
+      "area_sum": 36037.0,
+      "area_max_min_ratio": 34.71428680419922,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 3,
+      "boundary_blocks": 33,
+      "grouping_sizes": [
+        9,
+        10,
+        8
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 98,
+      "block_count": 119,
+      "area_min": 20.0,
+      "area_max": 784.0,
+      "area_sum": 34727.0,
+      "area_max_min_ratio": 39.20000076293945,
+      "fixed_blocks": 8,
+      "preplaced_blocks": 7,
+      "boundary_blocks": 31,
+      "grouping_sizes": [
+        9,
+        3,
+        9
+      ],
+      "mib_sizes": [
+        4
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    },
+    {
+      "test_id": 99,
+      "block_count": 120,
+      "area_min": 20.0,
+      "area_max": 841.0,
+      "area_sum": 33544.0,
+      "area_max_min_ratio": 42.04999923706055,
+      "fixed_blocks": 10,
+      "preplaced_blocks": 6,
+      "boundary_blocks": 36,
+      "grouping_sizes": [
+        9,
+        10,
+        9
+      ],
+      "mib_sizes": [
+        7
+      ],
+      "b2b_weight_max": 0.033888570964336395,
+      "p2b_weight_max": 0.0005743825458921492
+    }
+  ],
+  "scope": "Observed input coverage of public100 only; missing patterns are not claimed impossible in FloorSet."
+}

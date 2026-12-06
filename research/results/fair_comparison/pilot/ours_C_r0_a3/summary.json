@@ -1,0 +1,14 @@
+{
+  "method": "ours_C",
+  "repeat": 0,
+  "cases": 3,
+  "total_score": 1.0300913626083186,
+  "hard_feasible": 3,
+  "qa_feasible": 3,
+  "errors": 0,
+  "total_solve_seconds": 4.770253405999938,
+  "init_seconds": 13.69414348600003,
+  "warmup_seconds": 0.6099625859999378,
+  "start_epoch": 1796571962.4331975,
+  "end_epoch": 1796571967.5353189
+}

@@ -1,6 +1,6 @@
-# 最新研究與 AI 審查入口（2026-12-06）
+# 最新研究與 AI 審查入口（2026-12-07）
 
-請先閱讀 [AI_REVIEW_START_HERE.md](AI_REVIEW_START_HERE.md)，內含完整文獻研究、結果索引、失敗紀錄、重現方法及待核對事項。固定入口成本 1.040967；實驗性線長精修 1.035647，均為公開開發集 R=1，不能當成正式競賽排名。
+請先閱讀 [AI_REVIEW_START_HERE.md](AI_REVIEW_START_HERE.md)。新的[資源控制比較報告](research/results/fair_comparison/REPORT.md)列出原公開 100 題的品質與實測時間；[比較協定](research/docs/FAIR_COMPARISON_PROTOCOL.md)說明設定選擇、計時範圍及解讀。品質為本機 R=1，並非正式競賽排名。
 
 ---
 

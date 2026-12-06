@@ -1,0 +1,3 @@
+{"phase": "importing_libraries", "method": "ours_C"}
+{"phase": "loading_public_inputs", "method": "ours_C"}
+{"phase": "initializing_optimizer", "method": "ours_C"}

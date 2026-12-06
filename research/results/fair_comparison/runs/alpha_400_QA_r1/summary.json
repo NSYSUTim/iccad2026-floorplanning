@@ -1,0 +1,14 @@
+{
+  "method": "alpha_400_QA",
+  "repeat": 1,
+  "cases": 100,
+  "total_score": 1.1570949845866891,
+  "hard_feasible": 100,
+  "qa_feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 329.0737788739989,
+  "init_seconds": 2.048722638000072,
+  "warmup_seconds": 8.18370292399959,
+  "start_epoch": 1796578754.2816505,
+  "end_epoch": 1796579112.2536504
+}

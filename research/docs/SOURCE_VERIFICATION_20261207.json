@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-07 Asia/Taipei",
+  "scope": "Primary sources rechecked for this stage-closeout. Numerical results are from local saved runs, not author headline comparisons.",
+  "sources": [
+    {
+      "url": "https://github.com/IntelLabs/FloorSet/blob/62734a5c14fc50c963dfb994a02e6d4a67695aa1/iccad2026contest/README.md",
+      "claims": [
+        "Contest relaxations and allowed hard/soft constraints",
+        "Public100 and hidden100",
+        "R=1 local scoring, exp(n/12), runtime normalization"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.04957",
+      "claims": [
+        "Trinity preprint record; no conference acceptance asserted"
+      ]
+    },
+    {
+      "url": "https://wqtang.com/",
+      "claims": [
+        "Author labels Trinity a preprint"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2610.04957v1#A11.SS6",
+      "claims": [
+        "K.6 best-of-N uses reference wirelength and area",
+        "Table52 mean1.0144 versus weighted total1.0213"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.34046",
+      "claims": [
+        "Accepted ICCAD2026; SDP/ALM/SOCP prior art"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2610.34046v1",
+      "claims": [
+        "Fixed IO outline and aspect ratio [1/3,3]",
+        "100 parallel trials best selection",
+        "Area cone is a lower bound; group contact formulas already exist"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/html/2405.05495v3",
+      "claims": [
+        "General floorplanning described as NP-hard",
+        "CA-SA and parallel PARSAC; not reproduced in full by the serial Task-C port"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kai-rayward/astra-floorset/b29f75112e2833b482db86175cb18c8234a6cd5d/README.md",
+      "claims": [
+        "Public author result versus unreleased organizer hidden data",
+        "Author estimates are not organizer ranking"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ZFTurbo/Alpha-FloorPlan/9ae9048a23f26fcc956116e66322e7b1a6c52b4c/README.md",
+      "claims": [
+        "Public contest implementation and method description; official contest rules supersede outdated fixed-outline prose"
+      ]
+    },
+    {
+      "url": "https://www.iccad-contest.org/2026/Winners.html",
+      "claims": [
+        "ProblemC first three team IDs and named members; no algorithm guessed from ranking"
+      ]
+    }
+  ]
+}

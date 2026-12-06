@@ -6,6 +6,7 @@ iteratively. Every returned change must pass a reference-free official-quality
 bound. References, labels and dataset identifiers are never available.
 """
 import time
+import os
 
 import numpy as np
 
@@ -91,7 +92,8 @@ def polish_exact_area(inst, prediction, iterations=4, seconds=3., trust=2., poli
         bw.value, bh.value = widths - aw * current_u, heights - ah * current_u
         try:
             problem.solve(solver="CLARABEL", warm_start=True, max_iter=150, time_limit=float(seconds),
-                          tol_gap_abs=1e-8, tol_gap_rel=1e-8, tol_feas=1e-8)
+                          tol_gap_abs=1e-8, tol_gap_rel=1e-8, tol_feas=1e-8,
+                          max_threads=int(os.environ.get("FLOORPLAN_SOLVER_THREADS", "0")))
         except cp.SolverError as error:
             history.append({"status": "solver_error", "error": str(error)})
             break

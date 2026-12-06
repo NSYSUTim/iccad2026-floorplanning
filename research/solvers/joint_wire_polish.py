@@ -16,6 +16,8 @@ class MyOptimizer(_current.MyOptimizer):
         baseline = super().solve(*args, **kwargs)
         selected, info = compact_wirelength(self.last_instance, baseline, ordered=self.ordered_compaction)
         info["block_count"] = self.last_instance.block_count
+        self.last_wire_baseline = baseline
+        self.last_wire_info = info
         path = os.environ.get("FLOORPLAN_PROFILE_PATH")
         if path:
             with Path(path).with_name("wire_profiles.jsonl").open("a", encoding="utf-8") as f:

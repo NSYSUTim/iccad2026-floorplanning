@@ -1,0 +1,111 @@
+{"phase": "importing_libraries", "method": "astra_default"}
+{"phase": "loading_public_inputs", "method": "astra_default"}
+{"phase": "initializing_optimizer", "method": "astra_default"}
+{"phase": "warming_optimizer", "method": "astra_default", "init_seconds": 21.524189483001464}
+/mnt/c/Users/0402t/桌面/2026 ICCAD Problem C/tmp/research/public_baselines/astra/op_wrapper.py:1534: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  else:res=solve_lp(coeff,A_ub=A,b_ub=rhs,A_eq=E,b_eq=erhs,bounds=bounds,method='highs-ipm' if wire is not None and nv>=10000 else 'highs',
+{"method": "astra_default", "repeat": 2, "done": 1, "n": 91, "seconds": 1.9518, "error": null}
+/mnt/c/Users/0402t/桌面/2026 ICCAD Problem C/tmp/research/public_baselines/astra/op_wrapper.py:1318: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  return linprog(coeff,A_ub=A_ub,b_ub=b_ub,A_eq=A_eq,b_eq=b_eq,bounds=bounds,
+{"method": "astra_default", "repeat": 2, "done": 2, "n": 82, "seconds": 2.5301, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 3, "n": 73, "seconds": 0.5311, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 4, "n": 30, "seconds": 0.1812, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 5, "n": 111, "seconds": 1.4722, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 6, "n": 46, "seconds": 0.2969, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 7, "n": 98, "seconds": 0.3633, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 8, "n": 26, "seconds": 0.3657, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 9, "n": 53, "seconds": 0.3421, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 10, "n": 21, "seconds": 0.1628, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 11, "n": 116, "seconds": 2.2993, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 12, "n": 76, "seconds": 1.7531, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 13, "n": 50, "seconds": 0.3608, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 14, "n": 88, "seconds": 1.2725, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 15, "n": 51, "seconds": 0.7973, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 16, "n": 109, "seconds": 0.7213, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 17, "n": 66, "seconds": 1.8022, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 18, "n": 58, "seconds": 0.7433, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 19, "n": 35, "seconds": 0.3177, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 20, "n": 33, "seconds": 0.2559, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 21, "n": 68, "seconds": 0.7509, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 22, "n": 107, "seconds": 1.5983, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 23, "n": 40, "seconds": 0.3098, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 24, "n": 108, "seconds": 0.4118, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 25, "n": 100, "seconds": 0.5991, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 26, "n": 106, "seconds": 1.6064, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 27, "n": 70, "seconds": 0.4722, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 28, "n": 63, "seconds": 1.0928, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 29, "n": 32, "seconds": 0.2346, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 30, "n": 89, "seconds": 1.0809, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 31, "n": 64, "seconds": 1.1918, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 32, "n": 42, "seconds": 0.9064, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 33, "n": 28, "seconds": 0.1325, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 34, "n": 27, "seconds": 0.1604, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 35, "n": 41, "seconds": 0.5791, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 36, "n": 85, "seconds": 2.5515, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 37, "n": 24, "seconds": 0.167, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 38, "n": 62, "seconds": 0.5541, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 39, "n": 83, "seconds": 0.3064, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 40, "n": 104, "seconds": 0.6791, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 41, "n": 22, "seconds": 0.3222, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 42, "n": 74, "seconds": 0.474, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 43, "n": 43, "seconds": 0.3379, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 44, "n": 49, "seconds": 0.7368, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 45, "n": 72, "seconds": 0.6947, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 46, "n": 67, "seconds": 1.226, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 47, "n": 29, "seconds": 0.176, "error": null}
+/mnt/c/Users/0402t/桌面/2026 ICCAD Problem C/tmp/research/public_baselines/astra/op_wrapper.py:1560: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  else:again=solve_lp(coeff,A_ub=A,b_ub=rhs,A_eq=E,b_eq=newrhs,bounds=newbounds,method='highs-ipm' if wire is not None and nv>=10000 else 'highs',
+{"method": "astra_default", "repeat": 2, "done": 48, "n": 71, "seconds": 0.6918, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 49, "n": 77, "seconds": 0.5352, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 50, "n": 57, "seconds": 0.6909, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 51, "n": 39, "seconds": 0.2933, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 52, "n": 99, "seconds": 1.9525, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 53, "n": 105, "seconds": 0.6936, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 54, "n": 23, "seconds": 0.17, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 55, "n": 93, "seconds": 1.252, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 56, "n": 31, "seconds": 0.2608, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 57, "n": 45, "seconds": 0.4989, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 58, "n": 37, "seconds": 0.2144, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 59, "n": 80, "seconds": 1.1468, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 60, "n": 119, "seconds": 0.3878, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 61, "n": 102, "seconds": 2.9133, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 62, "n": 60, "seconds": 0.4514, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 63, "n": 52, "seconds": 0.4642, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 64, "n": 78, "seconds": 0.8046, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 65, "n": 75, "seconds": 2.1247, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 66, "n": 97, "seconds": 2.1548, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 67, "n": 44, "seconds": 0.1588, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 68, "n": 96, "seconds": 2.3183, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 69, "n": 36, "seconds": 0.2127, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 70, "n": 95, "seconds": 3.3094, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 71, "n": 117, "seconds": 2.1849, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 72, "n": 25, "seconds": 0.2283, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 73, "n": 86, "seconds": 2.2072, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 74, "n": 59, "seconds": 0.3487, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 75, "n": 94, "seconds": 0.3307, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 76, "n": 120, "seconds": 2.7624, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 77, "n": 84, "seconds": 2.1765, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 78, "n": 115, "seconds": 1.3919, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 79, "n": 55, "seconds": 0.5531, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 80, "n": 110, "seconds": 2.0694, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 81, "n": 69, "seconds": 0.7854, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 82, "n": 103, "seconds": 0.421, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 83, "n": 113, "seconds": 1.7725, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 84, "n": 79, "seconds": 0.9493, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 85, "n": 90, "seconds": 0.7537, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 86, "n": 48, "seconds": 0.443, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 87, "n": 65, "seconds": 0.6556, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 88, "n": 34, "seconds": 0.4042, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 89, "n": 54, "seconds": 1.2961, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 90, "n": 87, "seconds": 1.1083, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 91, "n": 92, "seconds": 1.122, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 92, "n": 81, "seconds": 0.5767, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 93, "n": 56, "seconds": 0.4528, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 94, "n": 114, "seconds": 1.5306, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 95, "n": 112, "seconds": 0.3236, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 96, "n": 61, "seconds": 1.2984, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 97, "n": 118, "seconds": 0.4211, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 98, "n": 101, "seconds": 1.5939, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 99, "n": 38, "seconds": 0.3506, "error": null}
+{"method": "astra_default", "repeat": 2, "done": 100, "n": 47, "seconds": 0.4027, "error": null}
+{"method": "astra_default", "repeat": 2, "cases": 100, "total_score": 1.0824782648056208, "hard_feasible": 100, "qa_feasible": 100, "errors": 0, "total_solve_seconds": 92.48817705599868, "init_seconds": 21.524189483001464, "warmup_seconds": 0.5885061280005175, "start_epoch": 1796587669.71397, "end_epoch": 1796587777.6982887}

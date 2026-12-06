@@ -1,5 +1,11 @@
 [
   {
+    "experiment": "fair_comparison",
+    "path": "research/results/fair_comparison/evidence.zip",
+    "files": 338,
+    "bytes": 897740
+  },
+  {
     "experiment": "joint_contacts_synthetic23",
     "path": "research/results/joint_contacts_synthetic23/evidence.zip",
     "files": 16,

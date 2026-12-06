@@ -1,0 +1,6 @@
+{
+  "command": "env PYTHONPATH=vendor/Trinity/src /var/tmp/iccad-fair-20261206/venv/bin/python -m pytest tests/test_contact_quantization.py -q --capture=sys",
+  "passed": 3,
+  "seconds": 13.81,
+  "scope": "New optional prototype only; not a rerun of the historical 47-test suite."
+}

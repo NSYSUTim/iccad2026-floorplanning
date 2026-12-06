@@ -1,0 +1,8 @@
+{"phase": "importing_libraries", "method": "ours_C"}
+{"phase": "loading_public_inputs", "method": "ours_C"}
+{"phase": "initializing_optimizer", "method": "ours_C"}
+{"phase": "warming_optimizer", "method": "ours_C", "init_seconds": 13.69414348600003}
+{"method": "ours_C", "repeat": 0, "done": 1, "n": 21, "seconds": 0.284, "error": null}
+{"method": "ours_C", "repeat": 0, "done": 2, "n": 60, "seconds": 0.6081, "error": null}
+{"method": "ours_C", "repeat": 0, "done": 3, "n": 120, "seconds": 3.8781, "error": null}
+{"method": "ours_C", "repeat": 0, "cases": 3, "total_score": 1.0300913626083186, "hard_feasible": 3, "qa_feasible": 3, "errors": 0, "total_solve_seconds": 4.770253405999938, "init_seconds": 13.69414348600003, "warmup_seconds": 0.6099625859999378, "start_epoch": 1796571962.4331975, "end_epoch": 1796571967.5353189}

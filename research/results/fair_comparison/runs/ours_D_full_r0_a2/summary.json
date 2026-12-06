@@ -1,0 +1,14 @@
+{
+  "method": "ours_D_full",
+  "repeat": 0,
+  "cases": 100,
+  "total_score": 1.0356743600207692,
+  "hard_feasible": 100,
+  "qa_feasible": 100,
+  "errors": 0,
+  "total_solve_seconds": 136.84419466200188,
+  "init_seconds": 12.640525145000083,
+  "warmup_seconds": 0.5896425519999866,
+  "start_epoch": 1796573177.0371263,
+  "end_epoch": 1796573339.4914556
+}

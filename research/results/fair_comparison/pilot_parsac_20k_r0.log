@@ -1,0 +1,8 @@
+{"phase": "importing_libraries", "method": "parsac_20k"}
+{"phase": "loading_public_inputs", "method": "parsac_20k"}
+{"phase": "initializing_optimizer", "method": "parsac_20k"}
+{"phase": "warming_optimizer", "method": "parsac_20k", "init_seconds": 4.523365560000002}
+{"method": "parsac_20k", "repeat": 0, "done": 1, "n": 21, "seconds": 0.7878, "error": null}
+{"method": "parsac_20k", "repeat": 0, "done": 2, "n": 60, "seconds": 3.0145, "error": null}
+{"method": "parsac_20k", "repeat": 0, "done": 3, "n": 120, "seconds": 9.1012, "error": null}
+{"method": "parsac_20k", "repeat": 0, "cases": 3, "total_score": 5.113970755077742, "hard_feasible": 3, "qa_feasible": 3, "errors": 0, "total_solve_seconds": 12.903476677999834, "init_seconds": 4.523365560000002, "warmup_seconds": 0.762543093999966, "start_epoch": 1796572584.8633862, "end_epoch": 1796572598.6667602}

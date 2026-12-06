@@ -1,5 +1,5 @@
 {
-  "stage": "Frozen default C retained; expanded related-method study and wire-repair prototypes validated",
+  "stage": "Completed controlled one-CPU comparison: 11 presets x 100 cases x 3 repetitions; C default retained",
   "official_evaluator_modified": false,
   "completed": [
     "Official original 21/60/120-block baseline",
@@ -52,15 +52,19 @@
     "Full-wire prototype: independent synthetic23 all hard-feasible, nonnegative/finite and inputs unchanged.",
     "Alpha/OPC negative-coordinate cases repaired by input-only relation/position LP; cached100 geometry re-evaluated, changed-case actual entry outputs exactly matched.",
     "47 tests passed, including official-loader selection, weighted-pin conic objective, incumbent preservation and exact official dtype forwarding.",
-    "Astra with shared geometric core and incumbent quality certificate evaluated full100; same-call start-versus-selected audit recorded separately from cross-process differences."
+    "Astra with shared geometric core and incumbent quality certificate evaluated full100; same-call start-versus-selected audit recorded separately from cross-process differences.",
+    "Controlled Linux single-CPU public100 study: 33 accepted full runs; quality/time ranges, paired audits and excluded-load evidence retained.",
+    "All 33 accepted runs: 3,300 saved calls regraded for official metric agreement; method-specific sensitivity and input-coverage profiles completed.",
+    "Twelve constructed feasible mechanism stress cases executed with C and Astra4; optional dyadic contact canonicalization fixes four C stress cases, negligible public-set gain; not adopted.",
+    "Three new numerical-contact tests passed separately from the historical 47-test Windows suite and controlled Linux 12-test subset."
   ],
   "pending": [
     "Comparable NVIDIA GPU timing and evaluation on unseen contest-like cases",
     "Independent quality/generalization study beyond the public development set",
     "Further runtime optimization; hidden contest ranking cannot be inferred from the local neutral-runtime score",
-    "Equal-time/core-budget frontier against full PARSAC, input-only Trinity paper-style settings, Astra and other strong initializers.",
     "Independent quality evaluation disjoint from optimizer tuning and, where verifiable, pretrained-model training; audit raw versus MIB-fixed protocols.",
-    "Controlled local-topology-search experiment against random neighborhoods, additional model draws and short SA."
+    "Controlled local-topology-search experiment against random neighborhoods, additional model draws and short SA.",
+    "Enforced per-case deadline and broader original-paper presets, if those are the next research claims; published preset quality/time front is already complete."
   ],
   "limitations": [
     "No NVIDIA GPU on this machine",
@@ -84,7 +88,7 @@
     "polish_min_violation": 0.1,
     "polish_min_area_ratio": 1.01,
     "seed": 20261206,
-    "selection_note": "Frozen selected default; not the lowest experimental neutral-runtime quality score."
+    "selection_note": "Historical frozen default C; latest cross-method study is controlled_comparison, not this older single-run score."
   },
   "artifacts": {
     "entrypoint": "optimizer.py",
@@ -92,15 +96,17 @@
     "official_verification": "results/official_entrypoint_val100/verification.json",
     "independent_replay": "results/standalone_bundle_case111/verification.json",
     "plot": "results/figures/exact_area_ablation.png",
-    "layout_plot": "results/figures/layout111_exact_area.png"
+    "layout_plot": "results/figures/layout111_exact_area.png",
+    "closeout_report": "docs/RESEARCH_CLOSEOUT_REPORT.md",
+    "claim_audit": "docs/DISCUSSION_CLAIM_AUDIT.md"
   },
   "related_methods_review": {
-    "date": "2026-12-06 Asia/Taipei",
+    "date": "2026-12-07 Asia/Taipei",
     "review": "docs/RELATED_METHODS_REVIEW.md",
     "admissions_statement": "docs/ADMISSIONS_RESEARCH_STATEMENT.md",
     "numeric_audit": "results/related_methods_review/audit.json",
     "raw_pair_audit": "results/related_raw_pair_audit.json",
-    "claim_scope": "Initial development-set evidence; no academic novelty, equal-budget dominance, exact paper replication, or hidden-contest-ranking claim.",
+    "claim_scope": "Completed resource-controlled public-set quality/time comparison; no universal dominance, academic novelty, full-paper replication, unseen-data generalization, or hidden ranking claim.",
     "source_pins": "tmp/research/related_work_sources/repo_pins.json",
     "completed_runs": {
       "alpha": {
@@ -173,5 +179,461 @@
     "experiment": "related_wire_pareto_v2_val100",
     "official_local_score": 1.0356471064525339,
     "scope": "Public development100, R=1, not a runtime or generalization result"
+  },
+  "controlled_comparison": {
+    "status": "complete",
+    "completed_runs": 33,
+    "unique_cases": 100,
+    "protocol_sha256": "056ca7782d35251a2e05fb76dfb9e2b740d7b0f7466960e2aa26507d91ba4090",
+    "report": "results/fair_comparison/REPORT.md",
+    "analysis": "results/fair_comparison/analysis.json",
+    "metrics": "Unmodified official R=1 quality and actual solve wall time, reported jointly",
+    "equal_per_case_deadline_claimed": false,
+    "unseen_data_required_for_resource_fairness": false,
+    "presets": [
+      {
+        "method": "ours_C",
+        "display_name": "本方法 C",
+        "score_median": 1.044362947857638,
+        "score_min": 1.0409989468148502,
+        "score_max": 1.046381606702659,
+        "solve_seconds_median": 89.65703636600074,
+        "solve_seconds_min": 85.49516268900516,
+        "solve_seconds_max": 94.82648005898955,
+        "per_case_seconds_median": 0.7039118485008657,
+        "per_case_seconds_p95": 2.0310911000001397,
+        "per_case_seconds_max": 3.8491463200007274,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 12.204832358999738,
+        "warmup_seconds_median": 0.5418835480013513,
+        "process_wall_seconds_median": 152.54824590682983,
+        "host_mean_percent_max": 26.82184444367501,
+        "host_p95_percent_max": 36.95090439276486,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/ours_C_r0",
+          "results/fair_comparison/runs/ours_C_r1",
+          "results/fair_comparison/runs/ours_C_r2"
+        ],
+        "dominated_by": [],
+        "dominated_across_observed_ranges_by": []
+      },
+      {
+        "method": "ours_D_full",
+        "display_name": "C＋完整線長精修",
+        "score_median": 1.0433072009680147,
+        "score_min": 1.0356743600207692,
+        "score_max": 1.0435870677515304,
+        "solve_seconds_median": 136.84419466200188,
+        "solve_seconds_min": 128.16433363598662,
+        "solve_seconds_max": 141.91068245499991,
+        "per_case_seconds_median": 0.9670084150002367,
+        "per_case_seconds_p95": 3.5629085330001544,
+        "per_case_seconds_max": 6.439658235000024,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 12.640525145000083,
+        "warmup_seconds_median": 0.5728396920003433,
+        "process_wall_seconds_median": 209.26937651634216,
+        "host_mean_percent_max": 26.668738229483182,
+        "host_p95_percent_max": 36.876640419947506,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/ours_D_full_r0_a2",
+          "results/fair_comparison/runs/ours_D_full_r1",
+          "results/fair_comparison/runs/ours_D_full_r2"
+        ],
+        "dominated_by": [],
+        "dominated_across_observed_ranges_by": []
+      },
+      {
+        "method": "trinity_LP_100",
+        "display_name": "Trinity 小模型＋LP（100 步）",
+        "score_median": 2.1060128099073756,
+        "score_min": 2.04706487567265,
+        "score_max": 2.1575056915785478,
+        "solve_seconds_median": 171.8532200159966,
+        "solve_seconds_min": 170.64698497998688,
+        "solve_seconds_max": 190.6245924550185,
+        "per_case_seconds_median": 1.558020724499329,
+        "per_case_seconds_p95": 3.2411727259986947,
+        "per_case_seconds_max": 5.4715201830003934,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 10.33294640799977,
+        "warmup_seconds_median": 0.7305235439998796,
+        "process_wall_seconds_median": 240.28191423416138,
+        "host_mean_percent_max": 26.578147236640593,
+        "host_p95_percent_max": 33.549222797927456,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/trinity_LP_100_r0",
+          "results/fair_comparison/runs/trinity_LP_100_r1",
+          "results/fair_comparison/runs/trinity_LP_100_r2"
+        ],
+        "dominated_by": [
+          "ours_C",
+          "ours_D_full",
+          "astra_default",
+          "opc_QA"
+        ],
+        "dominated_across_observed_ranges_by": [
+          "ours_C",
+          "ours_D_full",
+          "astra_default",
+          "opc_QA"
+        ]
+      },
+      {
+        "method": "trinity_LP_400",
+        "display_name": "Trinity 小模型＋LP（400 步）",
+        "score_median": 2.115413244451212,
+        "score_min": 2.114572685466404,
+        "score_max": 2.1436141185463984,
+        "solve_seconds_median": 369.1926381829953,
+        "solve_seconds_min": 357.83212037900375,
+        "solve_seconds_max": 414.9182356980018,
+        "per_case_seconds_median": 3.5297782459995233,
+        "per_case_seconds_p95": 5.998463541000092,
+        "per_case_seconds_max": 8.999433613000292,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 11.10566444899996,
+        "warmup_seconds_median": 2.1984038760001567,
+        "process_wall_seconds_median": 457.152535200119,
+        "host_mean_percent_max": 27.0437225110234,
+        "host_p95_percent_max": 36.13989637305699,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/trinity_LP_400_r0",
+          "results/fair_comparison/runs/trinity_LP_400_r1_a2",
+          "results/fair_comparison/runs/trinity_LP_400_r2"
+        ],
+        "dominated_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA",
+          "alpha_400_QA"
+        ],
+        "dominated_across_observed_ranges_by": [
+          "ours_C",
+          "ours_D_full",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA",
+          "alpha_400_QA"
+        ]
+      },
+      {
+        "method": "astra_default",
+        "display_name": "Astra（1 起點）",
+        "score_median": 1.0824782648056215,
+        "score_min": 1.0824782648056208,
+        "score_max": 1.0824782648056215,
+        "solve_seconds_median": 100.00887432699938,
+        "solve_seconds_min": 92.48817705599868,
+        "solve_seconds_max": 102.39331074200345,
+        "per_case_seconds_median": 0.6908159199995225,
+        "per_case_seconds_p95": 2.5348607060004724,
+        "per_case_seconds_max": 3.720845659000588,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 21.524189483001464,
+        "warmup_seconds_median": 0.6242381310003111,
+        "process_wall_seconds_median": 166.78026628494263,
+        "host_mean_percent_max": 25.81262758723724,
+        "host_p95_percent_max": 36.63239074550128,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/astra_default_r0",
+          "results/fair_comparison/runs/astra_default_r1",
+          "results/fair_comparison/runs/astra_default_r2"
+        ],
+        "dominated_by": [
+          "ours_C"
+        ],
+        "dominated_across_observed_ranges_by": []
+      },
+      {
+        "method": "astra_starts4",
+        "display_name": "Astra（4 起點）",
+        "score_median": 1.0368988867608022,
+        "score_min": 1.0368988867608022,
+        "score_max": 1.0368988867608022,
+        "solve_seconds_median": 196.51478276199987,
+        "solve_seconds_min": 188.98425728699294,
+        "solve_seconds_max": 207.93559591199755,
+        "per_case_seconds_median": 1.4383373370005756,
+        "per_case_seconds_p95": 5.611588698000105,
+        "per_case_seconds_max": 8.72082187299975,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 21.406855899999755,
+        "warmup_seconds_median": 1.2696434439999393,
+        "process_wall_seconds_median": 272.6678469181061,
+        "host_mean_percent_max": 25.77383072703708,
+        "host_p95_percent_max": 34.02597402597402,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/astra_starts4_r0",
+          "results/fair_comparison/runs/astra_starts4_r1",
+          "results/fair_comparison/runs/astra_starts4_r2"
+        ],
+        "dominated_by": [],
+        "dominated_across_observed_ranges_by": []
+      },
+      {
+        "method": "opc_QA",
+        "display_name": "OPC＋QA",
+        "score_median": 1.6154133665121388,
+        "score_min": 1.6154133665121388,
+        "score_max": 1.6154133665121388,
+        "solve_seconds_median": 20.17098207300114,
+        "solve_seconds_min": 19.50302876799651,
+        "solve_seconds_max": 21.311669245998928,
+        "per_case_seconds_median": 0.17958673650014134,
+        "per_case_seconds_p95": 0.4174569300002986,
+        "per_case_seconds_max": 0.5877018510000198,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 0.08370574000036868,
+        "warmup_seconds_median": 0.09555370599991875,
+        "process_wall_seconds_median": 60.85958695411682,
+        "host_mean_percent_max": 26.643156340638647,
+        "host_p95_percent_max": 40.625,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/opc_QA_r0",
+          "results/fair_comparison/runs/opc_QA_r1",
+          "results/fair_comparison/runs/opc_QA_r2"
+        ],
+        "dominated_by": [],
+        "dominated_across_observed_ranges_by": []
+      },
+      {
+        "method": "alpha_100_QA",
+        "display_name": "Alpha＋QA（100 步）",
+        "score_median": 2.4423949728145793,
+        "score_min": 2.4423949728145793,
+        "score_max": 2.4423949728145793,
+        "solve_seconds_median": 228.93838896100306,
+        "solve_seconds_min": 199.91084806102117,
+        "solve_seconds_max": 229.11123187999965,
+        "per_case_seconds_median": 1.9268992485003764,
+        "per_case_seconds_p95": 4.28253114600011,
+        "per_case_seconds_max": 6.8201808210005765,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 2.2822551670014946,
+        "warmup_seconds_median": 5.0231683750007505,
+        "process_wall_seconds_median": 289.9870765209198,
+        "host_mean_percent_max": 27.078995663148834,
+        "host_p95_percent_max": 40.74550128534704,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/alpha_100_QA_r0_a2",
+          "results/fair_comparison/runs/alpha_100_QA_r1",
+          "results/fair_comparison/runs/alpha_100_QA_r2"
+        ],
+        "dominated_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA"
+        ],
+        "dominated_across_observed_ranges_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "astra_default",
+          "opc_QA"
+        ]
+      },
+      {
+        "method": "alpha_400_QA",
+        "display_name": "Alpha＋QA（400 步）",
+        "score_median": 1.1570949845866891,
+        "score_min": 1.1570949845866891,
+        "score_max": 1.1570949845866891,
+        "solve_seconds_median": 329.0737788739989,
+        "solve_seconds_min": 326.88499663999755,
+        "solve_seconds_max": 330.007584648989,
+        "per_case_seconds_median": 3.6179299715004163,
+        "per_case_seconds_p95": 4.614624778000689,
+        "per_case_seconds_max": 5.264353837000272,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 2.048722638000072,
+        "warmup_seconds_median": 8.18370292399959,
+        "process_wall_seconds_median": 399.5429675579071,
+        "host_mean_percent_max": 27.56905213105205,
+        "host_p95_percent_max": 40.96228868660599,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/alpha_400_QA_r0",
+          "results/fair_comparison/runs/alpha_400_QA_r1",
+          "results/fair_comparison/runs/alpha_400_QA_r2"
+        ],
+        "dominated_by": [
+          "ours_C",
+          "ours_D_full",
+          "astra_default",
+          "astra_starts4"
+        ],
+        "dominated_across_observed_ranges_by": [
+          "ours_C",
+          "ours_D_full",
+          "astra_default",
+          "astra_starts4"
+        ]
+      },
+      {
+        "method": "parsac_20k",
+        "display_name": "CA-SA 移植（20k 步）",
+        "score_median": 5.09769826751869,
+        "score_min": 5.0804820138617615,
+        "score_max": 5.262558492648475,
+        "solve_seconds_median": 355.7365335850154,
+        "solve_seconds_min": 344.6434753899921,
+        "solve_seconds_max": 360.0389872879996,
+        "per_case_seconds_median": 2.901412727999741,
+        "per_case_seconds_p95": 7.335323658000561,
+        "per_case_seconds_max": 10.226819413000158,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 4.556390544999886,
+        "warmup_seconds_median": 0.7628183370006809,
+        "process_wall_seconds_median": 426.40917706489563,
+        "host_mean_percent_max": 27.526516217991738,
+        "host_p95_percent_max": 37.224383916990924,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/parsac_20k_r0",
+          "results/fair_comparison/runs/parsac_20k_r1",
+          "results/fair_comparison/runs/parsac_20k_r2_a3"
+        ],
+        "dominated_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA",
+          "alpha_100_QA",
+          "alpha_400_QA"
+        ],
+        "dominated_across_observed_ranges_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA",
+          "alpha_100_QA",
+          "alpha_400_QA"
+        ]
+      },
+      {
+        "method": "parsac_100k",
+        "display_name": "CA-SA 移植（100k 步）",
+        "score_median": 3.9237917238343814,
+        "score_min": 3.6939586144438743,
+        "score_max": 4.127944993462619,
+        "solve_seconds_median": 1510.6189813039891,
+        "solve_seconds_min": 1453.560274853,
+        "solve_seconds_max": 1583.2930926080007,
+        "per_case_seconds_median": 12.19118885600028,
+        "per_case_seconds_p95": 34.97036983600083,
+        "per_case_seconds_max": 48.746229837999635,
+        "hard_feasible_min": 100,
+        "qa_feasible_min": 100,
+        "solver_errors_total": 0,
+        "init_seconds_median": 4.603722427000321,
+        "warmup_seconds_median": 2.0505643209999107,
+        "process_wall_seconds_median": 1686.2966899871826,
+        "host_mean_percent_max": 27.672277644499164,
+        "host_p95_percent_max": 40.25974025974026,
+        "input_mutation_calls": 0,
+        "failed_input_audits_unavailable": 0,
+        "run_directories": [
+          "results/fair_comparison/runs/parsac_100k_r0",
+          "results/fair_comparison/runs/parsac_100k_r1",
+          "results/fair_comparison/runs/parsac_100k_r2"
+        ],
+        "dominated_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "trinity_LP_400",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA",
+          "alpha_100_QA",
+          "alpha_400_QA"
+        ],
+        "dominated_across_observed_ranges_by": [
+          "ours_C",
+          "ours_D_full",
+          "trinity_LP_100",
+          "trinity_LP_400",
+          "astra_default",
+          "astra_starts4",
+          "opc_QA",
+          "alpha_100_QA",
+          "alpha_400_QA"
+        ]
+      }
+    ],
+    "interpretation": "C 的品質中位數為 1.044362948、100 題求解 89.66 秒；C 加完整線長精修為 1.043307201、136.84 秒；Astra 四起點為 1.036898887、196.51 秒。Astra 四起點的品質中位數優於 C，因此不支持本方法全面勝過相關方法。Astra 四起點的品質中位數也優於線長精修版；精修版仍有時間上的取捨。OPC 更快而品質較差；完整數據應以品質與時間一起判讀。",
+    "not_claimed": [
+      "Universal superiority",
+      "Equal historical tuning effort",
+      "Full original-paper GPU/parallel reproduction",
+      "Official hidden-set ranking"
+    ]
+  },
+  "updated": "2026-12-07 Asia/Taipei",
+  "sensitivity": {
+    "report": "results/fair_comparison/SENSITIVITY.md",
+    "data": "results/fair_comparison/sensitivity.json",
+    "official_metric_replays": 3300,
+    "scope": "Offline idealized component removal; not attainable gains or a selection rule"
+  },
+  "mechanism_stress": {
+    "unique_cases": 12,
+    "C_hard_feasible": 12,
+    "Astra4_hard_feasible": 11,
+    "Astra4_execution_errors": 1,
+    "scope": "Targeted constructed development diagnostics with feasible witnesses; not a held-out distribution estimate",
+    "prototype": "solvers/contact_quantization.py",
+    "audit": "results/contact_canonicalization/audit.json",
+    "adopted_in_default": false,
+    "reason": "Improved four constructed C cases; only approximately 1e-12 aggregate change in public-set replay, no material benefit."
   }
 }

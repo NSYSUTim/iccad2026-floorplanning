@@ -1,10 +1,14 @@
 # ICCAD 2026 Problem C research workspace
 
+階段結案正文見 [完整研究報告](docs/RESEARCH_CLOSEOUT_REPORT.md)，討論中的重要名詞、數值與結論另有 [逐項核對](docs/DISCUSSION_CLAIM_AUDIT.md)。各方法的 [敏感度分析](results/fair_comparison/SENSITIVITY.md) 與 [數值接觸修補的正反結果](results/contact_canonicalization/REPORT.md) 已補齊。
+
 目前以 Trinity 公開預訓練小模型（作者代號 d192）為起點，加入幾何最佳化與合法性修補。完整問題說明、四方塊範例、方法歸屬、實驗證據與待研究方向，見 [研究摘要](RESEARCH_BRIEF.md)。
 
 相關方法的選擇理由、公開實作、原論文評估差異與研究缺口，見 [相關方法研究](docs/RELATED_METHODS_REVIEW.md)；備審可使用的正文及問答見 [初步研究說明](docs/ADMISSIONS_RESEARCH_STATEMENT.md)。Trinity 目前以預印本引用，未宣稱已發表國際會議或已超越原論文最佳設定。
 
-原始 Intel 評分器未修改。公開驗證 100 題全部硬限制合法，官方本機加權成本 **1.0409669612436605**；其中 51 題軟違規為零，49 題仍有軟違規。原始官方 CLI 重跑 solve 總時間 **107.52 秒**。這些數字不能直接宣稱勝過隱藏測資的得獎者。
+已補做 [公開 100 題、單核心三輪比較](results/fair_comparison/REPORT.md)：11 個設定、33 組有效完整執行，統一環境與執行緒，品質及時間並列。Astra 四起點提供更強的品質基線；不能再以舊單次分數聲稱本方法全面勝出。設定理由與重現步驟見 [比較協定](docs/FAIR_COMPARISON_PROTOCOL.md)及 [重現說明](docs/REPRODUCING_FAIR_COMPARISON.md)。
+
+下述原始 CLI 數字為較早的 Windows 固定入口紀錄。原始 Intel 評分器未修改。公開驗證 100 題全部硬限制合法，官方本機加權成本 **1.0409669612436605**；其中 51 題軟違規為零，49 題仍有軟違規。原始官方 CLI 重跑 solve 總時間 **107.52 秒**。這些數字不能直接宣稱勝過隱藏測資的得獎者。
 
 本資料夾的固定入口是 `optimizer.py`。目前沒有重新訓練模型，1M 訓練集壓縮檔已下載；主要品質開發與評估仍使用公開 100 題。
 

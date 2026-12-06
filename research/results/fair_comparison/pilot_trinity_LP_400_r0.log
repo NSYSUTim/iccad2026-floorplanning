@@ -1,0 +1,8 @@
+{"phase": "importing_libraries", "method": "trinity_LP_400"}
+{"phase": "loading_public_inputs", "method": "trinity_LP_400"}
+{"phase": "initializing_optimizer", "method": "trinity_LP_400"}
+{"phase": "warming_optimizer", "method": "trinity_LP_400", "init_seconds": 11.433565103000092}
+{"method": "trinity_LP_400", "repeat": 0, "done": 1, "n": 21, "seconds": 2.5456, "error": null}
+{"method": "trinity_LP_400", "repeat": 0, "done": 2, "n": 60, "seconds": 3.2548, "error": null}
+{"method": "trinity_LP_400", "repeat": 0, "done": 3, "n": 120, "seconds": 7.8379, "error": null}
+{"method": "trinity_LP_400", "repeat": 0, "cases": 3, "total_score": 2.496578750251681, "hard_feasible": 3, "qa_feasible": 3, "errors": 0, "total_solve_seconds": 13.638322876000075, "init_seconds": 11.433565103000092, "warmup_seconds": 2.4479665999999725, "start_epoch": 1796572206.2830348, "end_epoch": 1796572223.0010235}
