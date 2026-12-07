@@ -1,5 +1,7 @@
 # FloorSet 相關方法與研究定位
 
+> **定稿補充（2026-12-07）**：[最新研究主張與待做對照](FINAL_REVIEW_NOTES.md)、[正式完整報告](../../reports/README.md)。後續先檢驗梯度精修、共同起點建模、面積策略與形狀範圍，再依結果決定局部拓撲搜尋；Huang 的完整流程重建亦依共同起點實驗證據安排。
+
 整合最新實驗後的完整研究鏈見 [階段結案報告](RESEARCH_CLOSEOUT_REPORT.md)；各方法瓶頸見 [敏感度分析](../results/fair_comparison/SENSITIVITY.md)。本頁保留歷史消融與舊移植紀錄，最新跨方法數字採下方單核心三輪比較。
 
 查核日期：2026-12-07，Asia/Taipei。本文對應 ICCAD 2026 Problem C 的競賽規格，並以現有工作區的程式與逐題結果作為實作證據。

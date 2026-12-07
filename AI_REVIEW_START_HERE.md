@@ -1,5 +1,9 @@
 # FloorSet / ICCAD 2026 Problem C：給其他 AI 的完整審查入口
 
+> **最新定稿入口（2026-12-07）**：[正式研究文件（PDF／Word）](reports/README.md)、[本輪研究主張釐清](research/docs/FINAL_REVIEW_NOTES.md)、[同步的備審正文](research/docs/ADMISSIONS_RESEARCH_STATEMENT.md)。請先讀上述文件，再核對以下實驗證據；求解程式及原始結果固定於 fd904f6，本輪未新增求解實驗。
+>
+> C 的梯度精修仍為 0 步，尚缺共同起點的 0／100／400 步 × LP／C 交叉消融。50.30% 是兩邊均關閉精修的整組後端改良；3.84% 才是精確面積模組的單項對照，91.55% 的該模組收益集中於一題。更廣泛局部拓撲搜尋仍是待驗證方向。
+
 新增 [運算成本與百萬筆資料規劃](research/docs/COST_AND_DATA_SCALE.md)：核對吞吐量外推、原始資料可用性、作者 dev 切分與資料使用邊界。全量輸入統計及大規模求解尚未執行。
 
 請優先閱讀 [完整階段結案報告](research/docs/RESEARCH_CLOSEOUT_REPORT.md) 與 [討論主張核對](research/docs/DISCUSSION_CLAIM_AUDIT.md)，再看 [各方法敏感度](research/results/fair_comparison/SENSITIVITY.md)、[壓力與修補稽核](research/results/contact_canonicalization/audit.json)。原型未加入凍結入口。

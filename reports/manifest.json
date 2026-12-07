@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "code_and_results_commit": "fd904f6529e3e80bd626f3b0e7619402d5a119f0",
+  "new_solver_experiments": false,
+  "pages": {
+    "FloorSet_Admissions_Research_Summary_Final.pdf": 3,
+    "FloorSet_Research_Report_Final.pdf": 35
+  },
+  "files": {
+    "figures/method_pipeline.png": "5a297fdbc0440901e1c62bb0981b28dbe241abe7331ae343d97280a912bac9cd",
+    "FloorSet_Admissions_Research_Summary_Final.docx": "5bdce65b0e66da283eb8baba6682f0580e9c4c43670a262df914f31cea27e91f",
+    "FloorSet_Admissions_Research_Summary_Final.pdf": "e67c0e3f86de089c4ee649203f29a8c3b39205fa8e79b091abd0516f1bdacf41",
+    "FloorSet_Research_Report_Final.docx": "f61b6428d79b736b75c55d28513cffd538bea022f26ab168e94b893091aaa0a4",
+    "FloorSet_Research_Report_Final.pdf": "82645ad31f374563a3cb13723fa72612e0539ea1fe02aa0c272e6cbc94488c72",
+    "README.md": "8d76a5cbbd59d0593324d972c438c436c4de586cf143d0905964302e75828a6b"
+  },
+  "report_correction": "Reference [7]: L. Song -> S. Lei; experimental numbers unchanged."
+}

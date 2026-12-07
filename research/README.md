@@ -1,5 +1,7 @@
 # ICCAD 2026 Problem C research workspace
 
+> **最新研究入口**：[首頁](../README.md)、[正式報告與備審摘要](../reports/README.md)、[本輪機制解讀與待做實驗](docs/FINAL_REVIEW_NOTES.md)。以下保留固定程式、依賴與重跑紀錄；三輪比較以 [fair_comparison](results/fair_comparison/REPORT.md) 為準。
+
 目前成本定位與 1M 資料的研究用途，見 [運算成本與資料規模補充](docs/COST_AND_DATA_SCALE.md)；下載壓縮檔與分片標頭已核對，全量統計與百萬筆求解未列為完成成果。
 
 階段結案正文見 [完整研究報告](docs/RESEARCH_CLOSEOUT_REPORT.md)，討論中的重要名詞、數值與結論另有 [逐項核對](docs/DISCUSSION_CLAIM_AUDIT.md)。各方法的 [敏感度分析](results/fair_comparison/SENSITIVITY.md) 與 [數值接觸修補的正反結果](results/contact_canonicalization/REPORT.md) 已補齊。

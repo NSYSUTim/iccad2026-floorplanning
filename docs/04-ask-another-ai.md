@@ -1,3 +1,18 @@
+# 如何請其他 AI 審查目前研究
+
+提供此 repo 連結，並請它優先閱讀 [完整審查入口](../AI_REVIEW_START_HERE.md) 與 [正式文件](../reports/README.md)。
+
+```text
+請依此 repo 的 README.md、reports/README.md 與 AI_REVIEW_START_HERE.md 審查目前階段性研究。
+先讀 research/docs/FINAL_REVIEW_NOTES.md 及正式報告，再核對原始實驗。
+請區分固定候選的歷史消融與 Linux 單核心三輪比較，確認 50.30%、3.84% 及收益集中度的範圍。
+檢查 C 的 0 步精修設定，以及尚待完成的 0/100/400 步 × LP/C 交叉對照。
+比較最接近的既有機制，指出哪些是整合、哪些已獨立驗證、哪些仍是研究假說。
+以逐題資料、實作及原始來源支持判斷，提出能推翻假說的對照，勿將三題官方教學當作最新研究成果。
+```
+
+## 早期三題教學的提問範例
+
 # 把這個 repo 交給其他 AI
 
 先提供 repo 連結，再貼下面這段。若該 AI 無法瀏覽 GitHub，下載 repo ZIP 後上傳給它。

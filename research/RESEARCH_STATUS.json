@@ -648,5 +648,20 @@
     "large_scale_solver_run_completed": false,
     "Trinity_dev_membership_reconstructed": false,
     "next_step": "Source manifest and input feature distribution, followed by frozen stratified comparisons and stage-wise efficiency profiling; no million-case run started."
+  },
+  "latest_documentation": {
+    "date": "2026-12-07",
+    "entry": "reports/README.md",
+    "clarifications": "research/docs/FINAL_REVIEW_NOTES.md",
+    "code_and_results_commit": "fd904f6529e3e80bd626f3b0e7619402d5a119f0",
+    "new_solver_experiments": false,
+    "gradient_refinement": {
+      "default_C_steps": 0,
+      "LP_control_steps_completed": [
+        100,
+        400
+      ],
+      "C_by_steps_cross_ablation_complete": false
+    }
   }
 }

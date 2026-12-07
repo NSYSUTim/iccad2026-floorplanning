@@ -1,5 +1,7 @@
 # 官方 B*-Tree + SA 怎麼把輸入變成布局？
 
+> 本頁為早期官方 SA 三題教學，保留作背景閱讀。最新百題研究、相關方法比較與正式文件請從 [研究首頁](../README.md) 或 [正式報告](../reports/README.md) 開始。
+
 對照 [`official/optimizer_template.py`](../official/optimizer_template.py) 閱讀。
 「B*-Tree」與「SA」分工不同：前者記錄模組怎麼相對擺放，後者反覆嘗試改變擺法。
 這份官方範例沒有用到 ML、DL、RL 或模型訓練。

@@ -19,17 +19,17 @@
   "files": {
     "research/.gitignore": "006f7bf1805f43a4ee4e96f8323805c57d8a6961d0753b0c55c4f3258d9f0df1",
     "research/EVIDENCE_ARCHIVES.json": "47717fc7fc9821543008d419afae6e7a4e0606cd2fd4118909db4660ecca6f85",
-    "research/README.md": "dfedd3ad7a3ab08caa3f2aa96b41ab5e72361b2be8a0a63ec724185a88a05834",
-    "research/RESEARCH_BRIEF.md": "0c49bb8bf12720c6e5740c96780a362a02602f1e966974144666575800587e23",
-    "research/RESEARCH_STATUS.json": "052b8e1492bf2502f8709ea8362c2379c0ea45ae495817efaed8737d8ce6c854",
-    "research/docs/ADMISSIONS_RESEARCH_STATEMENT.md": "9ac2f0dab9571d32c1c44b2490e09acf48870f4047ea6e0319d98cc0610dcf18",
+    "research/README.md": "50a184fe4037c026b78c290e125dc502682561b08b19eb039bb7566b8be229d8",
+    "research/RESEARCH_BRIEF.md": "1f11bb95e5324c1cd1ed09eee65cc066040af8f8023a69cc4726459cb0f8b750",
+    "research/RESEARCH_STATUS.json": "a3b55d1ce9918b746952c85aed7a8cc8831d4a0baa317eb470935f8d43decc97",
+    "research/docs/ADMISSIONS_RESEARCH_STATEMENT.md": "e042835869d6ba56667cc490978a3643d8eb2eed0aec47f49f5a2ca2255be9b1",
     "research/docs/COST_AND_DATA_SCALE.md": "7348ead78582a314a58811dd89c6644771ea33e42cae617047252d48d6c049c5",
     "research/docs/DISCUSSION_CLAIM_AUDIT.md": "d8bcc5ae3d8db07d03021fa5e6f0ad9796d86cd2d3c5e4f1c0383821c679697d",
     "research/docs/FAIR_COMPARISON_PROTOCOL.md": "e1eb0ca6ca04128eaf70a640762280675e8e2dfb54dbaf69a1f6d28840337e33",
     "research/docs/README.current.md": "0ee7d36a7a7eeb7a13ba21bdbf83e408e12f21d9fbe14156a119c9bb135108da",
-    "research/docs/RELATED_METHODS_REVIEW.md": "0ada65e6027b3ce9f1216bda208ddb825302b5f76c358b27416a51cf12138f41",
+    "research/docs/RELATED_METHODS_REVIEW.md": "e5ac4f1a42d0c667076318076bdd1c50568ae99e8d23236223d3236e45543859",
     "research/docs/REPRODUCING_FAIR_COMPARISON.md": "a4b4606ca8a278c98f5fe5663d2ddb50b5f961ff10dbf3c4b37a02a0a0d9a980",
-    "research/docs/RESEARCH_CLOSEOUT_REPORT.md": "696aedf787c972ae0b61fab49e1dad7a0ec7286dd6511697c46068acb847e6e1",
+    "research/docs/RESEARCH_CLOSEOUT_REPORT.md": "50ff414e70a7b6e0892fc723023ed3d9ecb45c31a532ed1049cf7251be9ebaa9",
     "research/docs/SOURCE_VERIFICATION_20261207.json": "9ba8bde9956b44404f37ad67a2802ef681f7bcc3c3c1fa021d40b99d08d8d0b1",
     "research/models/Trinity/d192/config.json": "fab30615c813574d4ec291a93bf6b0ebd50a286af329dbbe3552470e1d1b4168",
     "research/models/Trinity/d192/hub_revision.txt": "1d249f0380b8dc8945e5cdb70725a17c97fb97ba67ca728c481104844588e244",
@@ -870,6 +870,13 @@
     "research/upstream_overrides/Trinity/src/trinity/floorplan/legalize/pack_lp.py": "989a43ec867f0f6a35f8447c1b65f5866b21ac35957d62f46988dca80c6d501c",
     "research/upstream_overrides/Trinity/src/trinity/floorplan/legalize/scale_pack.py": "0bee054a62081d5bc46d915b839e603e0a4d58b5903e38c89bf16d5751371477",
     "research/upstream_overrides/parsac/src/c_src/__init__.py": "afc7a2bd0cf003e4f864aee0323b263b9a95e69bf66703a79ed888e32c71516e",
-    "research/upstream_overrides/parsac/src/c_src/ca_sa.cpp": "961e239237494e9815a3d21c84316ad24ab81bffca88c287469396f08109e752"
+    "research/upstream_overrides/parsac/src/c_src/ca_sa.cpp": "961e239237494e9815a3d21c84316ad24ab81bffca88c287469396f08109e752",
+    "research/docs/FINAL_REVIEW_NOTES.md": "ec34f6a8e27cffa73b9227b80fc5b558d2d0865846585b5e17d183099101577c"
+  },
+  "documentation_update": {
+    "date": "2026-12-07",
+    "code_and_results_commit": "fd904f6529e3e80bd626f3b0e7619402d5a119f0",
+    "new_solver_experiments": false,
+    "reports": "reports/manifest.json"
   }
 }
