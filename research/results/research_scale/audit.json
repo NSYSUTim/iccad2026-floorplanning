@@ -1,0 +1,192 @@
+{
+  "source_protocol_sha256": "056ca7782d35251a2e05fb76dfb9e2b740d7b0f7466960e2aa26507d91ba4090",
+  "archive_probe": {
+    "path": "LiteTensorData_v2.tar.gz",
+    "archive_bytes": 6627425876,
+    "scope": "Header probe only; no complete row count, full integrity check, input distribution scan, or solver execution.",
+    "first_tensor_shard": "floorset_lite/worker_26/layouts_5488.th",
+    "first_shard_bytes": 3313019,
+    "probe_seconds": 0.002164200006518513
+  },
+  "median_summary_comparison": {
+    "D_vs_C_quality_reduction_percent": 0.10109003692528873,
+    "D_vs_C_time_increase_percent": 52.63073620164318,
+    "scope": "Ratios of separate three-run medians; paired module reductions listed separately."
+  },
+  "paired_D_quality_reduction_percent": [
+    0.51148820182505,
+    0.2938130520405813,
+    0.0742921900570237
+  ],
+  "extrapolation": [
+    {
+      "method": "ours_C",
+      "display_name": "\u672c\u65b9\u6cd5 C",
+      "solve_seconds_per_case_from_median_total": 0.8965703636600074,
+      "estimated_one_pass_seconds": {
+        "1000": 896.5703636600074,
+        "12000": 10758.844363920089,
+        "100000": 89657.03636600074,
+        "1000000": 896570.3636600074
+      },
+      "estimated_one_million_single_pass_days": 10.376971801620456,
+      "estimated_one_million_three_pass_days": 31.13091540486137
+    },
+    {
+      "method": "ours_D_full",
+      "display_name": "C\uff0b\u5b8c\u6574\u7dda\u9577\u7cbe\u4fee",
+      "solve_seconds_per_case_from_median_total": 1.3684419466200188,
+      "estimated_one_pass_seconds": {
+        "1000": 1368.4419466200188,
+        "12000": 16421.303359440226,
+        "100000": 136844.1946620019,
+        "1000000": 1368441.946620019
+      },
+      "estimated_one_million_single_pass_days": 15.83844845625022,
+      "estimated_one_million_three_pass_days": 47.51534536875065
+    },
+    {
+      "method": "trinity_LP_100",
+      "display_name": "Trinity \u5c0f\u6a21\u578b\uff0bLP\uff08100 \u6b65\uff09",
+      "solve_seconds_per_case_from_median_total": 1.718532200159966,
+      "estimated_one_pass_seconds": {
+        "1000": 1718.5322001599661,
+        "12000": 20622.386401919593,
+        "100000": 171853.2200159966,
+        "1000000": 1718532.200159966
+      },
+      "estimated_one_million_single_pass_days": 19.89041898333294,
+      "estimated_one_million_three_pass_days": 59.67125694999882
+    },
+    {
+      "method": "trinity_LP_400",
+      "display_name": "Trinity \u5c0f\u6a21\u578b\uff0bLP\uff08400 \u6b65\uff09",
+      "solve_seconds_per_case_from_median_total": 3.691926381829953,
+      "estimated_one_pass_seconds": {
+        "1000": 3691.9263818299532,
+        "12000": 44303.11658195944,
+        "100000": 369192.6381829953,
+        "1000000": 3691926.381829953
+      },
+      "estimated_one_million_single_pass_days": 42.73062941932816,
+      "estimated_one_million_three_pass_days": 128.19188825798446
+    },
+    {
+      "method": "astra_default",
+      "display_name": "Astra\uff081 \u8d77\u9ede\uff09",
+      "solve_seconds_per_case_from_median_total": 1.0000887432699939,
+      "estimated_one_pass_seconds": {
+        "1000": 1000.0887432699939,
+        "12000": 12001.064919239927,
+        "100000": 100008.87432699939,
+        "1000000": 1000088.7432699938
+      },
+      "estimated_one_million_single_pass_days": 11.575101195254557,
+      "estimated_one_million_three_pass_days": 34.725303585763676
+    },
+    {
+      "method": "astra_starts4",
+      "display_name": "Astra\uff084 \u8d77\u9ede\uff09",
+      "solve_seconds_per_case_from_median_total": 1.9651478276199987,
+      "estimated_one_pass_seconds": {
+        "1000": 1965.1478276199987,
+        "12000": 23581.773931439984,
+        "100000": 196514.78276199987,
+        "1000000": 1965147.8276199987
+      },
+      "estimated_one_million_single_pass_days": 22.744766523379614,
+      "estimated_one_million_three_pass_days": 68.23429957013884
+    },
+    {
+      "method": "opc_QA",
+      "display_name": "OPC\uff0bQA",
+      "solve_seconds_per_case_from_median_total": 0.20170982073001142,
+      "estimated_one_pass_seconds": {
+        "1000": 201.70982073001142,
+        "12000": 2420.517848760137,
+        "100000": 20170.98207300114,
+        "1000000": 201709.82073001142
+      },
+      "estimated_one_million_single_pass_days": 2.334604406597354,
+      "estimated_one_million_three_pass_days": 7.003813219792063
+    },
+    {
+      "method": "alpha_100_QA",
+      "display_name": "Alpha\uff0bQA\uff08100 \u6b65\uff09",
+      "solve_seconds_per_case_from_median_total": 2.2893838896100305,
+      "estimated_one_pass_seconds": {
+        "1000": 2289.3838896100306,
+        "12000": 27472.606675320367,
+        "100000": 228938.38896100305,
+        "1000000": 2289383.8896100307
+      },
+      "estimated_one_million_single_pass_days": 26.497498722338317,
+      "estimated_one_million_three_pass_days": 79.49249616701495
+    },
+    {
+      "method": "alpha_400_QA",
+      "display_name": "Alpha\uff0bQA\uff08400 \u6b65\uff09",
+      "solve_seconds_per_case_from_median_total": 3.290737788739989,
+      "estimated_one_pass_seconds": {
+        "1000": 3290.737788739989,
+        "12000": 39488.85346487987,
+        "100000": 329073.7788739989,
+        "1000000": 3290737.788739989
+      },
+      "estimated_one_million_single_pass_days": 38.08724292523136,
+      "estimated_one_million_three_pass_days": 114.26172877569407
+    },
+    {
+      "method": "parsac_20k",
+      "display_name": "CA-SA \u79fb\u690d\uff0820k \u6b65\uff09",
+      "solve_seconds_per_case_from_median_total": 3.5573653358501542,
+      "estimated_one_pass_seconds": {
+        "1000": 3557.365335850154,
+        "12000": 42688.38403020185,
+        "100000": 355736.53358501545,
+        "1000000": 3557365.335850154
+      },
+      "estimated_one_million_single_pass_days": 41.173209905673076,
+      "estimated_one_million_three_pass_days": 123.51962971701924
+    },
+    {
+      "method": "parsac_100k",
+      "display_name": "CA-SA \u79fb\u690d\uff08100k \u6b65\uff09",
+      "solve_seconds_per_case_from_median_total": 15.106189813039892,
+      "estimated_one_pass_seconds": {
+        "1000": 15106.189813039891,
+        "12000": 181274.2777564787,
+        "100000": 1510618.9813039892,
+        "1000000": 15106189.813039891
+      },
+      "estimated_one_million_single_pass_days": 174.8401598731469,
+      "estimated_one_million_three_pass_days": 524.5204796194407
+    }
+  ],
+  "all_presets_one_million_single_pass_days": 406.0890522121529,
+  "assumptions": [
+    "Same average case cost as public100; actual training distribution is not yet profiled.",
+    "Solve time only; excludes corpus IO, grading, model loading, retries and scheduling.",
+    "Parallel-worker speedup has not been measured."
+  ],
+  "Trinity_dev_split": {
+    "documented_per_n": 100,
+    "documented_random": 2000,
+    "seed": 20090220,
+    "documented_dev_rows": 12000,
+    "reconstructed_locally": false,
+    "checkpoint_training_membership_verified": false,
+    "required_provenance": [
+      "Exact raw corpus/row count and sorted file-row mapping",
+      "MIB transformation version",
+      "All split parameters and cached split identities",
+      "Checkpoint training provenance"
+    ]
+  },
+  "source_sha256": {
+    "vendor/Trinity/docs/data.md": "69a89c9ea68de3b433c388544e84345b5d49247f48978060028c4a117e1b6974",
+    "vendor/Trinity/src/trinity/data/splits.py": "ae665ebd3698e2b07bf0ee62a92490d46fae96c359b8205ac49ee9ae995d5d15",
+    "vendor/Trinity/scripts/data/transcode_floorset.py": "cf07e07174630df879b3e95901e4daef3687f15d59473f6198063e5b56134ea4",
+    "models/Trinity/d192/config.json": "fab30615c813574d4ec291a93bf6b0ebd50a286af329dbbe3552470e1d1b4168"
+  }
+}

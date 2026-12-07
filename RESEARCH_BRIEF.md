@@ -1,5 +1,7 @@
 # FloorSet 研究現況與外部審查說明
 
+後續資料與效率研究已補於 [運算成本與百萬筆資料規劃](research/docs/COST_AND_DATA_SCALE.md)。Training 資料也能評估傳統法；先統計來源與輸入分布、建立分層樣本，再決定擴大求解範圍。
+
 本階段完整研究鏈與可用正文見 [階段結案報告](research/docs/RESEARCH_CLOSEOUT_REPORT.md)。它整合方法選擇、缺口、實作、33 組資源控制比較、各方法敏感度、壓力測試與後續採用條件；討論重點見 [主張核對表](research/docs/DISCUSSION_CLAIM_AUDIT.md)。
 
 更新日期：2026-12-07（Asia/Taipei）。本文件與 `research/` 內程式是研究快照，不是已證明超越競賽得獎者的成果。

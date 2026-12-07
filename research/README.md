@@ -1,5 +1,7 @@
 # ICCAD 2026 Problem C research workspace
 
+目前成本定位與 1M 資料的研究用途，見 [運算成本與資料規模補充](docs/COST_AND_DATA_SCALE.md)；下載壓縮檔與分片標頭已核對，全量統計與百萬筆求解未列為完成成果。
+
 階段結案正文見 [完整研究報告](docs/RESEARCH_CLOSEOUT_REPORT.md)，討論中的重要名詞、數值與結論另有 [逐項核對](docs/DISCUSSION_CLAIM_AUDIT.md)。各方法的 [敏感度分析](results/fair_comparison/SENSITIVITY.md) 與 [數值接觸修補的正反結果](results/contact_canonicalization/REPORT.md) 已補齊。
 
 目前以 Trinity 公開預訓練小模型（作者代號 d192）為起點，加入幾何最佳化與合法性修補。完整問題說明、四方塊範例、方法歸屬、實驗證據與待研究方向，見 [研究摘要](RESEARCH_BRIEF.md)。

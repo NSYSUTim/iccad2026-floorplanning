@@ -56,7 +56,8 @@
     "Controlled Linux single-CPU public100 study: 33 accepted full runs; quality/time ranges, paired audits and excluded-load evidence retained.",
     "All 33 accepted runs: 3,300 saved calls regraded for official metric agreement; method-specific sensitivity and input-coverage profiles completed.",
     "Twelve constructed feasible mechanism stress cases executed with C and Astra4; optional dyadic contact canonicalization fixes four C stress cases, negligible public-set gain; not adopted.",
-    "Three new numerical-contact tests passed separately from the historical 47-test Windows suite and controlled Linux 12-test subset."
+    "Three new numerical-contact tests passed separately from the historical 47-test Windows suite and controlled Linux 12-test subset.",
+    "Audited cost/throughput extrapolation and raw training-archive header; documented source-row/split/checkpoint provenance requirements. No full-corpus statistics or large-scale solver run claimed."
   ],
   "pending": [
     "Comparable NVIDIA GPU timing and evaluation on unseen contest-like cases",
@@ -64,7 +65,8 @@
     "Further runtime optimization; hidden contest ranking cannot be inferred from the local neutral-runtime score",
     "Independent quality evaluation disjoint from optimizer tuning and, where verifiable, pretrained-model training; audit raw versus MIB-fixed protocols.",
     "Controlled local-topology-search experiment against random neighborhoods, additional model draws and short SA.",
-    "Enforced per-case deadline and broader original-paper presets, if those are the next research claims; published preset quality/time front is already complete."
+    "Enforced per-case deadline and broader original-paper presets, if those are the next research claims; published preset quality/time front is already complete.",
+    "Build raw1M source manifest and input-only distribution statistics; preserve original MIB and distinguish author-fixed variant, then choose stratified evaluation scope."
   ],
   "limitations": [
     "No NVIDIA GPU on this machine",
@@ -98,7 +100,8 @@
     "plot": "results/figures/exact_area_ablation.png",
     "layout_plot": "results/figures/layout111_exact_area.png",
     "closeout_report": "docs/RESEARCH_CLOSEOUT_REPORT.md",
-    "claim_audit": "docs/DISCUSSION_CLAIM_AUDIT.md"
+    "claim_audit": "docs/DISCUSSION_CLAIM_AUDIT.md",
+    "cost_and_data_scale": "docs/COST_AND_DATA_SCALE.md"
   },
   "related_methods_review": {
     "date": "2026-12-07 Asia/Taipei",
@@ -635,5 +638,15 @@
     "audit": "results/contact_canonicalization/audit.json",
     "adopted_in_default": false,
     "reason": "Improved four constructed C cases; only approximately 1e-12 aggregate change in public-set replay, no material benefit."
+  },
+  "data_scale_audit": {
+    "report": "docs/COST_AND_DATA_SCALE.md",
+    "data": "results/research_scale/audit.json",
+    "archive_header_probe_completed": true,
+    "full_corpus_manifest_completed": false,
+    "full_input_distribution_scan_completed": false,
+    "large_scale_solver_run_completed": false,
+    "Trinity_dev_membership_reconstructed": false,
+    "next_step": "Source manifest and input feature distribution, followed by frozen stratified comparisons and stage-wise efficiency profiling; no million-case run started."
   }
 }

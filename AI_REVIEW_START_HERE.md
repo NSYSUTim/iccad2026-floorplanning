@@ -1,5 +1,7 @@
 # FloorSet / ICCAD 2026 Problem C：給其他 AI 的完整審查入口
 
+新增 [運算成本與百萬筆資料規劃](research/docs/COST_AND_DATA_SCALE.md)：核對吞吐量外推、原始資料可用性、作者 dev 切分與資料使用邊界。全量輸入統計及大規模求解尚未執行。
+
 請優先閱讀 [完整階段結案報告](research/docs/RESEARCH_CLOSEOUT_REPORT.md) 與 [討論主張核對](research/docs/DISCUSSION_CLAIM_AUDIT.md)，再看 [各方法敏感度](research/results/fair_comparison/SENSITIVITY.md)、[壓力與修補稽核](research/results/contact_canonicalization/audit.json)。原型未加入凍結入口。
 
 更新：2026-12-07。請獨立檢查證據，不要先假定方法具有新穎性、全面勝出或必須採用 ML。
