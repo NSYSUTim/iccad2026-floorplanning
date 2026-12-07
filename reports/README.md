@@ -9,6 +9,8 @@
 
 頁數依本次 Microsoft Word 匯出的 PDF；閱讀固定排版請選 PDF。兩份文件已逐頁檢查。本輪完整報告修正參考文獻 [7] 的作者姓名 `L. Song` 為 `S. Lei`，實驗數據與主要研究內容保持原提交版本。
 
+正式儲存庫網址：[NSYSUTim/iccad2026-floorplanning](https://github.com/NSYSUTim/iccad2026-floorplanning)。本目錄 Word／PDF 的專案超連結已同步新網址；研究正文及數值保持一致。
+
 ## 本輪補清楚的研究範圍
 
 - Trinity 原始流程含生成、梯度精修及 LP 合法化。50.30% 是兩邊均為 0 步精修、相同生成候選的後端流程比較。

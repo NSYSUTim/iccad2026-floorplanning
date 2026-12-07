@@ -63,7 +63,7 @@
 
 4. 大規模資料分析與方法驗證：將利用 FloorSet 約百萬筆訓練資料，依模組數量、面積分布、連線結構、限制類型及群組大小等特徵建立分層測試樣本，比較各類求解方法的適用條件、配置品質及運算效率，作為演算法設計、方法選擇與模型訓練的依據。另保留未參與模型訓練及方法開發的資料，驗證泛化能力，並比較既有研究的具體機制以釐清學術貢獻。
 
-完整程式與實驗資料：[GitHub 研究專案](https://github.com/NSYSUTim/iccad2026-floorplanning-baseline-guide)。
+完整程式與實驗資料：[GitHub 研究專案](https://github.com/NSYSUTim/iccad2026-floorplanning)。
 
 ## 參考文獻
 

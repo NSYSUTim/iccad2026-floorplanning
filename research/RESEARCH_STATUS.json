@@ -662,6 +662,8 @@
         400
       ],
       "C_by_steps_cross_ablation_complete": false
-    }
+    },
+    "repository_url": "https://github.com/NSYSUTim/iccad2026-floorplanning",
+    "reports_url": "https://github.com/NSYSUTim/iccad2026-floorplanning/tree/main/reports"
   }
 }

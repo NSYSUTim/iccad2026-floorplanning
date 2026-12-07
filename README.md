@@ -67,7 +67,7 @@ LP→C 成本降低約 **50.30%**，96 題改善、1 題相同、3 題退步；�
 
 ## 版本與早期教學
 
-本輪更新正式文件、研究解讀及導覽；求解程式與原始數值仍固定於 [fd904f6](https://github.com/NSYSUTim/iccad2026-floorplanning-baseline-guide/tree/fd904f6529e3e80bd626f3b0e7619402d5a119f0/research)，未新增求解實驗。[文件 SHA-256](reports/manifest.json) · [全庫檔案清單](MANIFEST.sha256.json)
+本輪更新正式文件、研究解讀及導覽；求解程式與原始數值仍固定於 [fd904f6](https://github.com/NSYSUTim/iccad2026-floorplanning/tree/fd904f6529e3e80bd626f3b0e7619402d5a119f0/research)，未新增求解實驗。[文件 SHA-256](reports/manifest.json) · [全庫檔案清單](MANIFEST.sha256.json)
 
 早期學習資料：[官方 SA 三題導讀](docs/legacy-official-sa-guide.md) · [輸入說明](docs/01-problem-and-inputs.md) · [B*-Tree＋SA 流程](docs/02-how-bstar-sa-solves.md) · [三題結果](docs/03-read-the-results.md) · [離線互動示範](demo.html)。這些教學結果與上述研究實驗分別保存。
 

@@ -8,11 +8,18 @@
   },
   "files": {
     "figures/method_pipeline.png": "5a297fdbc0440901e1c62bb0981b28dbe241abe7331ae343d97280a912bac9cd",
-    "FloorSet_Admissions_Research_Summary_Final.docx": "5bdce65b0e66da283eb8baba6682f0580e9c4c43670a262df914f31cea27e91f",
-    "FloorSet_Admissions_Research_Summary_Final.pdf": "e67c0e3f86de089c4ee649203f29a8c3b39205fa8e79b091abd0516f1bdacf41",
-    "FloorSet_Research_Report_Final.docx": "f61b6428d79b736b75c55d28513cffd538bea022f26ab168e94b893091aaa0a4",
-    "FloorSet_Research_Report_Final.pdf": "82645ad31f374563a3cb13723fa72612e0539ea1fe02aa0c272e6cbc94488c72",
-    "README.md": "8d76a5cbbd59d0593324d972c438c436c4de586cf143d0905964302e75828a6b"
+    "FloorSet_Admissions_Research_Summary_Final.docx": "7e950b466d784c97d30d8a4a57e1d5421e7f8228a1c1f529f85938bcbdf5872f",
+    "FloorSet_Admissions_Research_Summary_Final.pdf": "4f4c5e2ce5ce58367b45e720bc00e30c920b69ab9b3db959466135c9bf475a1b",
+    "FloorSet_Research_Report_Final.docx": "63fab56e3ed75f9168ea07e3a595a732524cf8c6f438cf0ff5ab5b7e09cb8f8a",
+    "FloorSet_Research_Report_Final.pdf": "8501099439183522dd1411de69a4e63172df28849febb1285c8beaf885330685",
+    "README.md": "f516d9e39ad067086e3134d280c7442551a479891ce2a1fa6412758cd16b0358"
   },
-  "report_correction": "Reference [7]: L. Song -> S. Lei; experimental numbers unchanged."
+  "report_correction": "Reference [7]: L. Song -> S. Lei; experimental numbers unchanged.",
+  "repository_url": "https://github.com/NSYSUTim/iccad2026-floorplanning",
+  "repository_url_update": {
+    "date": "2026-12-07",
+    "word_relationships_only": true,
+    "pdf_pages_visually_identical": true,
+    "new_solver_experiments": false
+  }
 }

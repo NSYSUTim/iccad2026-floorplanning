@@ -336,7 +336,7 @@ H1 已有公開開發集上的初步證據；H3 已增加 Astra 共用核心與�
 
 檢索包含官方題目頁、Q&A、最終簡報與得獎名單、論文全文與作者頁、GitHub repository 搜尋與程式閱讀。主要 query 包括 Trinity floorplanning、FloorSet floorplanning、ICCAD 2026 floorplanning、Alpha-FloorPlan、SOCP floorplanning，以及前三名隊號。另以已找到論文的 references 追蹤相近方法。這是截至查核日的可核查範圍，不能保證涵蓋所有未索引、未公開或剛更新的工作。
 
-僅有官方 FloorSet 複本或沒有可辨識新方法／實測證據的 repo，不重複列成獨立方法；本人的 `NSYSUTim/iccad2026-floorplanning-baseline-guide` 也不當外部文獻。
+僅有官方 FloorSet 複本或沒有可辨識新方法／實測證據的 repo，不重複列成獨立方法；本人的 `NSYSUTim/iccad2026-floorplanning` 也不當外部文獻。
 
 | 來源 | 本次查核固定版本 |
 | --- | --- |
